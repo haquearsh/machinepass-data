@@ -1,0 +1,51 @@
+name: Takedown or privacy request
+description: Ask us to remove a record or personal information from the public dataset.
+title: "[Takedown] "
+labels: ["takedown", "privacy"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to request removal of a record, or of personal information that should not have been in the public dataset. We aim to decide within 10 business days. This dataset is not meant to include names, emails, phone numbers, or staff contact URLs. Official facility request pages stay unless there is a separate legal or safety reason to remove them.
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: What are you asking for
+      options:
+        - Remove personal information (name, email, phone, or a staff contact URL)
+        - Remove a machine, facility, or rate record
+        - Other privacy or safety concern
+    validations:
+      required: true
+  - type: input
+    id: institution
+    attributes:
+      label: Institution
+    validations:
+      required: true
+  - type: input
+    id: identifier
+    attributes:
+      label: Record or URL
+      description: A machine_id, rate_id, facility name, or the URL of the row or page at issue.
+    validations:
+      required: true
+  - type: textarea
+    id: what_to_remove
+    attributes:
+      label: What should be removed
+      description: Quote the text or field if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Why
+      description: Please include any official policy or evidence we should review.
+    validations:
+      required: true
+  - type: input
+    id: follow_up
+    attributes:
+      label: Follow-up email (optional, will not be published in the dataset)
+      description: Only if you want us to reply. Do not submit someone else's address.
