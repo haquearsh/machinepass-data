@@ -1,0 +1,32 @@
+{
+  "upload_type": "dataset",
+  "title": "MachinePass public university machine inventory",
+  "creators": [
+    {
+      "name": "Haque, Arsh"
+    }
+  ],
+  "description": "<p>A public inventory of 10,115 research and fabrication machines at 560 U.S. universities and related institutions (53 U.S. states and territories), with 17,044 published external rate lines and 218 taxonomy entries.</p><p>Version 0.1.0. Compiled by Arsh Haque for MachinePass (https://machinepass.tech) from publicly posted core-facility, shop, and recharge pages, including published fee tables. This release is the public cut (December 5, 2026, Pacific time) of the locked inventory built December 4, 2026 (Pacific time). Personal contacts and internal rates are not included.</p><p>Please cite this dataset if you use it. The canonical identifier will be the Zenodo DOI minted for this record. Files and documentation live at https://github.com/haquearsh/machinepass-data.</p>",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "open-data",
+    "core-facilities",
+    "higher-education",
+    "research-infrastructure",
+    "university-machines",
+    "fee-tables"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/haquearsh/machinepass-data",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://machinepass.tech",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    }
+  ]
+}
