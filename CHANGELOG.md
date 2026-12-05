@@ -2,7 +2,7 @@
 
 ## 0.1.0 - 2026-12-05
 
-First public snapshot, for a GitHub release and the Mozilla Fellowship letter of intent.
+First public snapshot.
 
 - 10,115 machines at 560 institutions (53 U.S. states and territories)
 - 17,044 rate lines, with internal-rate fields removed

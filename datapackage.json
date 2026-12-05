@@ -1,0 +1,453 @@
+{
+  "name": "machinepass-public-university-machine-inventory",
+  "title": "MachinePass public university machine inventory",
+  "version": "0.1.0",
+  "created": "2026-12-05",
+  "profile": "tabular-data-package",
+  "homepage": "https://github.com/haquearsh/machinepass-data",
+  "description": "Public inventory of 10,115 research and fabrication machines at 560 U.S. universities and related institutions (53 U.S. states and territories), with 17,044 published external rate lines and 218 taxonomy entries. Version 0.1.0, from the locked MachinePass set built December 4, 2026 (Pacific time) and cut for public release December 5, 2026 (Pacific time). Personal contacts and internal rates are not included. License: CC BY 4.0.",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Arsh Haque",
+      "role": "author",
+      "path": "https://machinepass.tech/about"
+    }
+  ],
+  "keywords": [
+    "open-data",
+    "core-facilities",
+    "higher-education",
+    "research-infrastructure",
+    "university-machines"
+  ],
+  "resources": [
+    {
+      "name": "machines",
+      "path": "data/machines.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 7691584,
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "machine_id",
+            "type": "string",
+            "description": "Stable id (mp_ plus a hash of the dedup key)."
+          },
+          {
+            "name": "institution",
+            "type": "string",
+            "description": "Canonical institution name. Joins to institutions.institution."
+          },
+          {
+            "name": "institution_type",
+            "type": "string",
+            "description": "Kind of organization (for example a university or a medical center)."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "U.S. state or territory code of the institution's primary location."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City of that primary location."
+          },
+          {
+            "name": "facility_id",
+            "type": "string",
+            "description": "Stable facility id (fac_ plus a hash)."
+          },
+          {
+            "name": "facility",
+            "type": "string",
+            "description": "Core, lab, or shop name."
+          },
+          {
+            "name": "machine_type",
+            "type": "string",
+            "description": "Short type label as sourced."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "MachinePass category."
+          },
+          {
+            "name": "make_model",
+            "type": "string",
+            "description": "Manufacturer and model when known."
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "On-campus location text when known, after contact information was removed."
+          },
+          {
+            "name": "access_path",
+            "type": "string",
+            "description": "How a user typically requests access (for example iLab, a request form, or contact the facility), with names, emails, and phones removed."
+          },
+          {
+            "name": "official_request_url",
+            "type": "string",
+            "description": "Official facility or institution request, booking, or access-policy page when one could be identified. Blank if none was identified. Never an email address."
+          },
+          {
+            "name": "external_policy",
+            "type": "string",
+            "description": "Published notes on external or industry use, after contact information was removed."
+          },
+          {
+            "name": "fee_table_url",
+            "type": "string",
+            "description": "URL of a published fee table or rate page, when one exists."
+          },
+          {
+            "name": "source_url",
+            "type": "string",
+            "description": "Inventory or facility page used as evidence that the machine is listed."
+          },
+          {
+            "name": "has_rate",
+            "type": "boolean",
+            "description": "Whether the inventory row is flagged as having a published rate link."
+          },
+          {
+            "name": "external_ok",
+            "type": "boolean",
+            "description": "Whether external use is indicated in the source."
+          },
+          {
+            "name": "spec_sheet_url",
+            "type": "string",
+            "description": "Manufacturer or model spec sheet, when known."
+          },
+          {
+            "name": "lat",
+            "type": "number",
+            "description": "Latitude of the institution or city centroid."
+          },
+          {
+            "name": "lon",
+            "type": "number",
+            "description": "Longitude of the institution or city centroid."
+          },
+          {
+            "name": "geo_precision",
+            "type": "string",
+            "description": "How precise the coordinates are (for example institution or city)."
+          },
+          {
+            "name": "taxonomy_ids",
+            "type": "string",
+            "description": "Semicolon-separated taxonomy_id values."
+          }
+        ],
+        "primaryKey": [
+          "machine_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "institution"
+            ],
+            "reference": {
+              "resource": "institutions",
+              "fields": [
+                "institution"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "10,115 rows, 23 columns. One row per machine."
+    },
+    {
+      "name": "machines-json",
+      "path": "data/machines.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 11219775,
+      "description": "Same 10,115 rows as data/machines.csv, as a UTF-8 JSON array of objects."
+    },
+    {
+      "name": "institutions",
+      "path": "data/institutions.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 61308,
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "institution",
+            "type": "string",
+            "description": "Canonical name."
+          },
+          {
+            "name": "institution_type",
+            "type": "string",
+            "description": "Kind of organization."
+          },
+          {
+            "name": "herd_rank",
+            "type": "integer",
+            "description": "NSF HERD FY2025 rank when the institution is on that list. Blank otherwise."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "Primary U.S. state or territory code."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "Primary city."
+          },
+          {
+            "name": "lat",
+            "type": "number",
+            "description": "Latitude used on the map (institution or city centroid)."
+          },
+          {
+            "name": "lon",
+            "type": "number",
+            "description": "Longitude used on the map (institution or city centroid)."
+          },
+          {
+            "name": "geo_precision",
+            "type": "string",
+            "description": "How precise those coordinates are."
+          },
+          {
+            "name": "machines",
+            "type": "integer",
+            "description": "Number of machine rows at this institution."
+          },
+          {
+            "name": "machines_with_fee_table",
+            "type": "integer",
+            "description": "Machine rows with a fee-table URL."
+          },
+          {
+            "name": "rate_lines",
+            "type": "integer",
+            "description": "Rate rows for this institution in rates."
+          },
+          {
+            "name": "has_published_rates",
+            "type": "boolean",
+            "description": "Whether the institution has at least one rate line."
+          }
+        ],
+        "primaryKey": [
+          "institution"
+        ]
+      },
+      "description": "560 rows, 12 columns. One row per institution with at least one machine in this release."
+    },
+    {
+      "name": "institutions-json",
+      "path": "data/institutions.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 165111,
+      "description": "Same 560 rows as data/institutions.csv, as a UTF-8 JSON array of objects."
+    },
+    {
+      "name": "rates",
+      "path": "data/rates.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 4709891,
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "rate_id",
+            "type": "string",
+            "description": "Stable id (rt_ plus a hash)."
+          },
+          {
+            "name": "machine_id",
+            "type": "string",
+            "description": "Linked machine when a confident match exists; otherwise blank."
+          },
+          {
+            "name": "facility_id",
+            "type": "string",
+            "description": "Linked facility when known."
+          },
+          {
+            "name": "institution",
+            "type": "string",
+            "description": "Institution of the service line."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "U.S. state or territory code of the service line."
+          },
+          {
+            "name": "city",
+            "type": "string",
+            "description": "City of the service line."
+          },
+          {
+            "name": "facility",
+            "type": "string",
+            "description": "Core, lab, or shop of the service line."
+          },
+          {
+            "name": "machine_or_service",
+            "type": "string",
+            "description": "What is being priced (a machine, a service, or a unit of time)."
+          },
+          {
+            "name": "unit",
+            "type": "string",
+            "description": "Normalized unit."
+          },
+          {
+            "name": "unit_raw",
+            "type": "string",
+            "description": "Original unit text."
+          },
+          {
+            "name": "ext_academic_rate_raw",
+            "type": "string",
+            "description": "Published external academic rate, as written on the fee table."
+          },
+          {
+            "name": "ext_industry_rate_raw",
+            "type": "string",
+            "description": "Published external industry rate, as written on the fee table."
+          },
+          {
+            "name": "formula_text",
+            "type": "string",
+            "description": "Published pricing rule that does not disclose an internal dollar amount. Clauses that stated an internal dollar figure, and mixed internal/external dollar ranges, were removed."
+          },
+          {
+            "name": "fee_table_url",
+            "type": "string",
+            "description": "Source fee table."
+          },
+          {
+            "name": "evidence_date",
+            "type": "string",
+            "description": "Date the fee table was recorded."
+          },
+          {
+            "name": "fy_detected",
+            "type": "integer",
+            "description": "Fiscal year mentioned on the table, when one was detected."
+          },
+          {
+            "name": "stale_pre_2024",
+            "type": "boolean",
+            "description": "Flag if the table appears to predate 2024."
+          },
+          {
+            "name": "machine_match",
+            "type": "string",
+            "description": "How the rate was joined to a machine, when it was."
+          }
+        ],
+        "primaryKey": [
+          "rate_id"
+        ],
+        "foreignKeys": [
+          {
+            "fields": [
+              "institution"
+            ],
+            "reference": {
+              "resource": "institutions",
+              "fields": [
+                "institution"
+              ]
+            }
+          }
+        ]
+      },
+      "description": "17,044 rows, 18 columns. One row per published rate or service line. Internal-rate amounts are not included."
+    },
+    {
+      "name": "rates-json",
+      "path": "data/rates.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 9733644,
+      "description": "Same 17,044 rows as data/rates.csv, as a UTF-8 JSON array of objects."
+    },
+    {
+      "name": "taxonomy",
+      "path": "data/taxonomy.csv",
+      "profile": "tabular-data-resource",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "bytes": 8687,
+      "dialect": {
+        "delimiter": ",",
+        "header": true
+      },
+      "schema": {
+        "fields": [
+          {
+            "name": "taxonomy_id",
+            "type": "string",
+            "description": "Stable category id."
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "description": "Category label."
+          }
+        ],
+        "primaryKey": [
+          "taxonomy_id"
+        ]
+      },
+      "description": "218 rows, 2 columns. Category labels used on machines."
+    },
+    {
+      "name": "taxonomy-json",
+      "path": "data/taxonomy.json",
+      "format": "json",
+      "mediatype": "application/json",
+      "encoding": "utf-8",
+      "bytes": 14555,
+      "description": "Same 218 rows as data/taxonomy.csv, as a UTF-8 JSON array of objects."
+    }
+  ]
+}

@@ -79,7 +79,7 @@ By institution type (low / mid / high, priced rows):
 ## Caveats to keep
 
 - **Replacement value is not idle capacity and is not market value.** It is what the machines would cost to buy new at typical public prices. It says how much equipment is in the inventory, not how much is unused.
-- **Prices are secondary-sourced.** They came from web searches on Dec 5, 2026: buyer guides, vendor listings and public purchase records. Some guides are vendor-written, and at least one was labeled AI-assisted. They are not quotes. Before any number goes in front of Mozilla beyond "over $1 billion", someone should spot-check the top 12 classes (they are 66% of the total).
+- **Prices are secondary-sourced.** They came from web searches on Dec 5, 2026: buyer guides, vendor listings and public purchase records. Some guides are vendor-written, and at least one was labeled AI-assisted. They are not quotes. Before citing any number beyond "over $1 billion", spot-check the top 12 classes (they are 66% of the total).
 - Foreign-currency sources (UK and EU tenders for Glacios and TEM, a Chinese procurement record for the high-pressure freezer) were converted at rough rates (about 1.28 USD/GBP, 1.08 USD/EUR) and are marked `partial`.
 - Some rows may be the same physical machine listed by two facilities, or decommissioned machines. The build already merges obvious duplicates (`merged_duplicates` column), nothing more.
 - Rows are not weighted by number of units: a row that says "six printers" counts once.

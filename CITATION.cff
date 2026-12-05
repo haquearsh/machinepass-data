@@ -16,6 +16,8 @@ authors:
 license: CC-BY-4.0
 url: https://machinepass.tech
 repository-code: https://github.com/haquearsh/machinepass-data
+# After a Zenodo DOI is reserved, uncomment and replace the placeholder:
+# doi: 10.5281/zenodo.XXXXXXXX
 keywords:
   - open-data
   - core-facilities

@@ -1,10 +1,13 @@
 # MachinePass public dataset (v0.1.0)
 
+[![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXXX)
+
 A public inventory of research and fabrication machines at U.S. universities and related institutions. This is the open data release for [MachinePass](https://machinepass.tech), a public database built by Arsh Haque.
 
 **Version:** 0.1.0, released Saturday, December 5, 2026 (Pacific time)
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
-**Counts:** 10,115 machines at 560 institutions, across 53 U.S. states and territories. These numbers match the locked MachinePass set used for the Mozilla Fellowship letter of intent.
+**Counts:** 10,115 machines at 560 institutions, across 53 U.S. states and territories.
 
 This folder is a GitHub-ready export only. It was not published, and the Lovable site project was not changed.
 
@@ -42,6 +45,14 @@ Please credit MachinePass and link to the license, for example:
 > MachinePass public university machine inventory, v0.1.0, Arsh Haque, 2026, CC BY 4.0, https://machinepass.tech
 
 If you adapt the files, say that you did.
+
+## Cite
+
+Please cite this dataset if you use it. A machine-readable citation is in `CITATION.cff` (GitHub will show a Cite button). After a Zenodo DOI is registered, use that DOI as the canonical identifier. The badge above and the DOI below use `10.5281/zenodo.XXXXXXXX` as a placeholder until then.
+
+> Haque, A. (2026). MachinePass public university machine inventory (Version 0.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXXX
+
+Until the DOI is live, the attribution line above is enough.
 
 ## Corrections and takedowns
 
