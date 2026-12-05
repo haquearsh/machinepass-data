@@ -1,0 +1,219 @@
+taxonomy_id,name
+flow_cytometry_analyzer,Flow cytometry analyzer
+spectral_flow_cytometry,Spectral flow cytometry
+cell_sorting,Cell sorting
+imaging_flow_cytometry,Imaging flow cytometry
+magnetic_cell_separation,Magnetic cell separation
+mass_cytometry,Mass cytometry
+short_read_ngs,Short-read next-generation sequencing
+long_read_sequencing,Long-read sequencing
+sanger_sequencing,Sanger sequencing
+single_cell_genomics,Single-cell genomics
+spatial_transcriptomics,Spatial transcriptomics
+qpcr,Quantitative PCR
+digital_pcr,Digital PCR
+thermal_cycler,Thermal cycler
+fragment_analysis_qc,Fragment analysis and NGS QC
+nucleic_acid_quantification,Nucleic acid quantification
+microarray,Microarray
+nucleic_acid_electrophoresis,Nucleic acid electrophoresis
+library_prep,NGS library preparation
+multiplex_immunoassay,Multiplex immunoassay
+orbitrap_ms,Orbitrap mass spectrometry
+qtof_ms,Quadrupole time-of-flight mass spectrometry
+triple_quadrupole_ms,Triple quadrupole mass spectrometry
+ion_trap_ms,Ion trap mass spectrometry
+maldi_tof,MALDI-TOF mass spectrometry
+timstof_ion_mobility,Trapped ion mobility mass spectrometry
+icp_ms,ICP mass spectrometry
+gc_ms,Gas chromatography mass spectrometry
+lc_ms,Liquid chromatography mass spectrometry
+proteomics,Proteomics
+metabolomics,Metabolomics
+isotope_ratio_ms,Isotope ratio mass spectrometry
+solution_nmr,Solution NMR spectroscopy
+solid_state_nmr,Solid-state NMR
+epr_esr,EPR / ESR spectroscopy
+powder_xrd,Powder X-ray diffraction
+single_crystal_xrd,Single-crystal X-ray diffraction
+saxs_waxs,Small- and wide-angle X-ray scattering
+xrf,X-ray fluorescence
+xps,X-ray photoelectron spectroscopy
+xray_ct_microct,X-ray computed tomography / micro-CT
+electron_microprobe,Electron microprobe / EPMA
+sims,Secondary ion mass spectrometry
+auger_spectroscopy,Auger electron spectroscopy
+dnp_nmr,Dynamic nuclear polarization NMR
+confocal_microscopy,Confocal microscopy
+spinning_disk_confocal,Spinning-disk confocal microscopy
+multiphoton_microscopy,Multiphoton / two-photon microscopy
+light_sheet_microscopy,Light-sheet microscopy
+super_resolution_microscopy,Super-resolution microscopy
+tirf_microscopy,TIRF microscopy
+widefield_fluorescence,Widefield fluorescence microscopy
+live_cell_imaging,Live-cell imaging
+high_content_screening,High-content screening
+slide_scanning,Slide scanning / whole-slide imaging
+stereomicroscopy,Stereo microscopy
+digital_optical_microscopy,Digital / 3D optical microscopy
+brightfield_optical_microscopy,Brightfield optical microscopy
+raman_microscopy,Raman microscopy
+tissue_clearing,Tissue clearing and volumetric prep
+sem,Scanning electron microscopy
+fe_sem,Field-emission SEM
+environmental_sem,Environmental / variable-pressure SEM
+tem,Transmission electron microscopy
+stem,Scanning transmission electron microscopy
+cryo_em,Cryo-electron microscopy
+fib_sem,Focused ion beam SEM
+plasma_fib,Plasma FIB
+eds_edx,Energy-dispersive X-ray spectroscopy
+ebsd,Electron backscatter diffraction
+eels,Electron energy-loss spectroscopy
+afm,Atomic force microscopy
+stm,Scanning tunneling microscopy
+stylus_profilometry,Stylus profilometry
+optical_profilometry,Optical profilometry
+ellipsometry,Ellipsometry
+mri,MRI
+preclinical_mri,Preclinical / small-animal MRI
+pet_spect_imaging,PET / SPECT imaging
+in_vivo_optical_imaging,In vivo optical imaging
+ultrasound_imaging,Ultrasound imaging
+small_animal_imaging,Small-animal multimodal imaging
+irradiator,Research irradiator
+ultramicrotomy,Ultramicrotomy
+microtomy,Microtomy
+cryostat_sectioning,Cryostat sectioning
+high_pressure_freezing,High-pressure freezing
+plunge_freezing_vitrification,Plunge freezing / vitrification
+critical_point_drying,Critical point drying
+sputter_coating_sem,SEM sputter coating
+ion_milling_prep,Ion milling sample prep
+contact_mask_alignment,Contact / proximity mask alignment
+stepper_projection_lithography,Stepper / projection lithography
+maskless_lithography,Maskless / direct-write optical lithography
+ebeam_lithography,Electron-beam lithography
+nanoimprint_lithography,Nanoimprint lithography
+soft_lithography,Soft lithography
+spin_coating,Spin coating
+ald,Atomic layer deposition
+pecvd,Plasma-enhanced CVD
+lpcvd_cvd,CVD / LPCVD
+mocvd,MOCVD / MOVPE
+mbe,Molecular beam epitaxy
+sputter_deposition,Sputter deposition
+ebeam_evaporation,Electron-beam evaporation
+thermal_evaporation,Thermal evaporation
+parylene_deposition,Parylene deposition
+pulsed_laser_deposition,Pulsed laser deposition
+electroplating,Electroplating / electrodeposition
+rie,Reactive ion etching
+drie_icp_etch,Deep / ICP plasma etch
+xef2_etch,Xenon difluoride etch
+wet_etch_bench,Wet etch / wet process bench
+plasma_ash_clean,Plasma ashing / plasma cleaning
+cmp,Chemical mechanical polishing
+tube_furnace_oxidation,Tube furnace / oxidation
+rtp_rta,Rapid thermal processing
+annealing_furnace,Annealing furnace / oven
+vacuum_oven,Vacuum oven
+wire_bonding,Wire bonding
+wafer_bonding,Wafer bonding
+die_bonding,Die / flip-chip bonding
+dicing,Wafer dicing
+lapping_polishing,Lapping and polishing
+four_point_probe,Four-point probe
+probe_station,Probe station
+semiconductor_param_analyzer,Semiconductor parameter analysis
+film_thickness_reflectometry,Film thickness reflectometry
+hall_effect,Hall effect measurement
+fdm_fff_printing,FDM / FFF 3D printing
+sla_dlp_resin_printing,Resin 3D printing (SLA/DLP)
+sls_metal_additive,Powder-bed / metal additive manufacturing
+bioprinting,Bioprinting
+cnc_milling,CNC milling
+cnc_turning,CNC turning / lathe
+cnc_routing,CNC routing
+manual_mill_lathe,Manual mill and lathe
+laser_cutting,Laser cutting / engraving
+waterjet_cutting,Waterjet cutting
+plasma_cutting,Plasma cutting
+edm,Electrical discharge machining
+welding,Welding
+sheet_metal,Sheet metal fabrication
+sawing,Saws
+drill_press,Drill press
+grinding_finishing,Grinding and finishing
+injection_molding,Injection molding
+thermoforming,Thermoforming / vacuum forming
+pcb_electronics_fab,PCB and electronics fabrication
+vinyl_cutting,Vinyl cutting
+embroidery,Embroidery
+sewing,Sewing
+woodworking,Woodworking
+three_d_scanning,3D scanning
+hplc_uhplc,HPLC / UHPLC
+gc,Gas chromatography
+ion_chromatography,Ion chromatography
+fplc_protein_purification,FPLC / protein purification
+gpc_sec,GPC / size-exclusion chromatography
+capillary_electrophoresis,Capillary electrophoresis
+ftir,FTIR spectroscopy
+raman_spectroscopy,Raman spectroscopy
+uv_vis,UV-Vis spectroscopy
+fluorescence_spectroscopy,Fluorescence spectroscopy
+icp_oes,ICP optical emission spectroscopy
+atomic_absorption,Atomic absorption spectroscopy
+circular_dichroism,Circular dichroism
+nir_spectroscopy,NIR spectroscopy
+elemental_analysis_chns,CHNS / elemental analysis
+dsc,Differential scanning calorimetry
+tga,Thermogravimetric analysis
+simultaneous_thermal_sta,Simultaneous thermal analysis
+dma,Dynamic mechanical analysis
+rheometry,Rheometry
+nanoindentation,Nanoindentation
+tensile_universal_testing,Universal mechanical testing
+hardness_testing,Hardness testing
+impact_fatigue_testing,Impact and fatigue testing
+calorimetry_itc,Isothermal titration calorimetry
+dls_zeta,Dynamic light scattering / zeta potential
+bet_gas_adsorption,BET gas adsorption
+porosimetry,Porosimetry
+pycnometry,Pycnometry
+contact_angle,Contact angle / tensiometry
+particle_sizing_diffraction,Laser diffraction particle sizing
+mals_sec_mals,Multi-angle light scattering
+spr_bli_binding,Label-free binding (SPR / BLI)
+potentiostat_electrochemistry,Electrochemistry / potentiostat
+impedance_spectroscopy,Electrochemical impedance spectroscopy
+squid_magnetometry,SQUID magnetometry
+vsm,Vibrating sample magnetometry
+plate_reader_multimode,Multimode plate reader
+liquid_handling,Automated liquid handling
+cell_counting,Automated cell counting
+extracellular_flux,Extracellular flux / metabolic analysis
+live_cell_analysis_incucyte,Incubator live-cell analysis
+electroporation,Electroporation
+bioreactor,Bioreactor / fermentation
+western_gel_imager,Gel and western imagers
+hpc_supercomputing,High-performance computing
+electronics_test,Electronics test instrumentation
+environmental_chamber,Environmental / climate chamber
+glovebox,Glovebox
+ultrasonication,Ultrasonication
+lyophilization,Lyophilization
+space_and_energy_test,"Space, energy, and large-scale test facilities"
+materials_testing_generic,Materials testing (general)
+helium_ion_microscopy,Helium ion microscopy
+laser_capture_microdissection,Laser capture microdissection
+mass_photometry,Mass photometry
+optical_tweezers,Optical tweezers
+polarimetry,Polarimetry
+analytical_ultracentrifugation,Analytical ultracentrifugation
+ppms,Physical property measurement system
+atomic_layer_etch,Atomic layer etch
+film_stress_measurement,Film stress measurement
+tissue_processor,Tissue processor
+ion_beam_etch,Ion beam etch / milling (fab)

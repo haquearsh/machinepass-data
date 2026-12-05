@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use this dataset, please cite it as below.
+type: dataset
+title: MachinePass public university machine inventory
+version: 0.1.0
+date-released: 2026-12-05
+abstract: >-
+  A public inventory of 10,115 research and fabrication machines at 560
+  U.S. universities and related institutions, with published external
+  rates where available. Personal contacts and internal rates are not
+  included. Compiled by Arsh Haque for MachinePass
+  (https://machinepass.tech) and released under CC BY 4.0.
+authors:
+  - family-names: Haque
+    given-names: Arsh
+license: CC-BY-4.0
+url: https://machinepass.tech
+repository-code: https://github.com/haquearsh/machinepass-data
+keywords:
+  - open-data
+  - core-facilities
+  - higher-education
+  - research-infrastructure
+  - university-machines
