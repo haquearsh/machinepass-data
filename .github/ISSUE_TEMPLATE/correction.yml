@@ -1,0 +1,51 @@
+name: Correction
+description: Ask us to fix a machine, facility, institution, or rate in the public dataset.
+title: "[Correction] "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form if you manage a listed facility or you have evidence that something in the public dataset is wrong. We aim to decide within 10 business days. Please do not put extra personal contact details in the issue body beyond the optional follow-up email below. That email is for follow-up only and will not be added to the public dataset.
+  - type: input
+    id: institution
+    attributes:
+      label: Institution
+      placeholder: Canonical or common name of the university or organization
+    validations:
+      required: true
+  - type: input
+    id: facility
+    attributes:
+      label: Facility or core
+      placeholder: Lab, core, or shop name, if you know it
+  - type: input
+    id: machine_id
+    attributes:
+      label: Machine or rate id
+      description: A machine_id (mp_...) or rate_id (rt_...) from the dataset, if you have it.
+  - type: textarea
+    id: what_is_wrong
+    attributes:
+      label: What is wrong
+      description: Tell us what the file says now and what it should say.
+    validations:
+      required: true
+  - type: input
+    id: evidence_url
+    attributes:
+      label: Evidence URL
+      description: Official facility, fee-table, or request page that supports the correction.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: requested_change
+    attributes:
+      label: Requested change
+      description: The exact field change you want, if you know it.
+  - type: input
+    id: follow_up
+    attributes:
+      label: Follow-up email (optional, will not be published in the dataset)
+      description: Only if you want us to reply. Do not submit someone else's address.
