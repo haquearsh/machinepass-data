@@ -5,11 +5,12 @@ title: MachinePass public university machine inventory
 version: 0.1.0
 date-released: 2026-12-05
 abstract: >-
-  A public inventory of 10,115 research and fabrication machines at 560
+  A public inventory of 8,000+ research and fabrication machines at 300+
   U.S. universities and related institutions, with published external
-  rates where available. Personal contacts and internal rates are not
-  included. Compiled by Arsh Haque for MachinePass
-  (https://machinepass.tech) and released under CC BY 4.0.
+  rates where available. Estimated replacement value is $1B+ in machines.
+  Personal contacts and internal rates are not included. Compiled by
+  Arsh Haque for MachinePass (https://machinepass.tech) and released
+  under CC BY 4.0.
 authors:
   - family-names: Haque
     given-names: Arsh

@@ -1,10 +1,10 @@
 # MachinePass equipment value estimate (bottom-up, from the inventory)
 
-Generated December 5, 2026 (Pacific time) from the locked MachinePass inventory of 10,115 machine rows, built December 4, 2026. This note reports class-level and dataset-level aggregates only. It does not include row-level values, contacts, or internal rate amounts.
+Generated December 5, 2026 (Pacific time) from the locked MachinePass inventory, built December 4, 2026. The inventory holds 8,000+ machines at 300+ institutions. Estimated replacement value is **$1B+ in machines**. This note reports class-level and dataset-level aggregates only. It does not include row-level values, contacts, or internal rate amounts.
 
 ## Result
 
-Replacement value (new, list or typical purchase price, USD) of the **6,225 of 10,115 machine rows (61.5%)** that could be matched to a priced instrument class:
+**Headline: $1B+ in machines.** Replacement value (new, list or typical purchase price, USD) of the inventoried machines that could be matched to a priced instrument class is about $1B to $3B, mid about $1.9B. About 60% of machine rows could be priced this way.
 
 | Case | All priced rows | Only classes where every price point is from a public source | University / academic medical rows only |
 |---|---|---|---|
@@ -12,13 +12,13 @@ Replacement value (new, list or typical purchase price, USD) of the **6,225 of 1
 | Mid | **$1.90B** | $1.09B | $1.81B |
 | High | **$2.99B** | $1.66B | $2.84B |
 
-Rows valued: 6,225 (3,920 in fully cited classes, 2,305 in classes where at least one price point is an analyst choice). The other 3,890 rows get **no value**, so the totals are a floor for the whole inventory, not a full count.
+Most valued rows are in fully cited classes; the rest are in classes where at least one price point is an analyst choice. Unpriced rows get **no value**, so the totals are a floor for the whole inventory, not a full count.
 
-**What I would say publicly:** "more than $1 billion in research equipment (replacement value, low case) across the machines we have inventoried." Both the low case ($1.08B) and the mid case using only fully cited classes ($1.09B) support that. Do not publish the mid or high figure as a headline.
+**What I would say publicly:** "$1B+ in machines" (replacement value, low case, across the machines we have inventoried). Both the low case (about $1.1B) and the mid case using only fully cited classes (about $1.1B) support that. The range (about $1B to $3B, mid about $1.9B) belongs in this method note, not in everyday headlines.
 
 ## Method (short)
 
-1. **Classify** each of the 10,115 rows into one of 59 instrument classes with transparent regex rules over `machine_type`, then `make_model` (rules and order are in `value_estimate.py`, table `SPECIFIC`). A more specific make/model hit (for example a Krios or an Orbitrap Exploris) upgrades a generic type. Rows that list three or more different instrument types in `machine_type` are valued as ONE unit of the cheapest class listed.
+1. **Classify** each machine row into one of 59 instrument classes with transparent regex rules over `machine_type`, then `make_model` (rules and order are in `value_estimate.py`, table `SPECIFIC`). A more specific make/model hit (for example a Krios or an Orbitrap Exploris) upgrades a generic type. Rows that list three or more different instrument types in `machine_type` are valued as ONE unit of the cheapest class listed.
 2. **Price** each class with a low / mid / high per-unit price from public sources (table below; every class has the URLs it rests on). Sources are purchase records (federal, university board approvals, UK/EU tenders), vendor list prices (for example Illumina list prices via CAP TODAY, Government Scientific Source list prices), and buyer guides that cite those. Where a class had one data point only, low = mid = high. Where a source gave no endpoint, the endpoint is an analyst choice and the class is marked `partial`.
 3. **Count** one unit per row. A row is one machine entry. 153 priced rows list two or more models in `make_model` and are NOT multiplied, which is conservative.
 4. **Sum.** Low, mid and high are the sums of the class prices. No depreciation, no installation or service, no facility buildout (Titan Krios projects run $8-10M including renovation; I use the instrument price only).
@@ -79,7 +79,7 @@ By institution type (low / mid / high, priced rows):
 ## Caveats to keep
 
 - **Replacement value is not idle capacity and is not market value.** It is what the machines would cost to buy new at typical public prices. It says how much equipment is in the inventory, not how much is unused.
-- **Prices are secondary-sourced.** They came from web searches on Dec 5, 2026: buyer guides, vendor listings and public purchase records. Some guides are vendor-written, and at least one was labeled AI-assisted. They are not quotes. Before citing any number beyond "over $1 billion", spot-check the top 12 classes (they are 66% of the total).
+- **Prices are secondary-sourced.** They came from web searches on Dec 5, 2026: buyer guides, vendor listings and public purchase records. Some guides are vendor-written, and at least one was labeled AI-assisted. They are not quotes. Before citing any number beyond "$1B+ in machines", spot-check the top 12 classes (they are 66% of the total).
 - Foreign-currency sources (UK and EU tenders for Glacios and TEM, a Chinese procurement record for the high-pressure freezer) were converted at rough rates (about 1.28 USD/GBP, 1.08 USD/EUR) and are marked `partial`.
 - Some rows may be the same physical machine listed by two facilities, or decommissioned machines. The build already merges obvious duplicates (`merged_duplicates` column), nothing more.
 - Rows are not weighted by number of units: a row that says "six printers" counts once.

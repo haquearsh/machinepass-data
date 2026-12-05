@@ -5,7 +5,7 @@
   "created": "2026-12-05",
   "profile": "tabular-data-package",
   "homepage": "https://github.com/haquearsh/machinepass-data",
-  "description": "Public inventory of 10,115 research and fabrication machines at 560 U.S. universities and related institutions (53 U.S. states and territories), with 17,044 published external rate lines and 218 taxonomy entries. Version 0.1.0, from the locked MachinePass set built December 4, 2026 (Pacific time) and cut for public release December 5, 2026 (Pacific time). Personal contacts and internal rates are not included. License: CC BY 4.0.",
+  "description": "Public inventory of 8,000+ research and fabrication machines at 300+ U.S. universities and related institutions (50+ U.S. states and territories), with published external rate lines and taxonomy entries. Estimated replacement value is $1B+ in machines. Version 0.1.0, from the locked MachinePass set built December 4, 2026 (Pacific time) and cut for public release December 5, 2026 (Pacific time). Personal contacts and internal rates are not included. License: CC BY 4.0.",
   "licenses": [
     {
       "name": "CC-BY-4.0",

@@ -12,7 +12,7 @@ The CC BY 4.0 license in `LICENSE` covers the compilation, structure, normalizat
 
 Rows were compiled from publicly posted core-facility, shop, and recharge pages, including published fee tables, and then deduplicated. Institution names were aligned to a canonical list. Research universities were matched to the NSF Higher Education Research and Development (HERD) FY2025 ranking when they appear on that list. Coordinates are institution or city centroids, not the location of a specific room.
 
-This public folder is a cleaned cut of the locked MachinePass inventory dated December 4, 2026 (Pacific time). The 10,115 machine ids and 560 institution names in this release are identical to that lock.
+This public folder is a cleaned cut of the locked MachinePass inventory dated December 4, 2026 (Pacific time). The machine ids and institution names in this release are identical to that lock.
 
 No values were invented to fill blanks. Printed multiplier formulas were kept as text and were not converted into dollar amounts.
 
@@ -28,7 +28,7 @@ A written summary of the scan is in `SCAN_REPORT.md`.
 ## Known limits
 
 - The inventory is compiled from public pages and can be incomplete or out of date. Some fee tables predate 2024 (`stale_pre_2024`).
-- `official_request_url` is filled only when a request, booking, or access-policy link could be identified (2,407 of 10,115 machines in this version). A blank field does not mean the facility has no official channel.
+- `official_request_url` is filled only when a request, booking, or access-policy link could be identified (about a quarter of machines in this version). A blank field does not mean the facility has no official channel.
 - Some `access_path` notes read a little awkwardly where a name or email was removed ("Contact the facility for..."). The meaning is still the official channel, not a person.
 - Rate rows that only had an internal amount still appear, without that amount, so the service name and fee-table URL are not lost.
 - This dataset is a snapshot. Later versions will be tagged in `CHANGELOG.md`.

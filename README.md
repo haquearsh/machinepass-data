@@ -7,7 +7,7 @@ A public inventory of research and fabrication machines at U.S. universities and
 
 **Version:** 0.1.0, released Saturday, December 5, 2026 (Pacific time)
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
-**Counts:** 10,115 machines at 560 institutions, across 53 U.S. states and territories.
+**Counts:** 8,000+ machines at 300+ institutions across 50+ U.S. states and territories. **$1B+ in machines (estimated).** Method: [`docs/value-estimate.md`](docs/value-estimate.md).
 
 ## What is in the download
 
@@ -32,7 +32,7 @@ Column-by-column definitions are in `DATA_DICTIONARY.md`. How the data was built
 - A contacts table (that data exists for internal use and is not part of this release)
 - Search-index text
 
-Each machine keeps official facility or institution request links: `source_url`, `fee_table_url`, and, when we could identify one, `official_request_url` (an iLab page, a request or booking form, or the facility's own access-policy page). 2,407 of 10,115 machines have an `official_request_url` in this version. If that field is blank, use the facility's `source_url` or `fee_table_url`.
+Each machine keeps official facility or institution request links: `source_url`, `fee_table_url`, and, when we could identify one, `official_request_url` (an iLab page, a request or booking form, or the facility's own access-policy page). About a quarter of machines have an `official_request_url` in this version. If that field is blank, use the facility's `source_url` or `fee_table_url`.
 
 Bulk copying of this dataset is allowed under CC BY 4.0, with attribution. Please do not use it to send unsolicited mass outreach to universities. Send requests through each school's official request channel.
 

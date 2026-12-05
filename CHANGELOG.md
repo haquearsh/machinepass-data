@@ -4,8 +4,9 @@
 
 First public snapshot.
 
-- 10,115 machines at 560 institutions (53 U.S. states and territories)
-- 17,044 rate lines, with internal-rate fields removed
+- 8,000+ machines at 300+ institutions (50+ U.S. states and territories)
+- $1B+ in machines (estimated); see `docs/value-estimate.md`
+- Published external rate lines, with internal-rate fields removed
 - Institutions and taxonomy tables
 - CSV and JSON for every table
 - CC BY 4.0 license, data dictionary, provenance, and citation file
