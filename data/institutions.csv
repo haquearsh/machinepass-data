@@ -1,561 +1,395 @@
 institution,institution_type,herd_rank,state,city,lat,lon,geo_precision,machines,machines_with_fee_table,rate_lines,has_published_rates
-10BitWorks,makerspace_or_shop,,TX,San Antonio,29.4241,-98.4936,city,9,0,3,true
-AFFOA (Advanced Functional Fabrics of America),mep_or_manufacturing_network,,MA,Bedford,42.4906,-71.2762,city,1,0,0,false
-AIM Photonics (American Institute for Manufacturing Integrated Photonics),mep_or_manufacturing_network,,NY,Albany,42.6526,-73.7562,city,45,0,0,false
-ARM Institute (Advanced Robotics for Manufacturing),mep_or_manufacturing_network,,PA,Pittsburgh,40.4406,-79.9959,city,1,0,0,false
-ARMI | BioFabUSA (Advanced Regenerative Manufacturing Institute),mep_or_manufacturing_network,,NH,Manchester,42.9956,-71.4548,city,1,0,0,false
 Abilene Christian U.,university_or_academic_medical (HERD),409,TX,Abilene,32.4487,-99.7331,city,9,9,3,true
-Ace Makerspace,makerspace_or_shop,,CA,Oakland,37.8044,-122.2712,city,11,0,2,true
 Alabama A&M U.,university_or_academic_medical (HERD),324,AL,Normal,32.8067,-86.7911,state,12,12,12,true
-Alabama Training Network (ATN),mep_or_manufacturing_network,,AL,Montgomery,32.3792,-86.3077,city,1,0,0,false
-Alaska MEP,mep_or_manufacturing_network,,AK,,63.5888,-154.4931,state,1,0,0,false
 Albert Einstein C. of Medicine,university_or_academic_medical (HERD),104,NY,Bronx,40.8448,-73.8648,city,36,36,56,true
+Albizu U.,university_or_academic_medical (HERD),855,PR,,18.2208,-66.5901,state,1,1,0,false
 Alfred U.,university_or_academic_medical (HERD),452,NY,,42.1657,-74.9481,state,33,33,82,true
-Alliance for Manufacturing and Technology (AM&T),mep_or_manufacturing_network,,NY,Binghamton,42.0987,-75.918,city,1,0,0,false
-America Makes,mep_or_manufacturing_network,,OH,Youngstown,41.0998,-80.6495,city,1,0,0,false
-American U.,university_or_academic_medical (HERD),198,DC,Washington,38.9072,-77.0369,city,1,1,3,true
-Ames National Laboratory,other_org,,IA,Ames,42.0308,-93.6319,city,4,4,3,true
+American U.,university_or_academic_medical (HERD),198,DC,Washington,38.9072,-77.0369,city,3,3,6,true
+Amherst C.,university_or_academic_medical (HERD),417,MA,,42.2304,-71.5301,state,1,1,3,true
 Andrews U.,university_or_academic_medical (HERD),634,MI,Berrien Springs,43.3266,-84.5361,state,2,2,2,true
-Appalachian State U.,university_or_academic_medical (HERD),338,NC,Boone,35.6301,-79.8064,state,4,4,4,true
-Arch Reactor,makerspace_or_shop,,MO,St. Louis,38.627,-90.1994,city,8,0,0,false
-Argonne National Laboratory,makerspace_or_shop,,IL,Lemont,41.6736,-87.9867,city,4,0,1,true
-Arizona Manufacturing Extension Partnership (Arizona MEP),mep_or_manufacturing_network,,AZ,Phoenix,33.4484,-112.074,city,1,0,0,false
-Arizona State U.,university_or_academic_medical (HERD),33,AZ,Tempe,33.4255,-111.94,city,57,53,95,true
-Arkansas Manufacturing Solutions,mep_or_manufacturing_network,,AR,Little Rock,34.7465,-92.2896,city,1,0,0,false
-"Arkansas State U., Jonesboro",university_or_academic_medical (HERD),305,AR,Jonesboro,35.8423,-90.7043,city,15,15,19,true
-Art Design Xchange (ADX),makerspace_or_shop,,OR,Portland,45.5152,-122.6784,city,13,0,1,true
-Artisans Asylum,makerspace_or_shop,,MA,Brighton,42.3464,-71.1626,city,10,0,13,true
-Asmbly Makerspace,makerspace_or_shop,,TX,Austin,30.2672,-97.7431,city,18,0,5,true
-"Auburn U., Auburn",university_or_academic_medical (HERD),89,AL,Auburn,32.6099,-85.4808,city,18,7,11,true
-Augusta U.,university_or_academic_medical (HERD),152,GA,Augusta,33.4735,-82.0105,city,24,24,119,true
+Angelo State U.,university_or_academic_medical (HERD),672,TX,,31.0545,-97.5635,state,13,13,13,true
+Appalachian State U.,university_or_academic_medical (HERD),338,NC,Boone,35.6301,-79.8064,state,11,11,4,true
+Arizona State U.,university_or_academic_medical (HERD),33,AZ,Tempe,33.4255,-111.94,city,60,58,106,true
+"Arkansas State U., Jonesboro",university_or_academic_medical (HERD),305,AR,Jonesboro,35.8423,-90.7043,city,15,15,18,true
+Arkansas Tech U.,university_or_academic_medical (HERD),781,AR,,34.9697,-92.3731,state,14,14,23,true
+"Auburn U., Auburn",university_or_academic_medical (HERD),89,AL,Auburn,32.6099,-85.4808,city,18,18,24,true
+Augusta U.,university_or_academic_medical (HERD),152,GA,Augusta,33.4735,-82.0105,city,29,29,125,true
+Augustana U.,university_or_academic_medical (HERD),724,SD,,44.2998,-99.4388,state,2,2,2,true
 Austin Peay State U.,university_or_academic_medical (HERD),446,TN,Clarksville,36.5298,-87.3595,city,9,9,2,true
-Autodesk Technology Centers,mep_or_manufacturing_network,,,,,,,1,0,0,false
 Ball State U.,university_or_academic_medical (HERD),355,IN,Muncie,40.1934,-85.3864,city,5,5,3,true
-Baltimore Underground Science Space (BUGSS),makerspace_or_shop,,MD,Baltimore,39.2904,-76.6122,city,10,0,5,true
-Baylor C. of Medicine,university_or_academic_medical (HERD),45,TX,Houston,29.7604,-95.3698,city,34,30,38,true
-Baylor U.,university_or_academic_medical (HERD),166,TX,Waco,31.5493,-97.1467,city,27,27,45,true
-BioLabs,mep_or_manufacturing_network,,,,,,,1,0,0,false
-BioMADE (Bioindustrial Manufacturing and Design Ecosystem),mep_or_manufacturing_network,,MN,St. Paul,44.9537,-93.09,city,1,0,0,false
-Boise State U.,university_or_academic_medical (HERD),203,ID,Boise,43.615,-116.2023,city,88,88,127,true
-Boston C.,university_or_academic_medical (HERD),189,MA,Chestnut Hill,42.3309,-71.1662,city,1,1,4,true
-Boston Children's Hospital (Harvard Digestive Disease Center),other_org,,MA,Boston,42.3601,-71.0589,city,16,16,8,true
-Boston U.,university_or_academic_medical (HERD),47,MA,Boston,42.3601,-71.0589,city,22,20,32,true
-Brandeis U.,university_or_academic_medical (HERD),178,MA,Waltham,42.3765,-71.2356,city,2,2,15,true
-"Brigham Young U., Provo",university_or_academic_medical (HERD),156,UT,Provo,40.2338,-111.6585,city,19,19,82,true
-Brookhaven National Laboratory,other_org,,NY,Upton,40.8695,-72.8868,city,18,14,16,true
-Brown U.,university_or_academic_medical (HERD),93,RI,Providence,41.824,-71.4128,city,75,65,97,true
+Baylor C. of Medicine,university_or_academic_medical (HERD),45,TX,Houston,29.7604,-95.3698,city,22,21,40,true
+Baylor U.,university_or_academic_medical (HERD),166,TX,Waco,31.5493,-97.1467,city,40,40,63,true
+Biola U.,university_or_academic_medical (HERD),827,CA,,36.7783,-119.4179,state,34,34,0,false
+Boise State U.,university_or_academic_medical (HERD),203,ID,Boise,43.615,-116.2023,city,101,101,133,true
+Boston C.,university_or_academic_medical (HERD),189,MA,Chestnut Hill,42.3309,-71.1662,city,15,15,24,true
+Boston U.,university_or_academic_medical (HERD),47,MA,Boston,42.3601,-71.0589,city,59,59,70,true
+Brandeis U.,university_or_academic_medical (HERD),178,MA,Waltham,42.3765,-71.2356,city,34,34,33,true
+"Brigham Young U., Provo",university_or_academic_medical (HERD),156,UT,Provo,40.2338,-111.6585,city,9,9,36,true
+Brown U.,university_or_academic_medical (HERD),93,RI,Providence,41.824,-71.4128,city,52,52,76,true
 C. Charleston,university_or_academic_medical (HERD),410,SC,,33.8569,-80.945,state,16,16,4,true
-CESMII — The Smart Manufacturing Institute,mep_or_manufacturing_network,,CA,Los Angeles,34.0522,-118.2437,city,1,0,0,false
-"CITEC, Inc.",mep_or_manufacturing_network,,NY,Potsdam,44.6698,-74.9813,city,1,0,0,false
-CONNSTEP,mep_or_manufacturing_network,,CT,Hartford,41.7658,-72.6734,city,1,0,0,false
-CRASH Space,makerspace_or_shop,,CA,Culver City,34.0211,-118.3965,city,15,0,0,false
 "CUNY, Advanced Science Research Center",university_or_academic_medical (HERD),304,NY,New York,40.7128,-74.006,city,129,129,426,true
-"CUNY, C. Staten Island",university_or_academic_medical (HERD),405,NY,Staten Island,40.5795,-74.1502,city,6,6,2,true
-"CUNY, City C.",university_or_academic_medical (HERD),196,NY,New York,40.7128,-74.006,city,1,1,2,true
-"CUNY, Graduate Center",university_or_academic_medical (HERD),205,NY,New York,40.7128,-74.006,city,150,150,205,true
+"CUNY, C. Staten Island",university_or_academic_medical (HERD),405,NY,Staten Island,40.5795,-74.1502,city,12,12,2,true
+"CUNY, City C.",university_or_academic_medical (HERD),196,NY,New York,40.7128,-74.006,city,6,6,2,true
+"CUNY, Graduate Center",university_or_academic_medical (HERD),205,NY,New York,40.7128,-74.006,city,172,172,205,true
 "CUNY, Hunter C.",university_or_academic_medical (HERD),239,NY,New York,40.7128,-74.006,city,30,30,27,true
-Calhoun Community College,college_core,,AL,Tanner,34.7331,-86.9686,city,1,0,0,false
-California Institute of Technology,university_or_academic_medical (HERD),85,CA,Pasadena,34.1478,-118.1445,city,74,65,51,true
-California Manufacturing Technology Consulting (CMTC) — former NIST MEP Center,mep_or_manufacturing_network,,CA,Redondo Beach,33.8492,-118.3884,city,1,0,0,false
-"California Polytechnic State U., San Luis Obispo",university_or_academic_medical (HERD),249,CA,San Luis Obispo,36.7783,-119.4179,state,10,10,12,true
+California Institute of Technology,university_or_academic_medical (HERD),85,CA,Pasadena,34.1478,-118.1445,city,65,64,61,true
+"California Polytechnic State U., San Luis Obispo",university_or_academic_medical (HERD),249,CA,San Luis Obispo,36.7783,-119.4179,state,13,13,13,true
+"California State U., Chico",university_or_academic_medical (HERD),396,CA,,36.7783,-119.4179,state,1,1,0,false
 "California State U., Long Beach",university_or_academic_medical (HERD),281,CA,Long Beach,33.7701,-118.1937,city,1,1,1,true
-"California State U., Los Angeles",university_or_academic_medical (HERD),366,CA,Los Angeles,34.0522,-118.2437,city,11,11,4,true
+"California State U., Los Angeles",university_or_academic_medical (HERD),366,CA,Los Angeles,34.0522,-118.2437,city,14,14,8,true
 "California State U., San Marcos",university_or_academic_medical (HERD),353,CA,,36.7783,-119.4179,state,4,4,11,true
 "California State U., Stanislaus",university_or_academic_medical (HERD),482,CA,Turlock,37.4947,-120.8466,city,30,30,128,true
-Carnegie Mellon U.,university_or_academic_medical (HERD),67,PA,Pittsburgh,40.4406,-79.9959,city,80,75,95,true
-Case Western Reserve U.,university_or_academic_medical (HERD),57,OH,Cleveland,41.4993,-81.6944,city,22,14,77,true
-Catalyst Connection,mep_or_manufacturing_network,,PA,Pittsburgh,40.4406,-79.9959,city,1,0,0,false
-Cedars-Sinai Medical Center,other_org,,CA,Los Angeles,34.0522,-118.2437,city,3,3,5,true
-Center for Economic Growth,mep_or_manufacturing_network,,NY,Albany,42.6526,-73.7562,city,1,0,0,false
-Center for Industrial Research and Service (CIRAS),mep_or_manufacturing_network,,IA,Ames,42.0308,-93.6319,city,2,0,0,false
+Carnegie Mellon U.,university_or_academic_medical (HERD),67,PA,Pittsburgh,40.4406,-79.9959,city,47,47,55,true
+Case Western Reserve U.,university_or_academic_medical (HERD),57,OH,Cleveland,41.4993,-81.6944,city,11,11,72,true
 Central Michigan U.,university_or_academic_medical (HERD),292,MI,Mount Pleasant,43.5978,-84.7675,city,10,10,8,true
-Central New York Technology Development Organization (TDO),mep_or_manufacturing_network,,NY,Liverpool,43.1062,-76.2177,city,1,0,0,false
-Central Wyoming College,other_org,,WY,Riverton,42.7559,-107.3025,state,2,2,8,true
 Chapman U.,university_or_academic_medical (HERD),246,CA,Irvine,33.6846,-117.8265,city,22,22,34,true
 Charles R. Drew U. of Medicine and Science,university_or_academic_medical (HERD),294,CA,Los Angeles,34.0522,-118.2437,city,3,3,33,true
-Chicago Public Library,public_library,,IL,Chicago,41.8781,-87.6298,city,5,0,0,false
-Children's Hospital of Philadelphia (CHOP Research Institute),other_org,,PA,Philadelphia,39.9526,-75.1652,city,3,3,4,true
-City of Hope Comprehensive Cancer Center (Beckman Research Institute),cancer_center_or_federal_lab,,CA,Duarte,34.1395,-117.9773,city,1,1,8,true
-Clemson U.,university_or_academic_medical (HERD),97,SC,Clemson,34.6834,-82.8374,city,51,46,72,true
-Cleveland State U.,university_or_academic_medical (HERD),186,OH,Cleveland,41.4993,-81.6944,city,4,4,3,true
+Clemson U.,university_or_academic_medical (HERD),97,SC,Clemson,34.6834,-82.8374,city,30,30,57,true
+Cleveland State U.,university_or_academic_medical (HERD),186,OH,Cleveland,41.4993,-81.6944,city,11,11,3,true
 Coastal Carolina U.,university_or_academic_medical (HERD),451,SC,Conway,33.836,-79.0478,city,31,31,35,true
-Cold Spring Harbor Laboratory,cancer_center_or_federal_lab,,NY,Cold Spring Harbor,40.8715,-73.4568,city,2,1,12,true
-Colorado School of Mines,university_or_academic_medical (HERD),171,CO,Golden,39.7555,-105.2211,city,40,40,55,true
-"Colorado State U., Fort Collins",university_or_academic_medical (HERD),80,CO,Fort Collins,40.5853,-105.0844,city,48,39,50,true
-Columbia U. in the City of New York,university_or_academic_medical (HERD),21,NY,New York,40.7128,-74.006,city,62,53,68,true
-Connecticut State Community College,college_core,,CT,Farmington,41.7198,-72.832,city,1,0,0,false
-Cornell U.,university_or_academic_medical (HERD),13,NY,Ithaca,42.444,-76.5019,city,152,149,263,true
-Counter Culture Labs,makerspace_or_shop,,CA,Oakland,37.8044,-122.2712,city,13,0,0,false
+Coe C.,university_or_academic_medical (HERD),779,IA,,42.0115,-93.2105,state,8,8,2,true
+Colorado School of Mines,university_or_academic_medical (HERD),171,CO,Golden,39.7555,-105.2211,city,102,102,119,true
+"Colorado State U., Fort Collins",university_or_academic_medical (HERD),80,CO,Fort Collins,40.5853,-105.0844,city,84,84,68,true
+Columbia U. in the City of New York,university_or_academic_medical (HERD),21,NY,New York,40.7128,-74.006,city,64,56,71,true
+Cornell U.,university_or_academic_medical (HERD),13,NY,Ithaca,42.444,-76.5019,city,157,154,281,true
 Creighton U.,university_or_academic_medical (HERD),285,NE,Omaha,41.2565,-95.9345,city,35,35,68,true
-CyManII (Cybersecurity Manufacturing Innovation Institute),mep_or_manufacturing_network,,TX,San Antonio,29.4241,-98.4936,city,1,0,0,false
-DOE Atmospheric Radiation Measurement user facility,multi_institution_entry,,,,,,,1,0,0,false
-Dallas Makerspace,makerspace_or_shop,,TX,Carrollton,32.9756,-96.8899,city,19,0,11,true
-Dana-Farber Cancer Institute,cancer_center_or_federal_lab,,MA,Boston,42.3601,-71.0589,city,2,2,58,true
-Dartmouth C. and Dartmouth Hitchcock Medical Center,university_or_academic_medical (HERD),87,NH,Hanover and Lebanon,43.7022,-72.2896,city,13,4,18,true
-Decatur Makers,makerspace_or_shop,,GA,Decatur,33.7748,-84.2963,city,1,0,0,false
-Delaware Manufacturing Extension Partnership (DEMEP),mep_or_manufacturing_network,,DE,Newark,39.6837,-75.7497,city,1,0,0,false
-Delaware Valley Industrial Resource Center (DVIRC),mep_or_manufacturing_network,,PA,Philadelphia,39.9526,-75.1652,city,1,0,0,false
-Denver Public Library,public_library,,CO,Denver,39.7392,-104.9903,city,6,0,0,false
-Desert Research Institute,university_or_academic_medical (HERD),268,NV,Reno,39.5296,-119.8138,city,12,12,12,true
-Detroit Public Library,public_library,,MI,Detroit,42.3314,-83.0458,city,3,0,0,false
-District of Columbia Public Library,public_library,,DC,Washington,38.9072,-77.0369,city,4,0,0,false
+Dartmouth C. and Dartmouth Hitchcock Medical Center,university_or_academic_medical (HERD),87,NH,Hanover and Lebanon,43.7022,-72.2896,city,14,13,37,true
+DePauw U.,university_or_academic_medical (HERD),864,IN,,39.8494,-86.2583,state,7,7,24,true
 Drexel U.,university_or_academic_medical (HERD),159,PA,Philadelphia,39.9526,-75.1652,city,14,14,25,true
-Duke U.,university_or_academic_medical (HERD),15,NC,Durham,35.994,-78.8986,city,43,39,69,true
-EPIXC (Electrified Processes for Industrial eXCellence),mep_or_manufacturing_network,,AZ,Tempe,33.4255,-111.94,city,1,0,0,false
+Duke U.,university_or_academic_medical (HERD),15,NC,Durham,35.994,-78.8986,city,45,44,68,true
 East Carolina U.,university_or_academic_medical (HERD),214,NC,Greenville,35.6127,-77.3664,city,7,7,56,true
 East Central U.,university_or_academic_medical (HERD),763,OK,Ada,35.5653,-96.9289,state,4,4,11,true
-East Tennessee State U.,university_or_academic_medical (HERD),241,TN,Johnson City,36.3134,-82.3535,city,2,2,12,true
+East Stroudsburg U. Pennsylvania,university_or_academic_medical (HERD),491,PA,,40.5908,-77.2098,state,1,1,0,false
+East Tennessee State U.,university_or_academic_medical (HERD),241,TN,Johnson City,36.3134,-82.3535,city,4,4,22,true
+Eastern Illinois U.,university_or_academic_medical (HERD),680,IL,,40.3495,-88.9861,state,6,6,6,true
 Eastern Washington U.,university_or_academic_medical (HERD),564,WA,Cheney,47.4009,-121.4905,state,4,4,8,true
 Embry-Riddle Aeronautical U.,university_or_academic_medical (HERD),260,FL,Daytona Beach,27.7663,-81.6868,state,1,1,2,true
-Emory U.,university_or_academic_medical (HERD),30,GA,Atlanta,33.749,-84.388,city,26,22,87,true
-Enterprise Minnesota,mep_or_manufacturing_network,,MN,Minneapolis,44.9778,-93.265,city,1,0,0,false
-Eugene Makerspace,makerspace_or_shop,,OR,Eugene,44.0521,-123.0868,city,1,0,0,false
-Fat Cat Fab Lab,makerspace_or_shop,,NY,New York,40.7128,-74.006,city,11,0,4,true
-Fermi National Accelerator Laboratory,makerspace_or_shop,,IL,Batavia,41.85,-88.3126,city,1,0,0,false
-First Flight Venture Center,mep_or_manufacturing_network,,NC,Durham,35.994,-78.8986,city,6,0,2,true
-Florence-Darlington Technical College,college_core,,SC,Florence,34.1954,-79.7626,city,9,0,0,false
-Florida A&M U.,university_or_academic_medical (HERD),195,FL,Tallahassee,30.4383,-84.2807,city,19,4,6,true
-Florida Atlantic U.,university_or_academic_medical (HERD),192,FL,Boca Raton,26.3683,-80.1289,city,1,1,10,true
-Florida Gulf Coast U.,university_or_academic_medical (HERD),306,FL,Fort Myers,26.6406,-81.8723,city,16,16,62,true
+Emory U.,university_or_academic_medical (HERD),30,GA,Atlanta,33.749,-84.388,city,52,51,187,true
+Florida A&M U.,university_or_academic_medical (HERD),195,FL,Tallahassee,30.4383,-84.2807,city,4,4,6,true
+Florida Atlantic U.,university_or_academic_medical (HERD),192,FL,Boca Raton,26.3683,-80.1289,city,24,24,45,true
+Florida Gulf Coast U.,university_or_academic_medical (HERD),306,FL,Fort Myers,26.6406,-81.8723,city,13,13,59,true
 Florida Institute of Technology,university_or_academic_medical (HERD),323,FL,Melbourne,27.7663,-81.6868,state,3,3,11,true
 Florida International U.,university_or_academic_medical (HERD),108,FL,Miami,25.7617,-80.1918,city,47,47,105,true
-Florida State U.,university_or_academic_medical (HERD),76,FL,Tallahassee,30.4383,-84.2807,city,17,11,26,true
-FloridaMakes,mep_or_manufacturing_network,,FL,Orlando,28.5383,-81.3792,city,1,0,0,false
-Fred Hutchinson Cancer Center,college_core,,WA,Seattle,47.6062,-122.3321,city,11,4,48,true
-Freeside Atlanta,makerspace_or_shop,,GA,Atlanta,33.749,-84.388,city,4,0,1,true
-FutureTEX — The Textile Futures Institute,mep_or_manufacturing_network,,NC,Belmont,35.2429,-81.0373,city,1,0,0,false
-Fuzehub,mep_or_manufacturing_network,,NY,Albany,42.6526,-73.7562,city,1,0,0,false
-GENEDGE,mep_or_manufacturing_network,,VA,Martinsville,36.6915,-79.8725,city,1,0,0,false
-General Atomics (DIII-D National Fusion Facility),makerspace_or_shop,,CA,San Diego,32.7157,-117.1611,city,1,0,0,false
-Genspace,makerspace_or_shop,,NY,Brooklyn,40.6782,-73.9442,city,12,0,0,false
-George Washington U.,university_or_academic_medical (HERD),91,DC,Washington,38.9072,-77.0369,city,22,16,49,true
-Georgetown U.,university_or_academic_medical (HERD),98,DC,Washington,38.9072,-77.0369,city,19,10,18,true
-Georgia Institute of Technology,university_or_academic_medical (HERD),14,GA,Atlanta,33.749,-84.388,city,57,54,58,true
-Georgia Institute of Technology / JSNN,multi_institution_entry,,,,,,,1,0,0,false
-Georgia Manufacturing Extension Partnership (GaMEP) at Georgia Tech,mep_or_manufacturing_network,,GA,Atlanta,33.749,-84.388,city,1,0,0,false
+Florida State U.,university_or_academic_medical (HERD),76,FL,Tallahassee,30.4383,-84.2807,city,9,5,6,true
+Furman U.,university_or_academic_medical (HERD),479,SC,,33.8569,-80.945,state,4,4,9,true
+George Washington U.,university_or_academic_medical (HERD),91,DC,Washington,38.9072,-77.0369,city,23,22,80,true
+Georgetown U.,university_or_academic_medical (HERD),98,DC,Washington,38.9072,-77.0369,city,10,10,18,true
+Georgia Institute of Technology,university_or_academic_medical (HERD),14,GA,Atlanta,33.749,-84.388,city,57,55,62,true
 Georgia Southern U.,university_or_academic_medical (HERD),242,GA,,32.6415,-83.4426,state,4,4,4,true
-Georgia State U.,university_or_academic_medical (HERD),131,GA,Atlanta,33.749,-84.388,city,6,6,15,true
-Gladstone Institutes,other_org,,CA,San Francisco,37.7749,-122.4194,city,9,9,9,true
+Georgia State U.,university_or_academic_medical (HERD),131,GA,Atlanta,33.749,-84.388,city,17,17,26,true
 Gonzaga U.,university_or_academic_medical (HERD),704,WA,Spokane,47.4009,-121.4905,state,3,3,4,true
-Grand Valley State U.,university_or_academic_medical (HERD),414,MI,Muskegon,43.3266,-84.5361,state,10,10,17,true
-Greentown Labs,mep_or_manufacturing_network,,TX,Houston,29.7604,-95.3698,city,25,0,0,false
-Greenville Technical College,college_core,,SC,Greenville,34.8526,-82.394,city,4,0,0,false
+Grand Valley State U.,university_or_academic_medical (HERD),414,MI,Muskegon,43.3266,-84.5361,state,11,11,17,true
 Hamilton C.,university_or_academic_medical (HERD),578,NY,Clinton,42.1657,-74.9481,state,2,2,6,true
-Harvard U.,university_or_academic_medical (HERD),18,MA,Cambridge,42.3736,-71.1097,city,57,51,176,true
-HeatSync Labs,makerspace_or_shop,,AZ,Mesa,33.4152,-111.8315,city,3,0,0,false
-Hive76,makerspace_or_shop,,PA,Philadelphia,39.9526,-75.1652,city,11,0,3,true
-Hospital for Special Surgery (HSS),other_org,,NY,New York,40.7128,-74.006,city,2,2,43,true
-Houston Methodist Research Institute,other_org,,TX,Houston,29.7604,-95.3698,city,6,6,5,true
-Houston Public Library,public_library,,TX,Houston,29.7604,-95.3698,city,4,0,0,false
-Howard U.,university_or_academic_medical (HERD),179,DC,Washington,38.9072,-77.0369,city,15,5,11,true
-IACMI (Institute for Advanced Composites Manufacturing Innovation),mep_or_manufacturing_network,,TN,Knoxville,35.9606,-83.9207,city,11,0,0,false
-INNOVATE Hawaii,mep_or_manufacturing_network,,HI,Honolulu,21.3069,-157.8583,city,1,0,0,false
-Icahn School of Medicine at Mount Sinai,university_or_academic_medical (HERD),37,NY,,42.1657,-74.9481,state,19,15,10,true
+Harvard U.,university_or_academic_medical (HERD),18,MA,Cambridge,42.3736,-71.1097,city,54,53,191,true
+Howard U.,university_or_academic_medical (HERD),179,DC,Washington,38.9072,-77.0369,city,5,5,11,true
+Icahn School of Medicine at Mount Sinai,university_or_academic_medical (HERD),37,NY,New York,40.7128,-74.006,city,40,39,21,true
 Idaho State U.,university_or_academic_medical (HERD),326,ID,Pocatello,42.8713,-112.4455,city,13,13,13,true
-Illinois Manufacturing Excellence Center (IMEC),mep_or_manufacturing_network,,IL,Peoria,40.6936,-89.589,city,1,0,0,false
-Impact Dakota,mep_or_manufacturing_network,,ND,Grand Forks,47.9253,-97.0329,city,1,0,0,false
-Impact Washington,mep_or_manufacturing_network,,WA,Everett,47.979,-122.2021,city,1,0,0,false
+Illinois Institute of Technology,university_or_academic_medical (HERD),254,IL,,40.3495,-88.9861,state,1,1,0,false
+Illinois Wesleyan U.,university_or_academic_medical (HERD),837,IL,,40.3495,-88.9861,state,2,2,7,true
 Indiana State U.,university_or_academic_medical (HERD),671,IN,Terre Haute,39.8494,-86.2583,state,12,12,17,true
 Indiana U. Pennsylvania,university_or_academic_medical (HERD),435,PA,Indiana,40.6215,-79.1525,city,4,4,1,true
-"Indiana U., Bloomington",university_or_academic_medical (HERD),40,IN,,39.8494,-86.2583,state,26,21,36,true
-"Indiana U., Indianapolis",university_or_academic_medical (HERD),193,IN,Indianapolis,39.7684,-86.1581,city,24,24,159,true
-Innovative Manufacturers Center (IMC),mep_or_manufacturing_network,,PA,Williamsport,41.2412,-77.0011,city,1,0,0,false
-Institute for Systems Biology,other_org,,WA,Seattle,47.6062,-122.3321,city,1,1,1,true
-Iowa State U.,university_or_academic_medical (HERD),79,IA,Ames,42.0308,-93.6319,city,38,29,164,true
-Ivy Tech Community College,college_core,,IN,Muncie,40.1934,-85.3864,city,8,0,0,false
-Johns Hopkins U.,university_or_academic_medical (HERD),1,MD,Baltimore,39.2904,-76.6122,city,65,47,104,true
-Joint School of Nanoscience and Nanoengineering (North Carolina A&T State University and UNC Greensboro),college_core,,NC,Greensboro,36.0726,-79.792,city,86,0,0,false
-Kansas Manufacturing Solutions,mep_or_manufacturing_network,,KS,Shawnee,39.0228,-94.7152,city,1,0,0,false
-Kansas State U.,university_or_academic_medical (HERD),122,KS,Manhattan,39.1836,-96.5717,city,10,10,25,true
-Kent State U.,university_or_academic_medical (HERD),227,OH,Kent,41.1537,-81.3579,city,16,16,32,true
-Kentucky Manufacturing Extension Partnership (KY-MEP),mep_or_manufacturing_network,,KY,Louisville,38.2527,-85.7585,city,1,0,0,false
-LIFT,mep_or_manufacturing_network,,MI,Detroit,42.3314,-83.0458,city,2,0,0,false
-La Jolla Institute for Immunology,other_org,,CA,San Diego,32.7157,-117.1611,city,14,14,12,true
-LabCentral,mep_or_manufacturing_network,,MA,Cambridge,42.3736,-71.1097,city,68,0,0,false
+"Indiana U., Bloomington",university_or_academic_medical (HERD),40,IN,Bloomington,39.8494,-86.2583,state,51,51,85,true
+"Indiana U., East",university_or_academic_medical (HERD),878,IN,,39.8494,-86.2583,state,2,2,0,false
+"Indiana U., Indianapolis",university_or_academic_medical (HERD),193,IN,Indianapolis,39.7684,-86.1581,city,31,31,99,true
+"Indiana U., Northwest",university_or_academic_medical (HERD),784,IN,,39.8494,-86.2583,state,3,3,6,true
+"Indiana U., South Bend",university_or_academic_medical (HERD),685,IN,,39.8494,-86.2583,state,4,4,11,true
+Indiana Wesleyan U.,university_or_academic_medical (HERD),770,IN,,39.8494,-86.2583,state,10,10,16,true
+Iowa State U.,university_or_academic_medical (HERD),79,IA,Ames,42.0308,-93.6319,city,16,16,28,true
+Ithaca C.,university_or_academic_medical (HERD),782,NY,,42.1657,-74.9481,state,13,13,10,true
+Jacksonville State U.,university_or_academic_medical (HERD),814,AL,,32.8067,-86.7911,state,1,1,0,false
+Jacksonville U.,university_or_academic_medical (HERD),914,FL,,27.7663,-81.6868,state,1,1,0,false
+Johns Hopkins U.,university_or_academic_medical (HERD),1,MD,Baltimore,39.2904,-76.6122,city,62,53,106,true
+Kansas State U.,university_or_academic_medical (HERD),122,KS,Manhattan,39.1836,-96.5717,city,14,14,43,true
+Kennesaw State U.,university_or_academic_medical (HERD),228,GA,,32.6415,-83.4426,state,6,6,0,false
+Kent State U.,university_or_academic_medical (HERD),227,OH,Kent,41.1537,-81.3579,city,34,34,32,true
 Lake Superior State U.,university_or_academic_medical (HERD),519,MI,,43.3266,-84.5361,state,2,2,7,true
-Lawrence Berkeley National Laboratory,makerspace_or_shop,,CA,Berkeley,37.8715,-122.273,city,5,0,1,true
-Lawrence Technological U.,university_or_academic_medical (HERD),391,MI,Southfield,42.4734,-83.2219,city,8,8,40,true
-Lehigh U.,university_or_academic_medical (HERD),224,PA,Bethlehem,40.6259,-75.3705,city,26,26,26,true
+Lehigh U.,university_or_academic_medical (HERD),224,PA,Bethlehem,40.6259,-75.3705,city,24,24,0,false
 Lewis-Clark State College,other_org,,ID,Lewiston,44.2405,-114.4788,state,5,5,10,true
 Loma Linda U.,university_or_academic_medical (HERD),280,CA,Loma Linda,36.7783,-119.4179,state,1,1,6,true
-Los Angeles Public Library,public_library,,CA,Los Angeles,34.0522,-118.2437,city,6,0,0,false
-Louisiana Innovation Manufacturing Extension Partnership (MEP),mep_or_manufacturing_network,,LA,Baton Rouge,30.4515,-91.1871,city,1,0,0,false
-"Louisiana State U., Baton Rouge",university_or_academic_medical (HERD),82,LA,Baton Rouge,30.4515,-91.1871,city,53,48,44,true
+"Louisiana State U., Baton Rouge",university_or_academic_medical (HERD),82,LA,Baton Rouge,30.4515,-91.1871,city,75,75,95,true
 "Louisiana State U., Health Sciences Center, New Orleans",university_or_academic_medical (HERD),197,LA,New Orleans,29.9511,-90.0715,city,28,28,36,true
 "Louisiana State U., Health Sciences Center, Shreveport",university_or_academic_medical (HERD),219,LA,Shreveport,32.5252,-93.7502,city,13,13,24,true
 Louisiana Tech U.,university_or_academic_medical (HERD),272,LA,Ruston,32.5232,-92.6379,city,14,14,27,true
 "Loyola U., Chicago",university_or_academic_medical (HERD),233,IL,Maywood,41.8792,-87.8431,city,14,14,45,true
-MANTEC,mep_or_manufacturing_network,,PA,York,39.9626,-76.7277,city,1,0,0,false
-MMA-MEP Center at Itawamba Community College,mep_or_manufacturing_network,,MS,Belden,34.3101,-88.7501,city,1,0,0,false
-MMA-MEP Center at MSU Center for Advanced Vehicular Systems-Extension,mep_or_manufacturing_network,,MS,Canton,32.6126,-90.0368,city,1,0,0,false
-MMA-MEP Center at Northeast Mississippi Community College,mep_or_manufacturing_network,,MS,Corinth,34.9343,-88.5223,city,1,0,0,false
-MMA-MEP Center at Pearl River Community College,mep_or_manufacturing_network,,MS,Hattiesburg,31.3271,-89.2903,city,1,0,0,false
-MMA-MEP Center at USM- Mississippi Polymer Institute,mep_or_manufacturing_network,,MS,Hattiesburg,31.3271,-89.2903,city,1,0,0,false
-Maine Manufacturing Extension Partnership,mep_or_manufacturing_network,,ME,Augusta,44.3106,-69.7795,city,1,0,0,false
-Maker Nexus,makerspace_or_shop,,CA,Sunnyvale,37.3688,-122.0363,city,14,14,5,true
-MakerFX,makerspace_or_shop,,FL,Orlando,28.5383,-81.3792,city,14,4,5,true
-Manufacture Nevada,mep_or_manufacturing_network,,NV,Reno,39.5296,-119.8138,city,1,0,0,false
-Manufacturer's Edge,mep_or_manufacturing_network,,CO,Westminster,39.8367,-105.0372,city,1,0,0,false
-Manufacturers Resource Center (MRC),mep_or_manufacturing_network,,PA,Allentown,40.6084,-75.4902,city,1,0,0,false
-"Manufacturing & Technology Enterprise Center (MTEC, formally known as HVTDC)",mep_or_manufacturing_network,,NY,Highland,41.7209,-73.9651,city,1,0,0,false
-Manufacturing & Technology Resource Consortium (MTRC),mep_or_manufacturing_network,,NY,Stony Brook,40.9257,-73.1409,city,1,0,0,false
-Manufacturing Works,mep_or_manufacturing_network,,WY,Laramie,41.3114,-105.5911,city,1,0,0,false
-Marquette U.,university_or_academic_medical (HERD),247,WI,,44.2685,-89.6165,state,21,21,24,true
+MCPHS U.,university_or_academic_medical (HERD),856,MA,,42.2304,-71.5301,state,1,1,3,true
 Marshall U.,university_or_academic_medical (HERD),275,WV,,38.4912,-80.9545,state,6,6,13,true
-Maryland Institute College of Art,other_org,,MD,Baltimore,39.2904,-76.6122,city,1,1,1,true
-Maryland MEP,mep_or_manufacturing_network,,MD,Columbia,39.2037,-76.861,city,1,0,0,false
-Massachusetts General Hospital (CCIB DNA Core),other_org,,MA,Boston,42.3601,-71.0589,city,1,1,21,true
-Massachusetts General Hospital (Mass General Brigham),college_core,,MA,Boston,42.3601,-71.0589,city,2,0,0,false
-Massachusetts Institute of Technology,university_or_academic_medical (HERD),34,MA,Cambridge,42.3736,-71.1097,city,84,79,132,true
-Massachusetts Manufacturing Extension Partnership (MassMEP),mep_or_manufacturing_network,,MA,Auburn,42.1945,-71.8356,city,1,0,0,false
-Mayo Clinic,college_core,,MN,Rochester,44.0121,-92.4802,city,7,0,0,false
+Massachusetts Institute of Technology,university_or_academic_medical (HERD),34,MA,Cambridge,42.3736,-71.1097,city,59,59,122,true
 Medical C. Wisconsin,university_or_academic_medical (HERD),101,WI,Milwaukee,43.0389,-87.9065,city,17,17,75,true
 Medical U. South Carolina,university_or_academic_medical (HERD),106,SC,Charleston,32.7765,-79.9311,city,20,20,35,true
-Meharry Medical C.,university_or_academic_medical (HERD),325,TN,Nashville,36.1627,-86.7816,city,11,1,1,true
-Memorial Sloan Kettering Cancer Center,cancer_center_or_federal_lab,,NY,New York,40.7128,-74.006,city,4,4,27,true
-"Memorial Sloan Kettering Cancer Center, Louis V. Gerstner Jr. Graduate S. of Biomedical Sciences",university_or_academic_medical (HERD),423,NY,New York,40.7128,-74.006,city,7,7,30,true
-Miami U.,university_or_academic_medical (HERD),234,OH,Oxford,39.507,-84.7452,city,10,10,0,false
-Miami-Dade Public Library System,public_library,,FL,Miami,25.7617,-80.1918,city,6,0,0,false
-Michigan Manufacturing Technology Center (MMTC),mep_or_manufacturing_network,,MI,Plymouth,42.3714,-83.4702,city,1,0,0,false
-Michigan State U.,university_or_academic_medical (HERD),38,MI,East Lansing,42.7369,-84.4839,city,20,16,28,true
-Michigan Technological U.,university_or_academic_medical (HERD),172,MI,Houghton,47.1211,-88.569,city,8,8,22,true
-Middle Tennessee State U.,university_or_academic_medical (HERD),383,TN,Murfreesboro,35.8456,-86.3903,city,9,9,24,true
+Meharry Medical C.,university_or_academic_medical (HERD),325,TN,Nashville,36.1627,-86.7816,city,1,1,1,true
+Metropolitan State U.,university_or_academic_medical (HERD),908,MN,,45.6945,-93.9002,state,1,1,0,false
+Miami U.,university_or_academic_medical (HERD),234,OH,Oxford,39.507,-84.7452,city,6,6,0,false
+Michigan State U.,university_or_academic_medical (HERD),38,MI,East Lansing,42.7369,-84.4839,city,54,54,81,true
+Michigan Technological U.,university_or_academic_medical (HERD),172,MI,Houghton,47.1211,-88.569,city,18,18,20,true
+Middle Tennessee State U.,university_or_academic_medical (HERD),383,TN,Murfreesboro,35.8456,-86.3903,city,16,16,35,true
 Millersville University of Pennsylvania,other_org,,PA,Millersville,40.5908,-77.2098,state,5,5,6,true
-Mississippi Business Alliance (MSBA-MEP),mep_or_manufacturing_network,,MS,Jackson,32.2988,-90.1848,city,1,0,0,false
+"Minnesota State U., Mankato",university_or_academic_medical (HERD),520,MN,,45.6945,-93.9002,state,1,1,0,false
+Minot State U.,university_or_academic_medical (HERD),853,ND,,47.5289,-99.784,state,1,1,1,true
 Mississippi State U.,university_or_academic_medical (HERD),103,MS,Starkville,33.4504,-88.8184,city,29,29,29,true
-Missouri Manufacturing Extension Partnership (MEP),mep_or_manufacturing_network,,MO,Rolla,37.9514,-91.7713,city,1,0,0,false
-Missouri U. of Science and Technology,university_or_academic_medical (HERD),204,MO,Rolla,37.9514,-91.7713,city,31,31,62,true
-Mohawk Valley Community College,mep_or_manufacturing_network,,NY,Utica,43.1009,-75.2327,city,1,0,0,false
-Montana Manufacturing Extension Center (MMEC),mep_or_manufacturing_network,,MT,Bozeman,45.677,-111.0429,city,1,0,0,false
-"Montana State U., Bozeman",university_or_academic_medical (HERD),118,MT,Bozeman,45.677,-111.0429,city,29,28,39,true
-Montana Technological U.,university_or_academic_medical (HERD),311,MT,Butte,46.0038,-112.5348,city,8,8,34,true
-Montclair State U.,university_or_academic_medical (HERD),248,NJ,,40.2989,-74.521,state,3,3,16,true
-Moonlighter FabLab,makerspace_or_shop,,FL,Miami Beach,25.7907,-80.13,city,1,0,0,false
+Missouri U. of Science and Technology,university_or_academic_medical (HERD),204,MO,Rolla,37.9514,-91.7713,city,35,35,67,true
+"Montana State U., Bozeman",university_or_academic_medical (HERD),118,MT,Bozeman,45.677,-111.0429,city,54,54,65,true
+Montana Technological U.,university_or_academic_medical (HERD),311,MT,Butte,46.0038,-112.5348,city,23,23,54,true
+Montclair State U.,university_or_academic_medical (HERD),248,NJ,,40.2989,-74.521,state,7,7,32,true
 Morehead State U.,university_or_academic_medical (HERD),467,KY,Morehead,38.1837,-83.4327,city,1,1,2,true
-Morehouse School of Medicine,university_or_academic_medical (HERD),207,GA,Atlanta,33.749,-84.388,city,4,0,2,true
+Morehouse School of Medicine,university_or_academic_medical (HERD),207,GA,Atlanta,33.749,-84.388,city,2,0,2,true
 Morgan State U.,university_or_academic_medical (HERD),213,MD,Baltimore,39.2904,-76.6122,city,14,14,13,true
 Mount Holyoke C.,university_or_academic_medical (HERD),602,MA,South Hadley,42.2304,-71.5301,state,5,5,10,true
-MxD (Manufacturing times Digital),mep_or_manufacturing_network,,IL,Chicago,41.8781,-87.6298,city,10,0,0,false
-NASA Glenn Research Center,makerspace_or_shop,,OH,Sandusky,41.4489,-82.7079,city,10,0,0,false
-NASA Kennedy Space Center,makerspace_or_shop,,FL,Kennedy Space Center,28.5729,-80.649,city,9,0,0,false
-NASA Langley Research Center,makerspace_or_shop,,VA,Hampton,37.0299,-76.3452,city,1,0,0,false
-NIIMBL (National Institute for Innovation in Manufacturing Biopharmaceuticals),mep_or_manufacturing_network,,DE,Newark,39.6837,-75.7497,city,1,0,0,false
-NYC Resistor,makerspace_or_shop,,NY,Brooklyn,40.6782,-73.9442,city,1,0,0,false
-National Energy Technology Laboratory (NETL),makerspace_or_shop,,OR,Albany,44.6365,-123.1059,city,9,0,0,false
-National Institute of Standards and Technology (NIST),makerspace_or_shop,,MD,Gaithersburg,39.1434,-77.2014,city,117,36,183,true
-Nebraska Manufacturing Extension Partnership (Nebraska MEP),mep_or_manufacturing_network,,NE,Lincoln,40.8136,-96.7026,city,1,0,0,false
-New Hampshire Manufacturing Extension Partnership (NHMEP),mep_or_manufacturing_network,,NH,Durham,43.134,-70.9264,city,1,0,0,false
-New Jersey Institute of Technology,university_or_academic_medical (HERD),155,NJ,Newark,40.7357,-74.1724,city,8,8,31,true
-New Jersey Manufacturing Extension Program (NJMEP),mep_or_manufacturing_network,,NJ,Cedar Knolls,40.8218,-74.459,city,1,0,0,false
-New Mexico Institute of Mining and Technology,university_or_academic_medical (HERD),200,NM,Socorro,34.0584,-106.8914,city,1,1,8,true
-New Mexico Manufacturing Extension Partnership (New Mexico MEP),mep_or_manufacturing_network,,NM,Albuquerque,35.0844,-106.6504,city,1,0,0,false
+National U. of Health Sciences,university_or_academic_medical (HERD),873,IL,,40.3495,-88.9861,state,1,1,0,false
+New Jersey Institute of Technology,university_or_academic_medical (HERD),155,NJ,Newark,40.7357,-74.1724,city,11,11,18,true
+New Mexico Institute of Mining and Technology,university_or_academic_medical (HERD),200,NM,Socorro,34.0584,-106.8914,city,8,8,8,true
 New Mexico State U.,university_or_academic_medical (HERD),161,NM,Las Cruces,32.3199,-106.7637,city,9,9,14,true
-New York City Industrial & Technology Assistance Corporation (ITAC),mep_or_manufacturing_network,,NY,New York,40.7128,-74.006,city,1,0,0,false
 New York Institute of Technology,university_or_academic_medical (HERD),453,NY,,42.1657,-74.9481,state,10,10,4,true
-New York Manufacturing Extension Partnership (NY MEP),mep_or_manufacturing_network,,NY,Albany,42.6526,-73.7562,city,1,0,0,false
 New York Medical C.,university_or_academic_medical (HERD),310,NY,Valhalla,41.0748,-73.7751,city,4,4,22,true
-New York U.,university_or_academic_medical (HERD),20,NY,Brooklyn,40.6782,-73.9442,city,50,46,83,true
-NextCorps,mep_or_manufacturing_network,,NY,Rochester,43.1566,-77.6088,city,1,0,0,false
-NextFab,mep_or_manufacturing_network,,PA,Philadelphia,39.9526,-75.1652,city,17,0,8,true
-NextFlex,mep_or_manufacturing_network,,CA,San Jose,37.3382,-121.8863,city,5,0,0,false
-Noisebridge,makerspace_or_shop,,CA,San Francisco,37.7749,-122.4194,city,10,0,0,false
+New York U.,university_or_academic_medical (HERD),20,NY,Brooklyn,40.6782,-73.9442,city,47,46,83,true
 North Carolina A&T State U.,university_or_academic_medical (HERD),194,NC,Greensboro,36.0726,-79.792,city,39,39,47,true
-North Carolina Manufacturing Extension Partnership (NCMEP),mep_or_manufacturing_network,,NC,Raleigh,35.7796,-78.6382,city,1,0,0,false
-North Carolina State U.,university_or_academic_medical (HERD),51,NC,Raleigh,35.7796,-78.6382,city,43,32,78,true
-North Carolina State University / UNC Chapel Hill / Duke University,multi_institution_entry,,,,,,,1,0,0,false
-North Dakota State U.,university_or_academic_medical (HERD),141,ND,Fargo,46.8772,-96.7898,city,7,7,16,true
-Northeastern U.,university_or_academic_medical (HERD),95,MA,Boston,42.3601,-71.0589,city,14,6,17,true
+North Carolina State U.,university_or_academic_medical (HERD),51,NC,Raleigh,35.7796,-78.6382,city,21,16,75,true
+North Dakota State U.,university_or_academic_medical (HERD),141,ND,Fargo,46.8772,-96.7898,city,3,3,7,true
+Northeastern U.,university_or_academic_medical (HERD),95,MA,Boston,42.3601,-71.0589,city,21,20,33,true
 Northern Arizona U.,university_or_academic_medical (HERD),182,AZ,Flagstaff,35.1983,-111.6513,city,9,9,29,true
-Northern Illinois U.,university_or_academic_medical (HERD),208,IL,DeKalb,41.9295,-88.7503,city,6,6,6,true
-Northern Michigan U.,university_or_academic_medical (HERD),565,MI,Marquette,43.3266,-84.5361,state,14,14,22,true
-Northwest Pennsylvania Industrial Resource Center (NWIRC),mep_or_manufacturing_network,,PA,Erie,42.1292,-80.0851,city,1,0,0,false
-Northwestern U.,university_or_academic_medical (HERD),32,IL,Evanston,42.0451,-87.6877,city,86,83,186,true
-Northwestern University / University of Chicago,multi_institution_entry,,,,,,,1,0,0,false
-Nova Labs,makerspace_or_shop,,VA,Fairfax,38.8462,-77.3064,city,2,0,0,false
-Nova Southeastern U.,university_or_academic_medical (HERD),229,FL,Fort Lauderdale,26.1224,-80.1373,city,8,8,8,true
-Oak Ridge National Laboratory,makerspace_or_shop,,TN,Oak Ridge,36.0104,-84.2696,city,4,0,0,false
-Ohio Manufacturing Extension Partnership (MEP),mep_or_manufacturing_network,,OH,Columbus,39.9612,-82.9988,city,1,0,0,false
-Ohio State U.,university_or_academic_medical (HERD),11,OH,Columbus,39.9612,-82.9988,city,83,79,95,true
+Northern Illinois U.,university_or_academic_medical (HERD),208,IL,DeKalb,41.9295,-88.7503,city,10,10,12,true
+Northern Michigan U.,university_or_academic_medical (HERD),565,MI,Marquette,43.3266,-84.5361,state,14,14,21,true
+Northern State U.,university_or_academic_medical (HERD),836,SD,,44.2998,-99.4388,state,1,1,0,false
+Northwest Missouri State U.,university_or_academic_medical (HERD),871,MO,,38.4561,-92.2884,state,1,1,0,false
+Northwestern U.,university_or_academic_medical (HERD),32,IL,Evanston,42.0451,-87.6877,city,93,92,196,true
+Nova Southeastern U.,university_or_academic_medical (HERD),229,FL,Fort Lauderdale,26.1224,-80.1373,city,10,10,8,true
+Oberlin C.,university_or_academic_medical (HERD),502,OH,,40.3888,-82.7649,state,19,19,19,true
+Ohio State U.,university_or_academic_medical (HERD),11,OH,Columbus,39.9612,-82.9988,city,84,82,96,true
 Ohio U.,university_or_academic_medical (HERD),216,OH,Athens,39.3292,-82.1013,city,30,30,64,true
-Oklahoma Manufacturing Alliance,mep_or_manufacturing_network,,OK,Tulsa,36.154,-95.9928,city,1,0,0,false
-Oklahoma Medical Research Foundation,other_org,,OK,Oklahoma City,35.4676,-97.5164,city,8,8,71,true
-"Oklahoma State U., Stillwater",university_or_academic_medical (HERD),127,OK,Stillwater,36.1156,-97.0584,city,16,16,43,true
-Old Dominion U.,university_or_academic_medical (HERD),175,VA,Norfolk,36.8508,-76.2859,city,13,13,43,true
-Ontario City Library,public_library,,CA,Ontario,34.0633,-117.6509,city,11,0,0,false
-Open Works,makerspace_or_shop,,MD,Baltimore,39.2904,-76.6122,city,18,0,13,true
-Oregon Health and Science U.,university_or_academic_medical (HERD),70,OR,Portland,45.5152,-122.6784,city,45,17,28,true
-Oregon Manufacturing Extension Partnership,mep_or_manufacturing_network,,OR,Portland,45.5152,-122.6784,city,1,0,0,false
-Oregon Manufacturing Innovation Center (OMIC R&D) / Oregon Tech,makerspace_or_shop,,OR,Scappoose,45.7543,-122.8776,city,4,0,0,false
-Oregon State U.,university_or_academic_medical (HERD),94,OR,Corvallis,44.5646,-123.262,city,101,35,33,true
-PDX Hackerspace (Ctrl-H),makerspace_or_shop,,OR,Portland,45.5152,-122.6784,city,23,0,1,true
-Pacific Northwest National Laboratory,makerspace_or_shop,,WA,Richland,46.2857,-119.2845,city,11,0,0,false
-Pacific U.,university_or_academic_medical (HERD),440,OR,,43.8041,-120.5542,state,15,15,1,true
-Pennsylvania Manufacturing Extension Partnership,mep_or_manufacturing_network,,PA,Williamsport,41.2412,-77.0011,city,1,0,0,false
-"Pennsylvania State U., University Park and Hershey Medical Center",university_or_academic_medical (HERD),25,PA,Hershey,40.2859,-76.6502,city,17,14,22,true
+"Oklahoma State U., Stillwater",university_or_academic_medical (HERD),127,OK,Stillwater,36.1156,-97.0584,city,20,20,49,true
+Old Dominion U.,university_or_academic_medical (HERD),175,VA,Norfolk,36.8508,-76.2859,city,20,20,33,true
+Oregon Health and Science U.,university_or_academic_medical (HERD),70,OR,Portland,45.5152,-122.6784,city,17,5,20,true
+Oregon State U.,university_or_academic_medical (HERD),94,OR,Corvallis,44.5646,-123.262,city,61,49,95,true
+Ouachita Baptist U.,university_or_academic_medical (HERD),797,AR,,34.9697,-92.3731,state,10,10,7,true
+Pace U.,university_or_academic_medical (HERD),512,NY,,42.1657,-74.9481,state,1,1,0,false
+"Pennsylvania State U., Altoona",university_or_academic_medical (HERD),687,PA,,40.5908,-77.2098,state,6,6,0,false
+"Pennsylvania State U., University Park and Hershey Medical Center",university_or_academic_medical (HERD),25,PA,Hershey,40.2859,-76.6502,city,22,22,50,true
 "Pennsylvania State U., Wilkes-Barre",university_or_academic_medical (HERD),849,PA,Dallas,40.5908,-77.2098,state,2,2,3,true
-Phoenix Public Library,public_library,,AZ,Phoenix,33.4484,-112.074,city,2,0,0,false
-Polaris MEP,mep_or_manufacturing_network,,RI,Providence,41.824,-71.4128,city,1,0,0,false
-Portland Community College,makerspace_or_shop,,OR,Portland,45.5152,-122.6784,city,30,0,0,false
-Portland State U.,university_or_academic_medical (HERD),236,OR,Portland,45.5152,-122.6784,city,48,28,177,true
-PowerAmerica,mep_or_manufacturing_network,,NC,Raleigh,35.7796,-78.6382,city,1,0,0,false
-Princeton Plasma Physics Laboratory,makerspace_or_shop,,NJ,Princeton,40.3573,-74.6672,city,1,0,0,false
-Princeton U.,university_or_academic_medical (HERD),63,NJ,Princeton,40.3573,-74.6672,city,69,61,71,true
-Puerto Rico Manufacturing Extension Inc. (PRiMEX),mep_or_manufacturing_network,,PR,Hato Rey,18.4281,-66.0544,city,1,0,0,false
-Pumping Station: One,makerspace_or_shop,,IL,Chicago,41.8781,-87.6298,city,12,0,0,false
-Purdue Manufacturing Extension Partnership,mep_or_manufacturing_network,,IN,Carmel,39.9784,-86.118,city,1,0,0,false
+Pepperdine U.,university_or_academic_medical (HERD),387,CA,,36.7783,-119.4179,state,2,2,5,true
+Portland State U.,university_or_academic_medical (HERD),236,OR,Portland,45.5152,-122.6784,city,37,17,175,true
+Princeton U.,university_or_academic_medical (HERD),63,NJ,Princeton,40.3573,-74.6672,city,63,62,74,true
 "Purdue U., Fort Wayne",university_or_academic_medical (HERD),497,IN,Fort Wayne,39.8494,-86.2583,state,3,3,3,true
-"Purdue U., West Lafayette",university_or_academic_medical (HERD),36,IN,West Lafayette,40.4259,-86.9081,city,56,53,59,true
-RAPID (Rapid Advancement in Process Intensification Deployment Institute),mep_or_manufacturing_network,,NY,New York,40.7128,-74.006,city,1,0,0,false
-REMADE Institute,mep_or_manufacturing_network,,NY,Rochester,43.1566,-77.6088,city,1,0,0,false
-Reed C.,university_or_academic_medical (HERD),461,OR,Portland,45.5152,-122.6784,city,1,1,5,true
-Rensselaer Polytechnic Institute,university_or_academic_medical (HERD),163,NY,Troy,42.7284,-73.6918,city,57,57,189,true
+"Purdue U., West Lafayette",university_or_academic_medical (HERD),36,IN,West Lafayette,40.4259,-86.9081,city,53,53,59,true
+Radford U.,university_or_academic_medical (HERD),631,VA,,37.7693,-78.1697,state,4,4,6,true
+Reed C.,university_or_academic_medical (HERD),461,OR,Portland,45.5152,-122.6784,city,2,2,9,true
 Rice U.,university_or_academic_medical (HERD),110,TX,Houston,29.7604,-95.3698,city,19,19,24,true
-Roadmap 4 Innovation (R4I),mep_or_manufacturing_network,,CA,,36.7783,-119.4179,state,1,0,0,false
 Rochester Institute of Technology,university_or_academic_medical (HERD),210,NY,Rochester,43.1566,-77.6088,city,7,7,7,true
-Rockefeller U.,university_or_academic_medical (HERD),113,NY,New York,40.7128,-74.006,city,27,27,94,true
-Rosalind Franklin U. of Medicine and Science,university_or_academic_medical (HERD),352,IL,North Chicago,42.3256,-87.8412,city,15,15,22,true
-Roswell Park Comprehensive Cancer Center,other_org,,NY,Buffalo,42.8864,-78.8784,city,1,1,7,true
+Rockefeller U.,university_or_academic_medical (HERD),113,NY,New York,40.7128,-74.006,city,46,46,133,true
+Rosalind Franklin U. of Medicine and Science,university_or_academic_medical (HERD),352,IL,North Chicago,42.3256,-87.8412,city,21,21,34,true
 Rowan U.,university_or_academic_medical (HERD),211,NJ,Glassboro,39.7029,-75.1118,city,2,2,8,true
-Rush U.,university_or_academic_medical (HERD),169,IL,Chicago,41.8781,-87.6298,city,23,23,56,true
-"Rutgers, State U. New Jersey, New Brunswick",university_or_academic_medical (HERD),46,NJ,Piscataway,40.5549,-74.4643,city,39,38,40,true
+Rush U.,university_or_academic_medical (HERD),169,IL,Chicago,41.8781,-87.6298,city,12,12,38,true
+"Rutgers, State U. New Jersey, New Brunswick",university_or_academic_medical (HERD),46,NJ,Piscataway,40.5549,-74.4643,city,41,40,46,true
 "Rutgers, State U. New Jersey, Newark",university_or_academic_medical (HERD),293,NJ,Newark,40.7357,-74.1724,city,17,17,62,true
-SLAC National Accelerator Laboratory,makerspace_or_shop,,CA,Menlo Park,37.453,-122.1817,city,3,0,0,false
-"SUNY, Binghamton U.",university_or_academic_medical (HERD),154,NY,Binghamton,42.0987,-75.918,city,30,30,41,true
-"SUNY, C. of Environmental Science and Forestry",university_or_academic_medical (HERD),255,NY,Syracuse,43.0481,-76.1474,city,4,4,5,true
+"SUNY, Binghamton U.",university_or_academic_medical (HERD),154,NY,Binghamton,42.0987,-75.918,city,102,102,105,true
+"SUNY, C. Cortland",university_or_academic_medical (HERD),789,NY,,42.1657,-74.9481,state,20,20,27,true
+"SUNY, C. of Environmental Science and Forestry",university_or_academic_medical (HERD),255,NY,Syracuse,43.0481,-76.1474,city,9,9,5,true
 "SUNY, Cobleskill",university_or_academic_medical (HERD),744,NY,Cobleskill,42.1657,-74.9481,state,5,5,42,true
+"SUNY, Downstate Health Sciences U.",university_or_academic_medical (HERD),258,NY,,42.1657,-74.9481,state,1,1,12,true
 "SUNY, New Paltz",university_or_academic_medical (HERD),805,NY,New Paltz,42.1657,-74.9481,state,6,6,13,true
+"SUNY, Oneonta",university_or_academic_medical (HERD),817,NY,,42.1657,-74.9481,state,1,1,0,false
 "SUNY, Oswego",university_or_academic_medical (HERD),534,NY,Oswego,42.1657,-74.9481,state,4,4,4,true
-"SUNY, Stony Brook U.",university_or_academic_medical (HERD),96,NY,Stony Brook,40.9257,-73.1409,city,26,13,21,true
-"SUNY, U. Albany",university_or_academic_medical (HERD),53,NY,Albany,42.6526,-73.7562,city,12,3,3,true
-"SUNY, U. Buffalo",university_or_academic_medical (HERD),65,NY,Buffalo,42.8864,-78.8784,city,44,39,41,true
+"SUNY, Stony Brook U.",university_or_academic_medical (HERD),96,NY,Stony Brook,40.9257,-73.1409,city,23,23,34,true
+"SUNY, U. Albany",university_or_academic_medical (HERD),53,NY,Albany,42.6526,-73.7562,city,11,11,24,true
+"SUNY, U. Buffalo",university_or_academic_medical (HERD),65,NY,Buffalo,42.8864,-78.8784,city,39,39,41,true
 "SUNY, Upstate Medical U.",university_or_academic_medical (HERD),223,NY,Syracuse,43.0481,-76.1474,city,9,9,19,true
-Sacramento Public Library,public_library,,CA,Sacramento,38.5816,-121.4944,city,9,0,0,false
 Sacred Heart U.,university_or_academic_medical (HERD),424,CT,Fairfield,41.1408,-73.2613,city,20,20,50,true
-Saint Louis U.,university_or_academic_medical (HERD),181,MO,St. Louis,38.627,-90.1994,city,6,6,9,true
+Saint Francis U.,university_or_academic_medical (HERD),844,PA,,40.5908,-77.2098,state,9,9,17,true
+Saint Louis U.,university_or_academic_medical (HERD),181,MO,St. Louis,38.627,-90.1994,city,34,34,103,true
 Salish Kootenai C.,university_or_academic_medical (HERD),758,MT,Pablo,46.9219,-110.4544,state,12,12,19,true
-Salk Institute Cancer Center,cancer_center_or_federal_lab,,CA,La Jolla,32.8328,-117.2713,city,3,3,39,true
-San Diego Public Library,public_library,,CA,San Diego,32.7157,-117.1611,city,9,0,0,false
-San Diego State U.,university_or_academic_medical (HERD),143,CA,San Diego,32.7157,-117.1611,city,6,6,4,true
-San Francisco Public Library,public_library,,CA,San Francisco,37.7749,-122.4194,city,7,0,0,false
-San Jose State U.,university_or_academic_medical (HERD),190,CA,San Jose,37.3382,-121.8863,city,4,4,4,true
-Sandia National Laboratories / Los Alamos National Laboratory,multi_institution_entry,,,,,,,1,0,0,false
-Sanford Burnham Prebys Medical Discovery Institute,cancer_center_or_federal_lab,,CA,La Jolla,32.8328,-117.2713,city,1,1,19,true
+San Diego State U.,university_or_academic_medical (HERD),143,CA,San Diego,32.7157,-117.1611,city,23,23,13,true
+San Francisco State U.,university_or_academic_medical (HERD),251,CA,,36.7783,-119.4179,state,1,1,0,false
+San Jose State U.,university_or_academic_medical (HERD),190,CA,San Jose,37.3382,-121.8863,city,22,22,24,true
 Santa Clara U.,university_or_academic_medical (HERD),386,CA,Santa Clara,37.3541,-121.9552,city,1,1,1,true
-Scripps Research Institute,university_or_academic_medical (HERD),84,CA,La Jolla,32.8328,-117.2713,city,43,33,29,true
-Seattle Makers,makerspace_or_shop,,WA,Seattle,47.6062,-122.3321,city,24,0,11,true
-Sinclair Community College,college_core,,OH,Dayton,39.7589,-84.1916,city,1,0,0,false
 Skidmore C.,university_or_academic_medical (HERD),586,NY,Saratoga Springs,42.1657,-74.9481,state,28,28,26,true
 Sonoma State U.,university_or_academic_medical (HERD),450,CA,,36.7783,-119.4179,state,7,7,1,true
-South Carolina Manufacturing Extension Partnership (SCMEP),mep_or_manufacturing_network,,SC,Greenville,34.8526,-82.394,city,1,0,0,false
-South Dakota Manufacturing and Technology Solutions,mep_or_manufacturing_network,,SD,Watertown,44.8994,-97.1151,city,1,0,0,false
-South Dakota State U.,university_or_academic_medical (HERD),187,SD,,44.2998,-99.4388,state,13,13,13,true
+Sonoran U. Health Sciences,university_or_academic_medical (HERD),822,AZ,,34.0489,-111.0937,state,2,2,24,true
+South Dakota State U.,university_or_academic_medical (HERD),187,SD,Brookings,44.2998,-99.4388,state,13,13,24,true
+Southeast Missouri State U.,university_or_academic_medical (HERD),920,MO,,38.4561,-92.2884,state,2,2,1,true
 Southeastern Louisiana U.,university_or_academic_medical (HERD),445,LA,Hammond,31.1695,-91.8678,state,1,1,20,true
 "Southern Illinois U., Carbondale",university_or_academic_medical (HERD),231,IL,Carbondale,37.7273,-89.2168,city,16,16,79,true
-"Southern Illinois U., Edwardsville",university_or_academic_medical (HERD),320,IL,Edwardsville,40.3495,-88.9861,state,4,4,5,true
-Southwestern U.,university_or_academic_medical (HERD),748,TX,Georgetown,31.0545,-97.5635,state,1,1,1,true
-St. Jude Children's Research Hospital,college_core,,TN,Memphis,35.1495,-90.049,city,17,0,0,false
-St. Philip's College,college_core,,TX,San Antonio,29.4241,-98.4936,city,2,0,0,false
-Stanford U.,university_or_academic_medical (HERD),10,CA,Stanford,37.4275,-122.1697,city,287,282,306,true
+St. Cloud State U.,university_or_academic_medical (HERD),551,MN,,45.6945,-93.9002,state,1,1,17,true
+St. Mary's C. Maryland,university_or_academic_medical (HERD),740,MD,,39.0639,-76.8021,state,3,3,3,true
+Stanford U.,university_or_academic_medical (HERD),10,CA,Stanford,37.4275,-122.1697,city,285,284,313,true
 Stephen F. Austin State U.,university_or_academic_medical (HERD),449,TX,Nacogdoches,31.0545,-97.5635,state,1,1,36,true
-Stevens Institute of Technology,university_or_academic_medical (HERD),199,NJ,Hoboken,40.744,-74.0324,city,12,12,20,true
-Syracuse U.,university_or_academic_medical (HERD),144,NY,Syracuse,43.0481,-76.1474,city,24,24,40,true
-TMAC,mep_or_manufacturing_network,,TX,Fort Worth,32.7555,-97.3308,city,1,0,0,false
-TXRX Labs,makerspace_or_shop,,TX,Houston,29.7604,-95.3698,city,9,0,0,false
-Tampa Hackerspace,makerspace_or_shop,,FL,Tampa,27.9506,-82.4572,city,15,0,0,false
-Tampa-Hillsborough County Public Library,public_library,,FL,Tampa,27.9506,-82.4572,city,5,0,0,false
+Stevens Institute of Technology,university_or_academic_medical (HERD),199,NJ,Hoboken,40.744,-74.0324,city,19,18,22,true
+Syracuse U.,university_or_academic_medical (HERD),144,NY,Syracuse,43.0481,-76.1474,city,4,4,5,true
 Tarleton State U.,university_or_academic_medical (HERD),277,TX,Stephenville,31.0545,-97.5635,state,27,27,27,true
-TechHelp,mep_or_manufacturing_network,,ID,Boise,43.615,-116.2023,city,1,0,0,false
 Temple U.,university_or_academic_medical (HERD),107,PA,Philadelphia,39.9526,-75.1652,city,4,4,11,true
-"Texas A&M U., College Station and Health Science Center",university_or_academic_medical (HERD),24,TX,College Station,30.628,-96.3344,city,97,93,98,true
+"Texas A&M U., College Station and Health Science Center",university_or_academic_medical (HERD),24,TX,College Station,30.628,-96.3344,city,100,99,119,true
 Texas A&M U.-Corpus Christi,university_or_academic_medical (HERD),220,TX,Corpus Christi,27.8006,-97.3964,city,4,4,117,true
 Texas A&M U.-San Antonio,university_or_academic_medical (HERD),478,TX,San Antonio,29.4241,-98.4936,city,5,5,30,true
-Texas State U.,university_or_academic_medical (HERD),151,TX,San Marcos,29.8833,-97.9414,city,70,70,74,true
-Texas Tech U.,university_or_academic_medical (HERD),116,TX,Lubbock,33.5779,-101.8552,city,37,37,44,true
-"Texas Tech U., Health Sciences Center",university_or_academic_medical (HERD),232,TX,Lubbock,33.5779,-101.8552,city,3,3,39,true
-Texas Woman's U.,university_or_academic_medical (HERD),361,TX,Denton,33.2148,-97.1331,city,3,3,4,true
-The Digital Foundry at New Kensington (Penn State / Invent Penn State affiliated),mep_or_manufacturing_network,,PA,New Kensington,40.5698,-79.7648,city,1,0,0,false
-"The Hormel Institute, University of Minnesota",other_org,,MN,Austin,43.6666,-92.9746,city,3,3,16,true
-Thomas Jefferson National Accelerator Facility,makerspace_or_shop,,VA,Newport News,37.0871,-76.473,city,1,0,0,false
-Thomas Jefferson U.,university_or_academic_medical (HERD),125,PA,Philadelphia,39.9526,-75.1652,city,10,10,14,true
+Texas State U.,university_or_academic_medical (HERD),151,TX,San Marcos,29.8833,-97.9414,city,132,132,170,true
+Texas Tech U.,university_or_academic_medical (HERD),116,TX,Lubbock,33.5779,-101.8552,city,39,39,67,true
+Texas Woman's U.,university_or_academic_medical (HERD),361,TX,Denton,33.2148,-97.1331,city,7,7,4,true
+Thomas Jefferson U.,university_or_academic_medical (HERD),125,PA,Philadelphia,39.9526,-75.1652,city,20,20,15,true
 "Touro U., California",university_or_academic_medical (HERD),594,CA,Vallejo,36.7783,-119.4179,state,6,6,26,true
-"Trinity C., Hartford",university_or_academic_medical (HERD),448,CT,Hartford,41.7658,-72.6734,city,3,3,1,true
-Tufts U.,university_or_academic_medical (HERD),121,MA,Medford,42.4184,-71.1062,city,33,33,52,true
-Tulane U.,university_or_academic_medical (HERD),112,LA,New Orleans,29.9511,-90.0715,city,32,32,45,true
-Tuskegee U.,university_or_academic_medical (HERD),276,AL,Tuskegee,32.4302,-85.7077,city,2,1,14,true
-Twin Cities Maker,makerspace_or_shop,,MN,Minneapolis,44.9778,-93.265,city,10,0,4,true
+Towson U.,university_or_academic_medical (HERD),319,MD,,39.0639,-76.8021,state,1,1,7,true
+Truman State U.,university_or_academic_medical (HERD),905,MO,,38.4561,-92.2884,state,6,6,3,true
+Tufts U.,university_or_academic_medical (HERD),121,MA,Medford,42.4184,-71.1062,city,58,58,94,true
+Tulane U.,university_or_academic_medical (HERD),112,LA,New Orleans,29.9511,-90.0715,city,36,36,54,true
+Tuskegee U.,university_or_academic_medical (HERD),276,AL,Tuskegee,32.4302,-85.7077,city,1,1,14,true
 U. Akron,university_or_academic_medical (HERD),309,OH,Akron,41.0814,-81.519,city,5,5,9,true
-"U. Alabama, Birmingham",university_or_academic_medical (HERD),43,AL,Birmingham,33.5186,-86.8104,city,30,26,59,true
-"U. Alabama, Tuscaloosa",university_or_academic_medical (HERD),138,AL,Tuscaloosa,33.2098,-87.5692,city,22,22,23,true
+"U. Alabama, Tuscaloosa",university_or_academic_medical (HERD),138,AL,Tuscaloosa,33.2098,-87.5692,city,27,27,23,true
 "U. Alaska, Anchorage",university_or_academic_medical (HERD),279,AK,Anchorage,61.2181,-149.9003,city,12,12,8,true
-"U. Alaska, Fairbanks",university_or_academic_medical (HERD),130,AK,Fairbanks,64.8378,-147.7164,city,7,7,17,true
-U. Arizona,university_or_academic_medical (HERD),41,AZ,Tucson,32.2226,-110.9747,city,52,49,69,true
-U. Arkansas for Medical Sciences,university_or_academic_medical (HERD),174,AR,Little Rock,34.7465,-92.2896,city,12,12,14,true
-"U. Arkansas, Fayetteville",university_or_academic_medical (HERD),133,AR,Fayetteville,36.0822,-94.1719,city,8,8,18,true
+"U. Alaska, Fairbanks",university_or_academic_medical (HERD),130,AK,Fairbanks,64.8378,-147.7164,city,28,28,59,true
+U. Arizona,university_or_academic_medical (HERD),41,AZ,Tucson,32.2226,-110.9747,city,33,33,20,true
+U. Arkansas for Medical Sciences,university_or_academic_medical (HERD),174,AR,Little Rock,34.7465,-92.2896,city,16,16,20,true
+"U. Arkansas, Fayetteville",university_or_academic_medical (HERD),133,AR,Fayetteville,36.0822,-94.1719,city,18,18,37,true
 "U. Arkansas, Little Rock",university_or_academic_medical (HERD),384,AR,Little Rock,34.7465,-92.2896,city,19,19,35,true
-"U. California, Berkeley",university_or_academic_medical (HERD),31,CA,Berkeley,37.8715,-122.273,city,51,49,120,true
-"U. California, Davis",university_or_academic_medical (HERD),35,CA,Davis,38.5449,-121.7405,city,18,17,44,true
-"U. California, Irvine",university_or_academic_medical (HERD),61,CA,Irvine,33.6846,-117.8265,city,61,53,87,true
-"U. California, Los Angeles",university_or_academic_medical (HERD),5,CA,Los Angeles,34.0522,-118.2437,city,35,28,38,true
-"U. California, Merced",university_or_academic_medical (HERD),188,CA,Merced,37.3022,-120.483,city,32,32,58,true
-"U. California, Riverside",university_or_academic_medical (HERD),134,CA,Riverside,33.9533,-117.3962,city,34,34,110,true
-"U. California, San Diego",university_or_academic_medical (HERD),6,CA,San Diego,32.7157,-117.1611,city,49,35,53,true
-"U. California, San Francisco",university_or_academic_medical (HERD),2,CA,San Francisco,37.7749,-122.4194,city,50,43,110,true
+U. Bridgeport,university_or_academic_medical (HERD),777,CT,,41.5978,-72.7554,state,11,11,6,true
+"U. California, Berkeley",university_or_academic_medical (HERD),31,CA,Berkeley,37.8715,-122.273,city,52,50,131,true
+"U. California, Davis",university_or_academic_medical (HERD),35,CA,Davis,38.5449,-121.7405,city,34,34,66,true
+"U. California, Irvine",university_or_academic_medical (HERD),61,CA,Irvine,33.6846,-117.8265,city,54,50,99,true
+"U. California, Los Angeles",university_or_academic_medical (HERD),5,CA,Los Angeles,34.0522,-118.2437,city,84,83,142,true
+"U. California, Merced",university_or_academic_medical (HERD),188,CA,Merced,37.3022,-120.483,city,4,4,6,true
+"U. California, Riverside",university_or_academic_medical (HERD),134,CA,Riverside,33.9533,-117.3962,city,39,39,128,true
+"U. California, San Diego",university_or_academic_medical (HERD),6,CA,San Diego,32.7157,-117.1611,city,47,37,58,true
+"U. California, San Francisco",university_or_academic_medical (HERD),2,CA,San Francisco,37.7749,-122.4194,city,40,39,115,true
 "U. California, Santa Barbara",university_or_academic_medical (HERD),109,CA,Santa Barbara,34.4208,-119.6982,city,107,107,143,true
-"U. California, Santa Cruz",university_or_academic_medical (HERD),135,CA,Santa Cruz,36.9741,-122.0308,city,10,10,20,true
-U. Central Florida,university_or_academic_medical (HERD),114,FL,Orlando,28.5383,-81.3792,city,31,31,38,true
+"U. California, Santa Cruz",university_or_academic_medical (HERD),135,CA,Santa Cruz,36.9741,-122.0308,city,12,12,40,true
+U. Central Florida,university_or_academic_medical (HERD),114,FL,Orlando,28.5383,-81.3792,city,34,34,38,true
+U. Central Missouri,university_or_academic_medical (HERD),713,MO,,38.4561,-92.2884,state,8,8,8,true
 U. Central del Caribe,university_or_academic_medical (HERD),523,PR,Bayamón,18.2208,-66.5901,state,30,30,2,true
-U. Chicago,university_or_academic_medical (HERD),58,IL,Chicago,41.8781,-87.6298,city,76,67,187,true
-U. Cincinnati,university_or_academic_medical (HERD),52,OH,Cincinnati,39.1031,-84.512,city,30,20,30,true
-U. Colorado Anschutz Medical Campus,university_or_academic_medical (HERD),50,CO,Aurora,39.7294,-104.8319,city,29,25,26,true
-U. Colorado Boulder,university_or_academic_medical (HERD),49,CO,Boulder,40.015,-105.2705,city,46,35,39,true
+U. Chicago,university_or_academic_medical (HERD),58,IL,Chicago,41.8781,-87.6298,city,55,54,112,true
+U. Cincinnati,university_or_academic_medical (HERD),52,OH,Cincinnati,39.1031,-84.512,city,26,25,30,true
+U. Colorado Anschutz Medical Campus,university_or_academic_medical (HERD),50,CO,Aurora,39.7294,-104.8319,city,47,45,52,true
+U. Colorado Boulder,university_or_academic_medical (HERD),49,CO,Boulder,40.015,-105.2705,city,45,44,54,true
 U. Colorado Colorado Springs,university_or_academic_medical (HERD),398,CO,Colorado Springs,38.8339,-104.8214,city,5,5,6,true
-U. Colorado Denver,university_or_academic_medical (HERD),290,CO,Aurora,39.7294,-104.8319,city,58,58,152,true
-U. Connecticut,university_or_academic_medical (HERD),77,CT,Storrs,41.8084,-72.2495,city,32,22,87,true
-U. Delaware,university_or_academic_medical (HERD),75,DE,Newark,39.6837,-75.7497,city,94,83,110,true
-U. Florida,university_or_academic_medical (HERD),29,FL,Gainesville,29.6516,-82.3248,city,70,68,523,true
-U. Georgia,university_or_academic_medical (HERD),60,GA,Athens,33.9519,-83.3576,city,51,40,81,true
-"U. Hawaii, Hilo",university_or_academic_medical (HERD),407,HI,Hilo,19.7074,-155.09,city,9,9,71,true
-"U. Hawaii, Manoa",university_or_academic_medical (HERD),88,HI,Honolulu,21.3069,-157.8583,city,10,1,4,true
+U. Colorado Denver,university_or_academic_medical (HERD),290,CO,Aurora,39.7294,-104.8319,city,48,48,94,true
+U. Connecticut,university_or_academic_medical (HERD),77,CT,Storrs,41.8084,-72.2495,city,25,25,70,true
+U. Delaware,university_or_academic_medical (HERD),75,DE,Newark,39.6837,-75.7497,city,84,84,113,true
+U. Florida,university_or_academic_medical (HERD),29,FL,Gainesville,29.6516,-82.3248,city,72,72,530,true
+"U. Hawaii, Hilo",university_or_academic_medical (HERD),407,HI,Hilo,19.7074,-155.09,city,14,14,121,true
+"U. Hawaii, Manoa",university_or_academic_medical (HERD),88,HI,Honolulu,21.3069,-157.8583,city,38,38,71,true
 "U. Hawaii, Maui C.",university_or_academic_medical (HERD),621,HI,,19.8968,-155.5828,state,4,4,2,true
+"U. Hawaii, system office",university_or_academic_medical (HERD),348,HI,,19.8968,-155.5828,state,3,3,0,false
 U. Houston,university_or_academic_medical (HERD),124,TX,Houston,29.7604,-95.3698,city,18,18,27,true
 U. Houston-Clear Lake,university_or_academic_medical (HERD),496,TX,Houston,29.7604,-95.3698,city,19,19,19,true
-U. Idaho,university_or_academic_medical (HERD),162,ID,Moscow,46.7324,-117.0002,city,7,7,125,true
-"U. Illinois, Chicago",university_or_academic_medical (HERD),66,IL,Chicago,41.8781,-87.6298,city,44,34,62,true
-"U. Illinois, Urbana-Champaign",university_or_academic_medical (HERD),39,IL,Urbana,40.1106,-88.2073,city,35,32,24,true
-U. Iowa,university_or_academic_medical (HERD),55,IA,Iowa City,41.6611,-91.5302,city,52,42,39,true
-U. Kansas,university_or_academic_medical (HERD),62,KS,Lawrence,38.9717,-95.2353,city,43,33,37,true
-U. Kentucky,university_or_academic_medical (HERD),69,KY,Lexington,38.0406,-84.5037,city,32,23,146,true
-U. Louisville,university_or_academic_medical (HERD),136,KY,Louisville,38.2527,-85.7585,city,13,13,30,true
+U. Idaho,university_or_academic_medical (HERD),162,ID,Moscow,46.7324,-117.0002,city,14,14,23,true
+"U. Illinois, Chicago",university_or_academic_medical (HERD),66,IL,Chicago,41.8781,-87.6298,city,33,33,33,true
+"U. Illinois, Springfield",university_or_academic_medical (HERD),500,IL,,40.3495,-88.9861,state,1,1,2,true
+"U. Illinois, Urbana-Champaign",university_or_academic_medical (HERD),39,IL,Urbana,40.1106,-88.2073,city,35,35,33,true
+U. Iowa,university_or_academic_medical (HERD),55,IA,Iowa City,41.6611,-91.5302,city,13,13,7,true
+U. Kansas,university_or_academic_medical (HERD),62,KS,Lawrence,38.9717,-95.2353,city,37,35,47,true
+U. Kentucky,university_or_academic_medical (HERD),69,KY,Lexington,38.0406,-84.5037,city,15,15,36,true
+U. Louisville,university_or_academic_medical (HERD),136,KY,Louisville,38.2527,-85.7585,city,14,14,56,true
+U. Lynchburg,university_or_academic_medical (HERD),919,VA,,37.7693,-78.1697,state,1,1,0,false
 U. Maine,university_or_academic_medical (HERD),140,ME,Orono,44.8832,-68.6719,city,3,3,19,true
-U. Maryland,university_or_academic_medical (HERD),19,MD,Catonsville,39.2721,-76.7319,city,50,47,41,true
-U. Maryland Center for Environmental Science,university_or_academic_medical (HERD),221,MD,Frostburg,39.6581,-78.9284,city,2,2,45,true
-"U. Maryland, Baltimore County",university_or_academic_medical (HERD),150,MD,Baltimore,39.2904,-76.6122,city,22,22,57,true
-"U. Massachusetts, Amherst",university_or_academic_medical (HERD),111,MA,Amherst,42.3732,-72.5199,city,84,84,410,true
-"U. Massachusetts, Boston",university_or_academic_medical (HERD),209,MA,Boston,42.3601,-71.0589,city,4,4,18,true
-"U. Massachusetts, Dartmouth",university_or_academic_medical (HERD),243,MA,,42.2304,-71.5301,state,1,1,3,true
-"U. Massachusetts, Lowell",university_or_academic_medical (HERD),165,MA,Lowell,42.6334,-71.3162,city,2,2,11,true
+"U. Maine, Augusta",university_or_academic_medical (HERD),905,ME,,44.6939,-69.3819,state,2,2,7,true
+U. Maryland,university_or_academic_medical (HERD),19,MD,Catonsville,39.2721,-76.7319,city,53,51,54,true
+U. Maryland Center for Environmental Science,university_or_academic_medical (HERD),221,MD,Frostburg,39.6581,-78.9284,city,21,21,45,true
+"U. Maryland, Baltimore County",university_or_academic_medical (HERD),150,MD,Baltimore,39.2904,-76.6122,city,24,24,58,true
+"U. Massachusetts, Amherst",university_or_academic_medical (HERD),111,MA,Amherst,42.3732,-72.5199,city,82,82,407,true
+"U. Massachusetts, Boston",university_or_academic_medical (HERD),209,MA,Boston,42.3601,-71.0589,city,5,5,33,true
+"U. Massachusetts, Dartmouth",university_or_academic_medical (HERD),243,MA,,42.2304,-71.5301,state,3,3,3,true
+"U. Massachusetts, Lowell",university_or_academic_medical (HERD),165,MA,Lowell,42.6334,-71.3162,city,47,47,65,true
 "U. Massachusetts, Medical School",university_or_academic_medical (HERD),102,MA,Worcester,42.2626,-71.8023,city,27,27,73,true
-U. Memphis,university_or_academic_medical (HERD),173,TN,Memphis,35.1495,-90.049,city,7,7,16,true
-U. Miami,university_or_academic_medical (HERD),59,FL,Miami,25.7617,-80.1918,city,24,14,24,true
-"U. Michigan, Ann Arbor",university_or_academic_medical (HERD),3,MI,Ann Arbor,42.2808,-83.743,city,64,59,36,true
+U. Memphis,university_or_academic_medical (HERD),173,TN,Memphis,35.1495,-90.049,city,15,15,36,true
+U. Miami,university_or_academic_medical (HERD),59,FL,Miami,25.7617,-80.1918,city,12,12,29,true
+"U. Michigan, Ann Arbor",university_or_academic_medical (HERD),3,MI,Ann Arbor,42.2808,-83.743,city,23,23,52,true
 "U. Minnesota, Crookston",university_or_academic_medical (HERD),846,MN,Crookston,45.6945,-93.9002,state,20,20,1,true
-"U. Minnesota, Duluth",university_or_academic_medical (HERD),269,MN,Duluth,46.7867,-92.1005,city,10,10,17,true
-"U. Minnesota, Twin Cities",university_or_academic_medical (HERD),22,MN,Minneapolis,44.9778,-93.265,city,93,88,150,true
-U. Mississippi,university_or_academic_medical (HERD),147,MS,University,34.3665,-89.5384,city,6,6,7,true
-"U. Missouri, Columbia",university_or_academic_medical (HERD),68,MO,Columbia,38.9517,-92.3341,city,43,33,155,true
-"U. Missouri, Kansas City",university_or_academic_medical (HERD),202,MO,Kansas City,38.4561,-92.2884,state,9,9,23,true
+"U. Minnesota, Duluth",university_or_academic_medical (HERD),269,MN,Duluth,46.7867,-92.1005,city,15,15,29,true
+"U. Minnesota, Twin Cities",university_or_academic_medical (HERD),22,MN,Minneapolis,44.9778,-93.265,city,96,92,160,true
+U. Mississippi,university_or_academic_medical (HERD),147,MS,University,34.3665,-89.5384,city,6,6,1,true
+"U. Missouri, Columbia",university_or_academic_medical (HERD),68,MO,Columbia,38.9517,-92.3341,city,2,1,43,true
+"U. Missouri, Kansas City",university_or_academic_medical (HERD),202,MO,Kansas City,38.4561,-92.2884,state,10,10,35,true
 "U. Montana, Missoula",university_or_academic_medical (HERD),164,MT,Missoula,46.8721,-113.994,city,19,19,85,true
-"U. Nebraska, Kearney",university_or_academic_medical (HERD),503,NE,Kearney,41.1254,-98.2681,state,43,43,107,true
-"U. Nebraska, Lincoln and Medical Center",university_or_academic_medical (HERD),56,NE,Lincoln,40.8136,-96.7026,city,57,46,116,true
-"U. Nebraska, Omaha",university_or_academic_medical (HERD),267,NE,Omaha,41.2565,-95.9345,city,29,29,7,true
-"U. Nevada, Las Vegas",university_or_academic_medical (HERD),168,NV,Las Vegas,36.1699,-115.1398,city,6,6,26,true
-"U. Nevada, Reno",university_or_academic_medical (HERD),146,NV,Reno,39.5296,-119.8138,city,12,12,78,true
+"U. Nebraska, Lincoln and Medical Center",university_or_academic_medical (HERD),56,NE,Lincoln,40.8136,-96.7026,city,39,38,95,true
+"U. Nebraska, Omaha",university_or_academic_medical (HERD),267,NE,Omaha,41.2565,-95.9345,city,47,47,7,true
+"U. Nevada, Las Vegas",university_or_academic_medical (HERD),168,NV,Las Vegas,36.1699,-115.1398,city,34,32,65,true
+"U. Nevada, Reno",university_or_academic_medical (HERD),146,NV,Reno,39.5296,-119.8138,city,16,16,67,true
 U. New England,university_or_academic_medical (HERD),373,ME,Biddeford,43.4926,-70.4534,city,16,16,18,true
-U. New Hampshire,university_or_academic_medical (HERD),139,NH,Durham,43.134,-70.9264,city,8,8,16,true
-U. New Mexico,university_or_academic_medical (HERD),99,NM,Albuquerque,35.0844,-106.6504,city,20,15,15,true
-U. New Orleans,university_or_academic_medical (HERD),314,LA,New Orleans,29.9511,-90.0715,city,7,7,18,true
+U. New Hampshire,university_or_academic_medical (HERD),139,NH,Durham,43.134,-70.9264,city,17,17,32,true
+U. New Mexico,university_or_academic_medical (HERD),99,NM,Albuquerque,35.0844,-106.6504,city,8,8,10,true
+U. New Orleans,university_or_academic_medical (HERD),314,LA,New Orleans,29.9511,-90.0715,city,17,17,48,true
+U. North Alabama,university_or_academic_medical (HERD),806,AL,,32.8067,-86.7911,state,1,1,0,false
 "U. North Carolina, Asheville",university_or_academic_medical (HERD),470,NC,Asheville,35.5951,-82.5515,city,5,5,21,true
-"U. North Carolina, Chapel Hill",university_or_academic_medical (HERD),12,NC,Chapel Hill,35.9132,-79.0558,city,53,50,82,true
+"U. North Carolina, Chapel Hill",university_or_academic_medical (HERD),12,NC,Chapel Hill,35.9132,-79.0558,city,59,59,96,true
 "U. North Carolina, Charlotte",university_or_academic_medical (HERD),184,NC,Charlotte,35.2271,-80.8431,city,16,16,25,true
-"U. North Carolina, Greensboro",university_or_academic_medical (HERD),183,NC,Greensboro,36.0726,-79.792,city,39,39,47,true
+"U. North Carolina, Greensboro",university_or_academic_medical (HERD),183,NC,Greensboro,36.0726,-79.792,city,40,40,47,true
 "U. North Carolina, Wilmington",university_or_academic_medical (HERD),287,NC,,35.6301,-79.8064,state,24,24,48,true
-U. North Dakota,university_or_academic_medical (HERD),137,ND,Grand Forks,47.9253,-97.0329,city,28,28,38,true
-U. North Florida,university_or_academic_medical (HERD),333,FL,Jacksonville,30.3322,-81.6557,city,6,6,13,true
-"U. North Texas, Denton",university_or_academic_medical (HERD),170,TX,Denton,33.2148,-97.1331,city,10,10,69,true
-"U. North Texas, Health Science Center",university_or_academic_medical (HERD),167,TX,Fort Worth,32.7555,-97.3308,city,14,14,44,true
+U. North Dakota,university_or_academic_medical (HERD),137,ND,Grand Forks,47.9253,-97.0329,city,29,29,45,true
+U. North Florida,university_or_academic_medical (HERD),333,FL,Jacksonville,30.3322,-81.6557,city,36,36,40,true
+"U. North Texas, Denton",university_or_academic_medical (HERD),170,TX,Denton,33.2148,-97.1331,city,9,9,48,true
+"U. North Texas, Health Science Center",university_or_academic_medical (HERD),167,TX,Fort Worth,32.7555,-97.3308,city,13,13,35,true
 U. Northern Colorado,university_or_academic_medical (HERD),400,CO,Greeley,40.4233,-104.7091,city,5,5,6,true
-U. Notre Dame,university_or_academic_medical (HERD),100,IN,Notre Dame,41.7001,-86.2379,city,92,78,127,true
-U. Oklahoma,university_or_academic_medical (HERD),72,OK,Oklahoma City,35.4676,-97.5164,city,19,17,84,true
-U. Oregon,university_or_academic_medical (HERD),149,OR,Eugene,44.0521,-123.0868,city,44,15,120,true
-U. Pennsylvania,university_or_academic_medical (HERD),4,PA,Philadelphia,39.9526,-75.1652,city,168,160,157,true
-"U. Pittsburgh, Pittsburgh",university_or_academic_medical (HERD),17,PA,Pittsburgh,40.4406,-79.9959,city,58,53,93,true
-"U. Puerto Rico, Mayaguez",university_or_academic_medical (HERD),244,PR,Mayagüez,18.2208,-66.5901,state,10,10,7,true
+U. Northern Iowa,university_or_academic_medical (HERD),487,IA,,42.0115,-93.2105,state,4,4,14,true
+U. Notre Dame,university_or_academic_medical (HERD),100,IN,Notre Dame,41.7001,-86.2379,city,46,44,121,true
+U. Oklahoma,university_or_academic_medical (HERD),72,OK,Oklahoma City,35.4676,-97.5164,city,11,10,28,true
+U. Oregon,university_or_academic_medical (HERD),149,OR,Eugene,44.0521,-123.0868,city,20,16,122,true
+U. Pennsylvania,university_or_academic_medical (HERD),4,PA,Philadelphia,39.9526,-75.1652,city,168,163,161,true
+"U. Pittsburgh, Pittsburgh",university_or_academic_medical (HERD),17,PA,Pittsburgh,40.4406,-79.9959,city,58,58,99,true
+"U. Puerto Rico, Mayaguez",university_or_academic_medical (HERD),244,PR,Mayagüez,18.2208,-66.5901,state,11,11,7,true
 "U. Puerto Rico, Medical Sciences Campus",university_or_academic_medical (HERD),230,PR,San Juan,18.2208,-66.5901,state,12,12,9,true
 "U. Puerto Rico, Rio Piedras",university_or_academic_medical (HERD),270,PR,San Juan,18.2208,-66.5901,state,38,38,73,true
 U. Puget Sound,university_or_academic_medical (HERD),726,WA,Tacoma,47.4009,-121.4905,state,3,3,2,true
-U. Rhode Island,university_or_academic_medical (HERD),160,RI,Kingston,41.4804,-71.5226,city,29,29,37,true
-U. Rochester,university_or_academic_medical (HERD),73,NY,Rochester,43.1566,-77.6088,city,55,46,118,true
+U. Rhode Island,university_or_academic_medical (HERD),160,RI,Kingston,41.4804,-71.5226,city,18,18,25,true
 U. San Diego,university_or_academic_medical (HERD),347,CA,San Diego,32.7157,-117.1611,city,1,1,2,true
 U. South Alabama,university_or_academic_medical (HERD),212,AL,Mobile,30.6954,-88.0399,city,18,18,49,true
-"U. South Carolina, Columbia",university_or_academic_medical (HERD),117,SC,Columbia,33.8569,-80.945,state,5,5,12,true
-U. South Florida,university_or_academic_medical (HERD),71,FL,Tampa,27.9506,-82.4572,city,21,16,79,true
-U. Southern California,university_or_academic_medical (HERD),28,CA,Los Angeles,34.0522,-118.2437,city,34,32,67,true
-U. Southern Maine,university_or_academic_medical (HERD),433,ME,Portland,43.6591,-70.2568,city,10,10,1,true
-U. Southern Mississippi,university_or_academic_medical (HERD),185,MS,Hattiesburg,31.3271,-89.2903,city,1,1,3,true
-"U. Tennessee, Health Science Center",university_or_academic_medical (HERD),176,TN,Memphis,35.1495,-90.049,city,16,16,127,true
-"U. Tennessee, Knoxville",university_or_academic_medical (HERD),90,TN,Knoxville,35.9606,-83.9207,city,51,40,33,true
-"U. Texas Health Science Center, Houston",university_or_academic_medical (HERD),83,TX,Houston,29.7604,-95.3698,city,15,4,8,true
+"U. South Carolina, Columbia",university_or_academic_medical (HERD),117,SC,Columbia,33.8569,-80.945,state,61,60,109,true
+U. South Florida,university_or_academic_medical (HERD),71,FL,Tampa,27.9506,-82.4572,city,40,40,43,true
+U. Southern California,university_or_academic_medical (HERD),28,CA,Los Angeles,34.0522,-118.2437,city,38,38,77,true
+U. Southern Mississippi,university_or_academic_medical (HERD),185,MS,Hattiesburg,31.3271,-89.2903,city,2,2,3,true
+"U. Tennessee, Health Science Center",university_or_academic_medical (HERD),176,TN,Memphis,35.1495,-90.049,city,16,16,176,true
+"U. Tennessee, Knoxville",university_or_academic_medical (HERD),90,TN,Knoxville,35.9606,-83.9207,city,65,64,55,true
+"U. Texas Health Science Center, Houston",university_or_academic_medical (HERD),83,TX,Houston,29.7604,-95.3698,city,14,14,12,true
 "U. Texas Health Science Center, San Antonio",university_or_academic_medical (HERD),105,TX,San Antonio,29.4241,-98.4936,city,22,22,175,true
-U. Texas M. D. Anderson Cancer Center,university_or_academic_medical (HERD),23,TX,Houston,29.7604,-95.3698,city,39,34,174,true
-U. Texas Medical Branch,university_or_academic_medical (HERD),132,TX,Galveston,29.3013,-94.7977,city,8,8,19,true
+U. Texas M. D. Anderson Cancer Center,university_or_academic_medical (HERD),23,TX,Houston,29.7604,-95.3698,city,64,62,231,true
+U. Texas Medical Branch,university_or_academic_medical (HERD),132,TX,Galveston,29.3013,-94.7977,city,9,9,31,true
 U. Texas Rio Grande Valley,university_or_academic_medical (HERD),177,TX,McAllen,31.0545,-97.5635,state,19,19,4,true
-U. Texas Southwestern Medical Center,university_or_academic_medical (HERD),42,TX,Dallas,32.7767,-96.797,city,68,64,74,true
 U. Texas of the Permian Basin,university_or_academic_medical (HERD),623,TX,,31.0545,-97.5635,state,18,18,22,true
-"U. Texas, Arlington",university_or_academic_medical (HERD),145,TX,Arlington,32.7357,-97.1081,city,15,15,21,true
-"U. Texas, Austin",university_or_academic_medical (HERD),27,TX,Austin,30.2672,-97.7431,city,48,43,22,true
-"U. Texas, Dallas",university_or_academic_medical (HERD),148,TX,Richardson,32.9483,-96.7299,city,8,8,24,true
-"U. Texas, El Paso",university_or_academic_medical (HERD),158,TX,El Paso,31.7619,-106.485,city,14,7,20,true
-"U. Texas, San Antonio",university_or_academic_medical (HERD),153,TX,San Antonio,29.4241,-98.4936,city,17,17,52,true
-U. Toledo,university_or_academic_medical (HERD),206,OH,Toledo,41.6528,-83.5379,city,22,22,42,true
-U. Tulsa,university_or_academic_medical (HERD),257,OK,,35.5653,-96.9289,state,12,12,14,true
-U. Utah,university_or_academic_medical (HERD),48,UT,Salt Lake City,40.7608,-111.891,city,80,78,163,true
+"U. Texas, Arlington",university_or_academic_medical (HERD),145,TX,Arlington,32.7357,-97.1081,city,1,1,7,true
+"U. Texas, Austin",university_or_academic_medical (HERD),27,TX,Austin,30.2672,-97.7431,city,46,46,35,true
+"U. Texas, El Paso",university_or_academic_medical (HERD),158,TX,El Paso,31.7619,-106.485,city,21,14,33,true
+"U. Texas, San Antonio",university_or_academic_medical (HERD),153,TX,San Antonio,29.4241,-98.4936,city,31,31,79,true
+U. Toledo,university_or_academic_medical (HERD),206,OH,Toledo,41.6528,-83.5379,city,45,45,71,true
+U. Utah,university_or_academic_medical (HERD),48,UT,Salt Lake City,40.7608,-111.891,city,56,56,115,true
 U. Vermont,university_or_academic_medical (HERD),123,VT,Burlington,44.4759,-73.2121,city,10,10,21,true
-"U. Virginia, Charlottesville",university_or_academic_medical (HERD),44,VA,Charlottesville,38.0293,-78.4767,city,50,48,31,true
-"U. Washington, Bothell",university_or_academic_medical (HERD),476,WA,Bothell,47.7623,-122.2054,city,11,11,6,true
-"U. Washington, Seattle",university_or_academic_medical (HERD),8,WA,Seattle,47.6062,-122.3321,city,64,58,82,true
-U. Wisconsin-Madison,university_or_academic_medical (HERD),7,WI,Madison,43.0731,-89.4012,city,65,61,45,true
+"U. Virginia, Charlottesville",university_or_academic_medical (HERD),44,VA,Charlottesville,38.0293,-78.4767,city,50,50,41,true
+"U. Washington, Bothell",university_or_academic_medical (HERD),476,WA,Bothell,47.7623,-122.2054,city,14,14,15,true
+"U. Washington, Seattle",university_or_academic_medical (HERD),8,WA,Seattle,47.6062,-122.3321,city,64,63,89,true
+U. West Florida,university_or_academic_medical (HERD),250,FL,,27.7663,-81.6868,state,1,1,4,true
+U. Wisconsin-Madison,university_or_academic_medical (HERD),7,WI,Madison,43.0731,-89.4012,city,63,63,58,true
 U. Wisconsin-Milwaukee,university_or_academic_medical (HERD),217,WI,Milwaukee,43.0389,-87.9065,city,11,11,11,true
 U. Wisconsin-Oshkosh,university_or_academic_medical (HERD),549,WI,Oshkosh,44.2685,-89.6165,state,4,4,15,true
-U. Wisconsin-Stevens Point,university_or_academic_medical (HERD),488,WI,Stevens Point,44.2685,-89.6165,state,13,13,117,true
+U. Wisconsin-Stevens Point,university_or_academic_medical (HERD),488,WI,Stevens Point,44.2685,-89.6165,state,16,16,117,true
 U. Wisconsin-Stout,university_or_academic_medical (HERD),777,WI,Menomonie,44.8755,-91.9193,city,6,6,2,true
 U. Wisconsin-Superior,university_or_academic_medical (HERD),457,WI,Superior,44.2685,-89.6165,state,2,2,5,true
-U. Wyoming,university_or_academic_medical (HERD),142,WY,Laramie,41.3114,-105.5911,city,5,5,24,true
-U. of the District of Columbia,university_or_academic_medical (HERD),337,DC,Washington,38.9072,-77.0369,city,11,11,66,true
+U. Wisconsin-Whitewater,university_or_academic_medical (HERD),876,WI,,44.2685,-89.6165,state,1,1,0,false
+U. Wyoming,university_or_academic_medical (HERD),142,WY,Laramie,41.3114,-105.5911,city,4,4,4,true
+U. of the District of Columbia,university_or_academic_medical (HERD),337,DC,Washington,38.9072,-77.0369,city,15,15,132,true
 U. of the Incarnate Word,university_or_academic_medical (HERD),597,TX,San Antonio,29.4241,-98.4936,city,8,8,10,true
 U. of the Pacific,university_or_academic_medical (HERD),371,CA,Stockton,37.9577,-121.2908,city,4,4,7,true
-U. of the Virgin Islands,university_or_academic_medical (HERD),364,VI,St. Thomas,18.3381,-64.8941,city,14,14,30,true
-UMakers,makerspace_or_shop,,CA,Upland,34.0975,-117.6484,city,5,0,0,false
-USDA Agricultural Marketing Service (National Science Laboratories),other_org,,GA,Blakely,31.3774,-84.9341,city,1,1,1,true
-UW-Stout Manufacturing Outreach Center (MOC),mep_or_manufacturing_network,,WI,Menomonie,44.8755,-91.9193,city,1,0,0,false
-Uniformed Services U. of the Health Sciences,university_or_academic_medical (HERD),86,MD,Bethesda,38.9847,-77.0947,city,8,0,0,false
-University of Louisville / University of Kentucky,multi_institution_entry,,,,,,,1,0,0,false
-University of Tennessee Center for Industrial Services (UT CIS),mep_or_manufacturing_network,,TN,Nashville,36.1627,-86.7816,city,1,0,0,false
-University of Utah Manufacturing Extension Partnership (UUMEP) Center,mep_or_manufacturing_network,,UT,Salt Lake City,40.7608,-111.891,city,1,0,0,false
-University of Washington / Oregon State University,multi_institution_entry,,,,,,,1,0,0,false
-Utah State U.,university_or_academic_medical (HERD),74,UT,Logan,41.736,-111.8338,city,16,7,32,true
+U. of the Virgin Islands,university_or_academic_medical (HERD),364,VI,St. Thomas,18.3381,-64.8941,city,32,32,52,true
+"Union C., Schenectady",university_or_academic_medical (HERD),584,NY,,42.1657,-74.9481,state,3,3,1,true
+Utah State U.,university_or_academic_medical (HERD),74,UT,Logan,41.736,-111.8338,city,36,35,61,true
 Utah Tech U.,university_or_academic_medical (HERD),917,UT,St. George,40.15,-111.8624,state,22,22,73,true
 Utah Valley U.,university_or_academic_medical (HERD),626,UT,Orem,40.15,-111.8624,state,1,1,3,true
-VA Eastern Colorado Health Care,cancer_center_or_federal_lab,,CO,Aurora,39.7294,-104.8319,city,4,4,13,true
 Valdosta State U.,university_or_academic_medical (HERD),859,GA,Valdosta,32.6415,-83.4426,state,1,1,2,true
-Vanderbilt U. and Vanderbilt U. Medical Center,university_or_academic_medical (HERD),26,TN,Nashville,36.1627,-86.7816,city,54,51,84,true
-Vermont Manufacturing Extension Center (VMEC),mep_or_manufacturing_network,,VT,Randolph Center,43.9401,-72.6101,city,1,0,0,false
-Virginia Commonwealth U.,university_or_academic_medical (HERD),64,VA,Richmond,37.5407,-77.436,city,17,9,45,true
-Virginia Polytechnic Institute and State U.,university_or_academic_medical (HERD),54,VA,Blacksburg,37.2296,-80.4139,city,37,23,30,true
-Virginia Tech / Pacific Northwest National Laboratory,multi_institution_entry,,,,,,,1,0,0,false
-Wake Forest U.,university_or_academic_medical (HERD),92,NC,Winston-Salem,36.0999,-80.2442,city,10,0,0,false
-Wake Technical Community College,college_core,,NC,Raleigh,35.7796,-78.6382,city,1,0,0,false
-Washington State U.,university_or_academic_medical (HERD),81,WA,Pullman,46.7298,-117.1817,city,40,31,66,true
-"Washington U., Saint Louis",university_or_academic_medical (HERD),16,MO,Saint Louis,38.627,-90.1994,city,69,65,65,true
-Wayne State U.,university_or_academic_medical (HERD),115,MI,Detroit,42.3314,-83.0458,city,26,26,56,true
+Vanderbilt U. and Vanderbilt U. Medical Center,university_or_academic_medical (HERD),26,TN,Nashville,36.1627,-86.7816,city,56,55,91,true
+Virginia Commonwealth U.,university_or_academic_medical (HERD),64,VA,Richmond,37.5407,-77.436,city,12,11,48,true
+Virginia Polytechnic Institute and State U.,university_or_academic_medical (HERD),54,VA,Blacksburg,37.2296,-80.4139,city,3,3,10,true
+Wake Forest U.,university_or_academic_medical (HERD),92,NC,Winston-Salem,36.0999,-80.2442,city,8,8,1,true
+Washington State U.,university_or_academic_medical (HERD),81,WA,Pullman,46.7298,-117.1817,city,27,27,56,true
+"Washington U., Saint Louis",university_or_academic_medical (HERD),16,MO,Saint Louis,38.627,-90.1994,city,35,34,74,true
+Wayne State U.,university_or_academic_medical (HERD),115,MI,Detroit,42.3314,-83.0458,city,48,48,125,true
 Weber State U.,university_or_academic_medical (HERD),375,UT,Ogden,41.223,-111.9738,city,28,28,21,true
 Wesleyan U.,university_or_academic_medical (HERD),356,CT,Middletown,41.5623,-72.6506,city,4,4,4,true
 West Chester U. Pennsylvania,university_or_academic_medical (HERD),402,PA,West Chester,39.9607,-75.6055,city,1,1,12,true
-West Virginia Manufacturing Extension Partnership (WVMEP),mep_or_manufacturing_network,,WV,Morgantown,39.6295,-79.9559,city,1,0,0,false
+West Liberty U.,university_or_academic_medical (HERD),718,WV,,38.4912,-80.9545,state,1,1,4,true
 West Virginia State U.,university_or_academic_medical (HERD),447,WV,,38.4912,-80.9545,state,5,5,10,true
-West Virginia U.,university_or_academic_medical (HERD),129,WV,Morgantown,39.6295,-79.9559,city,56,56,67,true
+West Virginia U.,university_or_academic_medical (HERD),129,WV,Morgantown,39.6295,-79.9559,city,108,108,127,true
+Western Carolina U.,university_or_academic_medical (HERD),599,NC,,35.6301,-79.8064,state,1,1,0,false
+Western Connecticut State U.,university_or_academic_medical (HERD),842,CT,,41.5978,-72.7554,state,15,15,11,true
 Western Illinois U.,university_or_academic_medical (HERD),605,IL,Macomb,40.3495,-88.9861,state,3,3,3,true
-Western Kentucky U.,university_or_academic_medical (HERD),376,KY,Bowling Green,36.9685,-86.4808,city,21,21,37,true
+Western Kentucky U.,university_or_academic_medical (HERD),376,KY,Bowling Green,36.9685,-86.4808,city,44,44,43,true
 Western Michigan U. and Homer Stryker M.D. School of Medicine,university_or_academic_medical (HERD),218,MI,Kalamazoo,43.3266,-84.5361,state,4,4,14,true
-Western New York Technology Development Center,mep_or_manufacturing_network,,NY,Buffalo,42.8864,-78.8784,city,1,0,0,false
+Western Oregon U.,university_or_academic_medical (HERD),736,OR,,43.8041,-120.5542,state,6,6,8,true
 Western U. of Health Sciences,university_or_academic_medical (HERD),399,CA,Pomona,34.0551,-117.75,city,1,1,1,true
-Whitehead Institute for Biomedical Research,other_org,,MA,Cambridge,42.3736,-71.1097,city,5,5,44,true
-Wichita State U.,university_or_academic_medical (HERD),78,KS,Wichita,37.6872,-97.3301,city,32,28,20,true
-William & Mary,university_or_academic_medical (HERD),180,VA,Gloucester Point,37.254,-76.4991,city,1,1,21,true
-Wisconsin Manufacturing Extension Partnership (WMEP),mep_or_manufacturing_network,,WI,Madison,43.0731,-89.4012,city,1,0,0,false
-Woods Hole Oceanographic Institution,university_or_academic_medical (HERD),119,MA,Woods Hole,41.5265,-70.6731,city,7,7,9,true
-Worcester Polytechnic Institute,university_or_academic_medical (HERD),201,MA,Worcester,42.2626,-71.8023,city,26,26,58,true
-Wright State U.,university_or_academic_medical (HERD),318,OH,Dayton,39.7589,-84.1916,city,16,16,14,true
-Xavier U.,university_or_academic_medical (HERD),710,OH,Cincinnati,39.1031,-84.512,city,3,3,1,true
+Whittier C.,university_or_academic_medical (HERD),910,CA,,36.7783,-119.4179,state,2,2,8,true
+Wichita State U.,university_or_academic_medical (HERD),78,KS,Wichita,37.6872,-97.3301,city,1,0,5,true
+William & Mary,university_or_academic_medical (HERD),180,VA,Gloucester Point,37.254,-76.4991,city,10,10,29,true
+William Paterson U.,university_or_academic_medical (HERD),719,NJ,,40.2989,-74.521,state,4,4,0,false
+Worcester Polytechnic Institute,university_or_academic_medical (HERD),201,MA,Worcester,42.2626,-71.8023,city,28,28,58,true
+Wright State U.,university_or_academic_medical (HERD),318,OH,Dayton,39.7589,-84.1916,city,30,30,29,true
 Xavier U. Louisiana,university_or_academic_medical (HERD),334,LA,New Orleans,29.9511,-90.0715,city,1,1,1,true
-Yale U.,university_or_academic_medical (HERD),9,CT,New Haven,41.3083,-72.9279,city,57,49,63,true
-mHUB,mep_or_manufacturing_network,,IL,Chicago,41.8781,-87.6298,city,24,0,4,true
+Yale U.,university_or_academic_medical (HERD),9,CT,New Haven,41.3083,-72.9279,city,53,51,76,true
