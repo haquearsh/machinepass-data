@@ -1,26 +1,26 @@
-# MachinePass public dataset (v0.1.0)
+# MachinePass public dataset (v0.1.1)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24867039.svg)](https://doi.org/10.5281/zenodo.24867039)
 
 A public inventory of research and fabrication machines at U.S. universities and related institutions. This is the open data release for [MachinePass](https://machinepass.tech), a public database built by Arsh Haque.
 
-**Version:** 0.1.0, released Saturday, December 5, 2026 (Pacific time)
+**Version:** 0.1.1, released Monday, December 7, 2026 (Pacific time). Replaces 0.1.0 (December 5, 2026). See `CHANGELOG.md`.
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
-**Counts:** 9,360 machines at 394 institutions across 50+ U.S. states and territories, as listed on the live site with no filters. **$1B+ in machines (estimated).** Method: [`docs/value-estimate.md`](docs/value-estimate.md). The v0.1.0 release files below can differ from the live site because of display filters.
+**Counts:** 9,360 machines at 394 institutions across 53 U.S. states and territories, exactly the set listed on the live site, https://machinepass.tech. Every file in this release has those counts. **Estimated replacement value: about $1.68B in machines** (mid case; range $0.95B to $2.63B). Method: [`docs/value-estimate.md`](docs/value-estimate.md).
 
 ## What is in the download
 
-All files are in `data/`, as CSV and JSON (a JSON array of objects, UTF-8). The row counts in this table are from the v0.1.0 release files.
+All files are in `data/`, as CSV and JSON (a JSON array of objects, UTF-8). The row counts in this table are from the v0.1.1 release files.
 
 | File | Rows | Columns | What it is |
 |---|---:|---:|---|
-| `data/machines.csv` / `.json` | 10,115 | 23 | One row per machine |
-| `data/institutions.csv` / `.json` | 560 | 12 | One row per institution |
-| `data/rates.csv` / `.json` | 17,044 | 18 | Published external rate lines (see below) |
+| `data/machines.csv` / `.json` | 9,360 | 23 | One row per machine |
+| `data/institutions.csv` / `.json` | 394 | 12 | One row per institution |
+| `data/rates.csv` / `.json` | 17,147 | 18 | Rate and service lines; 12,732 carry a published external rate or formula, 4,415 are service listings with no public dollar figure (see below) |
 | `data/taxonomy.csv` / `.json` | 218 | 2 | Category labels used on machines |
 
-Start with `machines.csv`. Join `institution` to the institutions table, `machine_id` to rates where a rate is linked, and `taxonomy_ids` (semicolon-separated) to `taxonomy_id`.
+Start with `machines.csv`. Join `institution` to the institutions table, `machine_id` to rates where a rate is linked, and `taxonomy_ids` (a list written like `{afm,ftir}`) to `taxonomy_id`.
 
 Column-by-column definitions are in `DATA_DICTIONARY.md`. How the data was built is in `PROVENANCE.md`. Changes are in `CHANGELOG.md`. Citation is in `CITATION.cff`.
 
@@ -32,7 +32,7 @@ Column-by-column definitions are in `DATA_DICTIONARY.md`. How the data was built
 - A contacts table (that data exists for internal use and is not part of this release)
 - Search-index text
 
-Each machine keeps official facility or institution request links: `source_url`, `fee_table_url`, and, when we could identify one, `official_request_url` (an iLab page, a request or booking form, or the facility's own access-policy page). About a quarter of machines have an `official_request_url` in this version. If that field is blank, use the facility's `source_url` or `fee_table_url`.
+Each machine keeps official facility or institution request links: `source_url`, `fee_table_url`, and, when we could identify one, `official_request_url` (an iLab page, a request or booking form, or the facility's own access-policy page). 2,022 of 9,360 machines (22%) have an `official_request_url` in this version. If that field is blank, use the facility's `source_url` or `fee_table_url`.
 
 Bulk copying of this dataset is allowed under CC BY 4.0, with attribution. Please do not use it to send unsolicited mass outreach to universities. Send requests through each school's official request channel.
 
@@ -40,19 +40,19 @@ Bulk copying of this dataset is allowed under CC BY 4.0, with attribution. Pleas
 
 Please credit MachinePass and link to the license, for example:
 
-> MachinePass public university machine inventory, v0.1.0, Arsh Haque, 2026, CC BY 4.0, https://machinepass.tech
+> MachinePass public university machine inventory, v0.1.1, Arsh Haque, 2026, CC BY 4.0, https://machinepass.tech
 
 If you adapt the files, say that you did.
 
 ## Cite
 
-Please cite this dataset if you use it. A machine-readable citation is in `CITATION.cff` (GitHub will show a Cite button). The canonical identifier is the concept DOI, [10.5281/zenodo.24867039](https://doi.org/10.5281/zenodo.24867039), which always resolves to the latest version. This version:
+Please cite this dataset if you use it. A machine-readable citation is in `CITATION.cff` (GitHub will show a Cite button). The canonical identifier is the concept DOI, [10.5281/zenodo.24867039](https://doi.org/10.5281/zenodo.24867039), which always resolves to the latest version. A version-specific DOI for 0.1.1 will be added after it is published on Zenodo. Until then, cite:
 
-> Haque, A. (2026). MachinePass public university machine inventory (Version 0.1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24867040
+> Haque, A. (2026). MachinePass public university machine inventory (Version 0.1.1) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24867039
 
 ## Corrections and takedowns
 
-If you manage a listed facility, or you see a factual error or a privacy problem, please open a GitHub issue with the correction or takedown template in `.github/ISSUE_TEMPLATE/`. The target is a decision within 10 business days. Once the site `/data` page is live, you can also use the form there.
+If you manage a listed facility, or you see a factual error or a privacy problem, please open a GitHub issue with the correction or takedown template in `.github/ISSUE_TEMPLATE/`. The target is a decision within 10 business days. You can also use the corrections form at https://machinepass.tech/corrections.
 
 A bottom-up equipment value estimate (class-level aggregates only) is in `docs/value-estimate.md`.
 

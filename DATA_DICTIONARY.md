@@ -1,12 +1,12 @@
-# Data dictionary (v0.1.0)
+# Data dictionary (v0.1.1)
 
 All files are UTF-8. CSV files use commas, with RFC 4180 quoting. JSON files are arrays of objects with the same column names. Blank means the value was not in the source, not that it was invented and then removed.
 
-This release is the locked 10,115-machine / 560-institution set (built December 4, 2026, Pacific time). The public cut was made December 5, 2026.
+This release is the 9,360-machine / 394-institution set listed on https://machinepass.tech on December 7, 2026 (Pacific time). The live site is the source of truth for these counts.
 
 ## data/machines.csv and data/machines.json
 
-10,115 rows, 23 columns. One row per machine.
+9,360 rows, 23 columns. One row per machine.
 
 | Column | Type | Description |
 |---|---|---|
@@ -32,7 +32,7 @@ This release is the locked 10,115-machine / 560-institution set (built December 
 | lat | number | Latitude of the institution or city centroid. |
 | lon | number | Longitude of the institution or city centroid. |
 | geo_precision | string | How precise the coordinates are (for example institution or city). |
-| taxonomy_ids | string | Semicolon-separated `taxonomy_id` values. |
+| taxonomy_ids | string | A list of `taxonomy_id` values written like `{afm,ftir}`; `{}` when none. |
 
 The source table also had a `search_text` index field. It is omitted here.
 
@@ -40,7 +40,7 @@ The locked inventory also had a `contact` field with staff names, emails, and ph
 
 ## data/institutions.csv and data/institutions.json
 
-560 rows, 12 columns. One row per institution with at least one machine in this release.
+394 rows, 12 columns. One row per institution with at least one machine in this release.
 
 | Column | Type | Description |
 |---|---|---|
@@ -53,12 +53,12 @@ The locked inventory also had a `contact` field with staff names, emails, and ph
 | geo_precision | string | How precise those coordinates are. |
 | machines | integer | Number of machine rows at this institution. |
 | machines_with_fee_table | integer | Machine rows with a fee-table URL. |
-| rate_lines | integer | Rate rows for this institution in `rates`. |
+| rate_lines | integer | Rate rows for this institution, as tallied on the live site (the tally counts two repeated rate lines twice, so the column sums to 2 more than the rows in `rates`). |
 | has_published_rates | string | Whether the institution has at least one rate line. |
 
 ## data/rates.csv and data/rates.json
 
-17,044 rows, 18 columns. One row per published rate or service line.
+17,147 rows, 18 columns. One row per published rate or service line.
 
 | Column | Type | Description |
 |---|---|---|
@@ -77,7 +77,7 @@ The locked inventory also had a `contact` field with staff names, emails, and ph
 | stale_pre_2024 | string | Flag if the table appears to predate 2024. |
 | machine_match | string | How the rate was joined to a machine, when it was. |
 
-Removed from the public rates table: `internal_rate_raw`, and (if present in the internal build) `internal_amount_usd` and `internal_kind`. A rate row is still listed if it only had an internal amount, so the service name and fee-table URL remain; the internal figure itself is not published. 12,668 of 17,044 rows still have a public external rate or a remaining formula. 4,376 rows remain as service listings with no public dollar figure in this file.
+Removed from the public rates table: `internal_rate_raw`, and (if present in the internal build) `internal_amount_usd` and `internal_kind`. A rate row is still listed if it only had an internal amount, so the service name and fee-table URL remain; the internal figure itself is not published. 12,732 of 17,147 rows still have a public external rate or a remaining formula. 4,415 rows remain as service listings with no public dollar figure in this file.
 
 ## data/taxonomy.csv and data/taxonomy.json
 
