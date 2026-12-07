@@ -7,11 +7,11 @@ A public inventory of research and fabrication machines at U.S. universities and
 
 **Version:** 0.1.0, released Saturday, December 5, 2026 (Pacific time)
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
-**Counts:** 8,000+ machines at 300+ institutions across 50+ U.S. states and territories. **$1B+ in machines (estimated).** Method: [`docs/value-estimate.md`](docs/value-estimate.md).
+**Counts:** 9,360 machines at 394 institutions across 50+ U.S. states and territories, as listed on the live site with no filters. **$1B+ in machines (estimated).** Method: [`docs/value-estimate.md`](docs/value-estimate.md). The v0.1.0 release files below can differ from the live site because of display filters.
 
 ## What is in the download
 
-All files are in `data/`, as CSV and JSON (a JSON array of objects, UTF-8).
+All files are in `data/`, as CSV and JSON (a JSON array of objects, UTF-8). The row counts in this table are from the v0.1.0 release files.
 
 | File | Rows | Columns | What it is |
 |---|---:|---:|---|
