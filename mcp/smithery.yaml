@@ -1,0 +1,10 @@
+# Stdio launch for Smithery. No API key. The server reads the public dataset only.
+# https://www.smithery.ai/future
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties: {}
+    additionalProperties: false
+  commandFunction: |-
+    (config) => ({ command: 'npx', args: ['-y', 'machinepass-mcp'] })

@@ -3,7 +3,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24867039.svg)](https://doi.org/10.5281/zenodo.24867039)
 
-A public inventory of research and fabrication machines at U.S. universities and related institutions. This is the open data release for [MachinePass](https://machinepass.tech), a public database built by Arsh Haque.
+A public inventory of research and fabrication machines at U.S. universities and related institutions. This is the open data release for [MachinePass](https://machinepass.tech), a public database built by Arsh Haque. Agents can search the same public files through the read-only MCP server in [`mcp/`](mcp/) (see [MCP server](#mcp-server)).
 
 **Version:** 0.1.0, released Saturday, December 5, 2026 (Pacific time)
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
@@ -62,3 +62,9 @@ A bottom-up equipment value estimate (class-level aggregates only) is in `docs/v
 - Live database: https://machinepass.tech
 - License summary: https://creativecommons.org/licenses/by/4.0/
 - License legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+## MCP server
+
+A read-only MCP server in [`mcp/`](mcp/) searches the public tables in this repository (machines, institutions, published external rates, and the capability taxonomy). It speaks stdio for local clients and Streamable HTTP for a host you run yourself. It does not add personal contacts or internal rates. Every tool result links to https://machinepass.tech and includes the CC BY 4.0 citation.
+
+Install snippets for Claude Desktop and Cursor, plus `server.json` and `smithery.yaml`, are in [`mcp/README.md`](mcp/README.md). Publishing to npm and the directories is left to the maintainer. Nothing in this repo deploys a server.
