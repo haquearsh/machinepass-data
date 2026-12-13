@@ -1,8 +1,8 @@
-# Provenance (v0.1.1)
+# Provenance (v0.1.2)
 
 ## Who compiled this
 
-MachinePass is a personal project by Arsh Haque. The live site is https://machinepass.tech. This public export was built on Monday, December 7, 2026 (Pacific time) from the set the live site lists on that date. Version 0.1.0 (December 5) was built from an earlier, larger inventory; see `CHANGELOG.md`.
+MachinePass is a personal project by Arsh Haque. The live site is https://machinepass.tech. This public export was built on Sunday, December 13, 2026 (Pacific time) from the set the live site lists on that date. Version 0.1.1 (December 7) and version 0.1.0 (December 5) were built from earlier, larger sets; see `CHANGELOG.md`.
 
 ## What the license covers
 
@@ -12,7 +12,7 @@ The CC BY 4.0 license in `LICENSE` covers the compilation, structure, normalizat
 
 Rows were compiled from publicly posted core-facility, shop, and recharge pages, including published fee tables, and then deduplicated. Institution names were aligned to a canonical list. Research universities were matched to the NSF Higher Education Research and Development (HERD) FY2025 ranking when they appear on that list. Coordinates are institution or city centroids, not the location of a specific room.
 
-This public folder is a cleaned cut of the MachinePass launch set that the live site lists: 9,360 machines at 394 institutions. The machine ids, rate ids and institution names in this release were checked against the live site database and are identical to what the site lists. The selection rule is universities (including medical schools) with a published dollar rate on an official fee page and a facility contact on record (the contact itself is not published). Makerspaces, labs, libraries and community colleges that do not meet the rule are not in this version.
+This public folder is a cleaned cut of the MachinePass launch set that the live site lists: 8,346 machines at 361 institutions. The machine ids, rate ids and institution names in this release were checked against the live site database and are identical to what the site lists. The selection rule is universities (including medical schools) with a published dollar rate on an official fee page and a facility-level contact on record (the contact itself is not published). Machines whose facility has no facility-level contact were removed from the site on December 11, 2026, and are not in this version. Makerspaces, labs, libraries and community colleges that do not meet the rule are not in this version.
 
 No values were invented to fill blanks. Printed multiplier formulas were kept as text and were not converted into dollar amounts.
 

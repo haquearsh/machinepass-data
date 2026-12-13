@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.1.2 - 2026-12-13
+
+Alignment release. The live site, https://machinepass.tech, is the source of truth for what MachinePass lists. This version contains exactly the machines, institutions and rate lines the site lists on December 13, 2026 and nothing else.
+
+- **8,346 machines, 361 institutions, 16,453 rate and service lines.** Version 0.1.1 had 9,360 machines, 394 institutions and 17,147 rate lines. 1,014 machines and 33 institutions from 0.1.1 are no longer listed; no machine or institution was added.
+- **Stricter contact rule.** The site now lists a machine only when its facility has a facility-level contact on record (the contact itself is not published). The contact rule removed rows without a facility-level contact. It first hid 1,858 machines on December 11, 2026; 923 of them were restored the same day once a facility email was found for them. Separately, 79 non-instrument rows (clinics, staff-time rates, meat-market and biobank rows) were removed on December 10, 2026. Together: 9,360 - 79 - 935 = 8,346 machines.
+- **Rate lines.** Rate lines for hidden machines are removed with them. 16,453 rate lines remain, the same figure the site shows. 487 of them have no linked machine and belong to 28 institutions that are not otherwise listed, because all of those institutions' machines are hidden; the site's own count includes them, so they are kept here. They are the rows in `rates.csv` whose `institution` is not in `institutions.csv`.
+- Same public-field rules as 0.1.0 and 0.1.1. No personal contacts, no internal rates, no search text. Staff names that follow a title or "contact" wording were removed from free text: this changed a name-like phrase in 302 machine rows compared with the site text. Formula text that stated an internal dollar figure was reduced to a non-dollar rule in 554 rate lines.
+- `institutions.csv` machine counts, fee-table counts and rate-line counts are recomputed for this set. Its rate-line column sums to 15,966; the other 487 lines are the unlinked rows described above.
+- Updated: `README.md`, `DATA_DICTIONARY.md`, `PROVENANCE.md`, `SCAN_REPORT.md`, `CITATION.cff`, `.zenodo.json`, `datapackage.json` and `docs/value-estimate.md` (the estimate was re-run on this set: about $1.56B mid case, range $0.88B to $2.44B).
+
 ## 0.1.1 - 2026-12-07
 
 Alignment release. The live site, https://machinepass.tech, is the source of truth for what MachinePass lists. This version contains exactly the machines and institutions the site lists and nothing else.

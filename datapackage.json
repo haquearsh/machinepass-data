@@ -1,11 +1,11 @@
 {
   "name": "machinepass-public-university-machine-inventory",
   "title": "MachinePass public university machine inventory",
-  "version": "0.1.1",
-  "created": "2026-12-07",
+  "version": "0.1.2",
+  "created": "2026-12-13",
   "profile": "tabular-data-package",
   "homepage": "https://github.com/haquearsh/machinepass-data",
-  "description": "Public inventory of 9,360 research and fabrication machines at 394 U.S. universities and related institutions (53 U.S. states and territories), with published external rate lines and taxonomy entries. Estimated replacement value is about $1.68B in machines. Version 0.1.1: exactly the set listed on https://machinepass.tech on December 7, 2026 (Pacific time). Personal contacts and internal rates are not included. License: CC BY 4.0.",
+  "description": "Public inventory of 8,346 research and fabrication machines at 361 U.S. universities and related institutions (53 U.S. states and territories), with published external rate lines and taxonomy entries. Estimated replacement value is about $1.56B in machines. Version 0.1.2: exactly the set listed on https://machinepass.tech on December 13, 2026 (Pacific time). Personal contacts and internal rates are not included. License: CC BY 4.0.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -35,7 +35,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 7339765,
+      "bytes": 6467679,
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -175,7 +175,7 @@
           }
         ]
       },
-      "description": "9,360 rows, 23 columns. One row per machine."
+      "description": "8,346 rows, 23 columns. One row per machine."
     },
     {
       "name": "machines-json",
@@ -183,8 +183,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 10602269,
-      "description": "Same 9,360 rows as data/machines.csv, as a UTF-8 JSON array of objects."
+      "bytes": 9377755,
+      "description": "Same 8,346 rows as data/machines.csv, as a UTF-8 JSON array of objects."
     },
     {
       "name": "institutions",
@@ -193,7 +193,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 43477,
+      "bytes": 39876,
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -265,7 +265,7 @@
           "institution"
         ]
       },
-      "description": "394 rows, 12 columns. One row per institution with at least one machine in this release."
+      "description": "361 rows, 12 columns. One row per institution with at least one machine in this release."
     },
     {
       "name": "institutions-json",
@@ -273,8 +273,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 116398,
-      "description": "Same 394 rows as data/institutions.csv, as a UTF-8 JSON array of objects."
+      "bytes": 106673,
+      "description": "Same 361 rows as data/institutions.csv, as a UTF-8 JSON array of objects."
     },
     {
       "name": "rates",
@@ -283,7 +283,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 4688409,
+      "bytes": 4477921,
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -398,7 +398,7 @@
           }
         ]
       },
-      "description": "17,147 rows, 18 columns. One row per published rate or service line. Internal-rate amounts are not included."
+      "description": "16,453 rows, 18 columns. One row per published rate or service line. Internal-rate amounts are not included."
     },
     {
       "name": "rates-json",
@@ -406,8 +406,8 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 9741425,
-      "description": "Same 17,147 rows as data/rates.csv, as a UTF-8 JSON array of objects."
+      "bytes": 9326725,
+      "description": "Same 16,453 rows as data/rates.csv, as a UTF-8 JSON array of objects."
     },
     {
       "name": "taxonomy",

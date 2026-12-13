@@ -2,12 +2,12 @@ cff-version: 1.2.0
 message: If you use this dataset, please cite it as below.
 type: dataset
 title: MachinePass public university machine inventory
-version: 0.1.1
-date-released: 2026-12-07
+version: 0.1.2
+date-released: 2026-12-13
 abstract: >-
-  A public inventory of 9,360 research and fabrication machines at 394
+  A public inventory of 8,346 research and fabrication machines at 361
   U.S. universities and related institutions, with published external
-  rates where available. Estimated replacement value is about $1.68B in
+  rates where available. Estimated replacement value is about $1.56B in
   machines. Personal contacts and internal rates are not included.
   Compiled by Arsh Haque for MachinePass (https://machinepass.tech) and
   released under CC BY 4.0.
