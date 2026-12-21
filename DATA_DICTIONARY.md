@@ -1,8 +1,8 @@
-# Data dictionary (v0.1.2)
+# Data dictionary (v0.1.3)
 
 All files are UTF-8. CSV files use commas, with RFC 4180 quoting. JSON files are arrays of objects with the same column names. Blank means the value was not in the source, not that it was invented and then removed.
 
-This release is the 8,346-machine / 361-institution set listed on https://machinepass.tech on December 13, 2026 (Pacific time). The live site is the source of truth for these counts.
+This release is the 8,296-machine / 358-institution set listed on https://machinepass.tech on December 21, 2026 (Pacific time). The live site is the source of truth for these counts.
 
 ## data/machines.csv and data/machines.json
 
@@ -77,7 +77,7 @@ The locked inventory also had a `contact` field with staff names, emails, and ph
 | stale_pre_2024 | string | Flag if the table appears to predate 2024. |
 | machine_match | string | How the rate was joined to a machine, when it was. |
 
-Removed from the public rates table: `internal_rate_raw`, and (if present in the internal build) `internal_amount_usd` and `internal_kind`. A rate row is still listed if it only had an internal amount, so the service name and fee-table URL remain; the internal figure itself is not published. 12,187 of 16,453 rows still have a public external rate or a remaining formula. 4,266 rows remain as service listings with no public dollar figure in this file.
+Removed from the public rates table: `internal_rate_raw`, and (if present in the internal build) `internal_amount_usd` and `internal_kind`. A rate row is still listed if it only had an internal amount, so the service name and fee-table URL remain; the internal figure itself is not published. 12,303 of 16,405 rows still have a public external rate or a remaining formula. 4,102 rows remain as service listings with no public dollar figure in this file.
 
 ## data/taxonomy.csv and data/taxonomy.json
 

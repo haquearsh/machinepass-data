@@ -1,23 +1,23 @@
-# MachinePass public dataset (v0.1.2)
+# MachinePass public dataset (v0.1.3)
 
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24867039.svg)](https://doi.org/10.5281/zenodo.24867039)
 
 A public inventory of research and fabrication machines at U.S. universities and related institutions. This is the open data release for [MachinePass](https://machinepass.tech), a public database built by Arsh Haque.
 
-**Version:** 0.1.2, released Sunday, December 13, 2026 (Pacific time). Replaces 0.1.1 (December 7, 2026) and 0.1.0 (December 5, 2026). See `CHANGELOG.md`.
+**Version:** 0.1.3, released Monday, December 21, 2026 (Pacific time). Replaces 0.1.2. See `CHANGELOG.md`.
 **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See `LICENSE`.
-**Counts:** 8,346 machines at 361 institutions across 53 U.S. states and territories and 16,453 rate lines, exactly the set listed on the live site, https://machinepass.tech, on December 13, 2026. Every file in this release has those counts. **Estimated replacement value: about $1.56B in machines** (mid case; range $0.88B to $2.44B). Method: [`docs/value-estimate.md`](docs/value-estimate.md).
+**Counts:** 8,296 machines at 358 institutions across 53 U.S. states and territories and 16,405 rate lines, exactly the set listed on the live site, https://machinepass.tech, on December 21, 2026. Every file in this release has those counts.
 
 ## What is in the download
 
-All files are in `data/`, as CSV and JSON (a JSON array of objects, UTF-8). The row counts in this table are from the v0.1.2 release files.
+All files are in `data/`, as CSV and JSON (a JSON array of objects, UTF-8). The row counts in this table are from the v0.1.3 release files.
 
 | File | Rows | Columns | What it is |
 |---|---:|---:|---|
-| `data/machines.csv` / `.json` | 8,346 | 23 | One row per machine |
-| `data/institutions.csv` / `.json` | 361 | 12 | One row per institution |
-| `data/rates.csv` / `.json` | 16,453 | 18 | Rate and service lines; 12,187 carry a published external rate or formula, 4,266 are service listings with no public dollar figure (see below) |
+| `data/machines.csv` / `.json` | 8,296 | 23 | One row per machine |
+| `data/institutions.csv` / `.json` | 358 | 12 | One row per institution |
+| `data/rates.csv` / `.json` | 16,405 | 18 | Rate and service lines; 12,303 carry a published external rate or formula, 4,102 are service listings with no public dollar figure (see below) |
 | `data/taxonomy.csv` / `.json` | 218 | 2 | Category labels used on machines |
 
 Start with `machines.csv`. Join `institution` to the institutions table, `machine_id` to rates where a rate is linked, and `taxonomy_ids` (a list written like `{afm,ftir}`) to `taxonomy_id`.
@@ -32,7 +32,7 @@ Column-by-column definitions are in `DATA_DICTIONARY.md`. How the data was built
 - A contacts table (that data exists for internal use and is not part of this release)
 - Search-index text
 
-Each machine keeps official facility or institution request links: `source_url`, `fee_table_url`, and, when we could identify one, `official_request_url` (an iLab page, a request or booking form, or the facility's own access-policy page). 1,903 of 8,346 machines (23%) have an `official_request_url` in this version. If that field is blank, use the facility's `source_url` or `fee_table_url`.
+Each machine keeps official facility or institution request links: `source_url`, `fee_table_url`, and, when we could identify one, `official_request_url` (an iLab page, a request or booking form, or the facility's own access-policy page). 1,888 of 8,296 machines (23%) have an `official_request_url` in this version. If that field is blank, use the facility's `source_url` or `fee_table_url`.
 
 Bulk copying of this dataset is allowed under CC BY 4.0, with attribution. Please do not use it to send unsolicited mass outreach to universities. Send requests through each school's official request channel.
 
@@ -40,15 +40,15 @@ Bulk copying of this dataset is allowed under CC BY 4.0, with attribution. Pleas
 
 Please credit MachinePass and link to the license, for example:
 
-> MachinePass public university machine inventory, v0.1.2, Arsh Haque, 2026, CC BY 4.0, https://machinepass.tech
+> MachinePass public university machine inventory, v0.1.3, Arsh Haque, 2026, CC BY 4.0, https://machinepass.tech
 
 If you adapt the files, say that you did.
 
 ## Cite
 
-Please cite this dataset if you use it. A machine-readable citation is in `CITATION.cff` (GitHub will show a Cite button). The canonical identifier is the concept DOI, [10.5281/zenodo.24867039](https://doi.org/10.5281/zenodo.24867039), which always resolves to the latest version. A version-specific DOI for 0.1.2 is shown on its Zenodo record. Until it is added here, cite:
+Please cite this dataset if you use it. A machine-readable citation is in `CITATION.cff` (GitHub will show a Cite button). The canonical identifier is the concept DOI, [10.5281/zenodo.24867039](https://doi.org/10.5281/zenodo.24867039), which always resolves to the latest version. A version-specific DOI for 0.1.3 is minted automatically on Zenodo under concept DOI `10.5281/zenodo.24867039` (which always resolves to the latest version). Cite:
 
-> Haque, A. (2026). MachinePass public university machine inventory (Version 0.1.2) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24867039
+> Haque, A. (2026). MachinePass public university machine inventory (Version 0.1.3) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.24867039
 
 ## Corrections and takedowns
 

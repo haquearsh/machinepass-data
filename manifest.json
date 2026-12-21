@@ -1,0 +1,97 @@
+{
+  "name": "MachinePass public university machine inventory",
+  "version": "0.1.3",
+  "tag": "v0.1.3",
+  "released": "2026-12-21",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "concept_doi": "10.5281/zenodo.24867039",
+  "concept_doi_url": "https://doi.org/10.5281/zenodo.24867039",
+  "repository_url": "https://github.com/haquearsh/machinepass-data",
+  "release_url": "https://github.com/haquearsh/machinepass-data/releases/tag/v0.1.3",
+  "huggingface_url": "https://huggingface.co/datasets/haquearsh/machinepass-data",
+  "counts": {
+    "machines": 8296,
+    "institutions": 358,
+    "rate_lines": 16405,
+    "states_and_territories": 53,
+    "machines_with_fee_table": 8177,
+    "machines_external_ok": 5117,
+    "taxonomy_terms": 218
+  },
+  "credit": "Data from MachinePass (https://machinepass.tech), CC BY 4.0, version 0.1.3. Original facility pages are linked in each record.",
+  "files": [
+    {
+      "name": "machinepass-machines.csv",
+      "repo_path": "data/machines.csv",
+      "bytes": 6444791,
+      "sha256": "9c7e956c698b7673c8bbea293331fab1984958f77058623da2f6061370b92c26"
+    },
+    {
+      "name": "machinepass-machines.json",
+      "repo_path": "data/machines.json",
+      "bytes": 9337331,
+      "sha256": "c694c5daa9ed6fe351f8eecf81d9d370de04d0d3dce36857c093537ceb155e5e"
+    },
+    {
+      "name": "machinepass-rates.csv",
+      "repo_path": "data/rates.csv",
+      "bytes": 4472160,
+      "sha256": "1314e7d47ae59959128c544dc1aaa9b27d6be911baaa45c5d7826c0b79675cb4"
+    },
+    {
+      "name": "machinepass-rates.json",
+      "repo_path": "data/rates.json",
+      "bytes": 9306766,
+      "sha256": "0c2d0625d4183e1de14b76d117f1459c1131e950f04b4fdd9da23d8202203879"
+    },
+    {
+      "name": "machinepass-institutions.csv",
+      "repo_path": "data/institutions.csv",
+      "bytes": 39582,
+      "sha256": "4f1f2ba2ff4fb3c478f5e411d0fd9bca72be3e8c4b9f13b74b9511b3384d8f4c"
+    },
+    {
+      "name": "machinepass-institutions.json",
+      "repo_path": "data/institutions.json",
+      "bytes": 105821,
+      "sha256": "0a7a1f7ad5f8d3ac0fc1aa6f909c04d30f2c347f892004120c1d97375dfa2fcc"
+    },
+    {
+      "name": "machinepass-taxonomy.csv",
+      "repo_path": "data/taxonomy.csv",
+      "bytes": 8687,
+      "sha256": "786063c8d785a1fe61911f00df48297de7eac7faa75167080f48fb18c2363fcd"
+    },
+    {
+      "name": "machinepass-taxonomy.json",
+      "repo_path": "data/taxonomy.json",
+      "bytes": 14555,
+      "sha256": "a65a0e71992def3cb6e932bc8d1a3e5458935424dcfe5fa5d3ccc8f7698bb690"
+    },
+    {
+      "name": "data-dictionary.md",
+      "repo_path": "DATA_DICTIONARY.md",
+      "bytes": 5895,
+      "sha256": "518cc28b508631fe8fe9efc721baee136c17c4f555c7c8d30894184c6ef286ec"
+    },
+    {
+      "name": "README.md",
+      "repo_path": "README.md",
+      "bytes": 4444,
+      "sha256": "7175616ed55921e94c26abceb86b2fb17ea812761ed51eaf0d577d9463e47df1"
+    },
+    {
+      "name": "LICENSE.txt",
+      "repo_path": "LICENSE",
+      "bytes": 19341,
+      "sha256": "6b909f04497d5c5fee6116564710b83a664c6e8fdbf91a4e2709a5c7d0035773"
+    },
+    {
+      "name": "CHANGELOG.md",
+      "repo_path": "CHANGELOG.md",
+      "bytes": 6414,
+      "sha256": "4d7f08dd25f79d7508df4968b0e34db3ffe195c6e1cc1f9885b202f108d2c817"
+    }
+  ]
+}

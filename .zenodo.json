@@ -6,7 +6,7 @@
       "name": "Haque, Arsh"
     }
   ],
-  "description": "<p>A public inventory of 8,346 research and fabrication machines at 361 U.S. universities and related institutions (53 U.S. states and territories), with 16,453 rate and service lines (12,187 with a published external rate or formula) and 218 taxonomy entries.</p><p>Version 0.1.2. Compiled by Arsh Haque for MachinePass (https://machinepass.tech) from publicly posted core-facility, shop, and recharge pages, including published fee tables. This version contains exactly the machines and institutions listed on the live site on December 13, 2026 (Pacific time), and replaces versions 0.1.1 and 0.1.0. The live site lists a machine only when its facility has a facility-level contact on record. Personal contacts and internal rates are not included.</p><p>Please cite this dataset if you use it. Files and documentation live at https://github.com/haquearsh/machinepass-data.</p>",
+  "description": "<p>A public inventory of 8,296 research and fabrication machines at 358 U.S. universities and related institutions (53 U.S. states and territories), with 16,405 rate and service lines (12,303 with a published external rate or formula) and 218 taxonomy entries.</p><p>Version 0.1.3. Compiled by Arsh Haque for MachinePass (https://machinepass.tech) from publicly posted core-facility, shop, and recharge pages, including published fee tables. This version contains exactly the machines and institutions listed on the live site on December 21, 2026 (Pacific time). Personal contacts and internal rates are not included.</p><p>Please cite this dataset if you use it. Files and documentation live at https://github.com/haquearsh/machinepass-data.</p>",
   "access_right": "open",
   "license": "CC-BY-4.0",
   "keywords": [
@@ -29,5 +29,5 @@
       "scheme": "url"
     }
   ],
-  "version": "0.1.2"
+  "version": "0.1.3"
 }
