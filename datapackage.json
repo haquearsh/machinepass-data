@@ -1,11 +1,11 @@
 {
   "name": "machinepass-public-university-machine-inventory",
   "title": "MachinePass public university machine inventory",
-  "version": "0.1.3",
-  "created": "2026-12-21",
+  "version": "0.1.4",
+  "created": "2026-12-23",
   "profile": "tabular-data-package",
   "homepage": "https://github.com/haquearsh/machinepass-data",
-  "description": "Public inventory of 8,296 research and fabrication machines at 358 U.S. universities and related institutions (53 U.S. states and territories), with published external rate lines and taxonomy entries. Estimated replacement value is about $1.56B in machines. Version 0.1.3: exactly the set listed on https://machinepass.tech on December 21, 2026 (Pacific time). Personal contacts and internal rates are not included. License: CC BY 4.0.",
+  "description": "Public inventory of 8,271 research and fabrication machines at 353 U.S. universities and related institutions (53 U.S. states and territories), with published external rate lines and taxonomy entries. Estimated replacement value is about $1.56B in machines. Version 0.1.4: exactly the set listed on https://machinepass.tech on December 23, 2026 (Pacific time). Personal contacts and internal rates are not included. License: CC BY 4.0.",
   "licenses": [
     {
       "name": "CC-BY-4.0",
@@ -35,7 +35,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 6444791,
+      "bytes": 6406995,
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -183,7 +183,7 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 9337331,
+      "bytes": 9290782,
       "description": "Same 8,346 rows as data/machines.csv, as a UTF-8 JSON array of objects."
     },
     {
@@ -193,7 +193,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 39582,
+      "bytes": 39084,
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -273,7 +273,7 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 105821,
+      "bytes": 104395,
       "description": "Same 361 rows as data/institutions.csv, as a UTF-8 JSON array of objects."
     },
     {
@@ -283,7 +283,7 @@
       "format": "csv",
       "mediatype": "text/csv",
       "encoding": "utf-8",
-      "bytes": 4472160,
+      "bytes": 4466955,
       "dialect": {
         "delimiter": ",",
         "header": true
@@ -406,7 +406,7 @@
       "format": "json",
       "mediatype": "application/json",
       "encoding": "utf-8",
-      "bytes": 9306766,
+      "bytes": 9295393,
       "description": "Same 16,453 rows as data/rates.csv, as a UTF-8 JSON array of objects."
     },
     {

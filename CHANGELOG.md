@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.1.4 - 2026-12-23
+
+Alignment release synced directly from the live MachinePass database (https://machinepass.tech) on December 23, 2026. Contains 8,271 machines at 353 institutions across 53 U.S. states and territories and 16,384 rate lines (vs v0.1.3: -25 / +0 machines, -5 / +0 institutions, -21 rate lines).
+
+- **8,271 machines, 353 institutions, 16,384 rate and service lines** (53 U.S. states and territories). Matches the live site (https://machinepass.tech) 100% on December 23, 2026.
+- **Diff vs v0.1.3:** 25 machines removed, 0 added; 5 institutions removed, 0 added; -21 rate lines.
+- **Rate lines:** 16,384 total (12,300 with a published external rate or non-dollar formula, 4,084 service listings). 487 rate lines have no linked machine and belong to 28 unlisted institutions; the live site includes them in its total, so they are kept here.
+- **Public-field scan:** 0 emails, 0 delimited phone numbers, 0 secrets, 0 personal profile URLs across all tables. 1,886 of 8,271 machines carry `official_request_url`.
+- **Machine-readable manifest & checksums:** `manifest.json` and `checksums.sha256` included in this release and attached as individual download assets so `https://machinepass.tech/data` stays automatically synced.
+
 ## 0.1.3 - 2026-12-21
 
 Alignment release following the December 16, 2026 quality cleanup (50 non-instrument campus-service rows hidden, 87 missing external rates filled, 12 truncated fee links repaired). Matches the live site (https://machinepass.tech) 100% on December 21, 2026.
