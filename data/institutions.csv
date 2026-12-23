@@ -11,7 +11,7 @@ Appalachian State U.,university_or_academic_medical (HERD),338,NC,Boone,35.6301,
 Arizona State U.,university_or_academic_medical (HERD),33,AZ,Tempe,33.4255,-111.94,city,60,58,106,true
 "Auburn U., Auburn",university_or_academic_medical (HERD),89,AL,Auburn,32.6099,-85.4808,city,15,15,24,true
 Augusta U.,university_or_academic_medical (HERD),152,GA,Augusta,33.4735,-82.0105,city,29,29,125,true
-Augustana U.,university_or_academic_medical (HERD),724,SD,,44.2998,-99.4388,state,2,2,2,true
+Augustana U.,university_or_academic_medical (HERD),724,SD,,44.2998,-99.4388,state,1,1,2,true
 Ball State U.,university_or_academic_medical (HERD),355,IN,Muncie,40.1934,-85.3864,city,5,5,3,true
 Baylor C. of Medicine,university_or_academic_medical (HERD),45,TX,Houston,29.7604,-95.3698,city,22,21,40,true
 Baylor U.,university_or_academic_medical (HERD),166,TX,Waco,31.5493,-97.1467,city,35,35,58,true
@@ -41,14 +41,14 @@ Chapman U.,university_or_academic_medical (HERD),246,CA,Irvine,33.6846,-117.8265
 Charles R. Drew U. of Medicine and Science,university_or_academic_medical (HERD),294,CA,Los Angeles,34.0522,-118.2437,city,3,3,33,true
 Cleveland State U.,university_or_academic_medical (HERD),186,OH,Cleveland,41.4993,-81.6944,city,10,10,3,true
 Coastal Carolina U.,university_or_academic_medical (HERD),451,SC,Conway,33.836,-79.0478,city,31,31,35,true
-Coe C.,university_or_academic_medical (HERD),779,IA,,42.0115,-93.2105,state,8,8,2,true
+Coe C.,university_or_academic_medical (HERD),779,IA,,42.0115,-93.2105,state,5,5,0,false
 Colorado School of Mines,university_or_academic_medical (HERD),171,CO,Golden,39.7555,-105.2211,city,102,102,119,true
 "Colorado State U., Fort Collins",university_or_academic_medical (HERD),80,CO,Fort Collins,40.5853,-105.0844,city,84,84,68,true
 Columbia U. in the City of New York,university_or_academic_medical (HERD),21,NY,New York,40.7128,-74.006,city,64,56,71,true
 Cornell U.,university_or_academic_medical (HERD),13,NY,Ithaca,42.444,-76.5019,city,157,154,281,true
 Creighton U.,university_or_academic_medical (HERD),285,NE,Omaha,41.2565,-95.9345,city,32,32,62,true
 Dartmouth C. and Dartmouth Hitchcock Medical Center,university_or_academic_medical (HERD),87,NH,Hanover and Lebanon,43.7022,-72.2896,city,14,13,37,true
-DePauw U.,university_or_academic_medical (HERD),864,IN,,39.8494,-86.2583,state,7,7,24,true
+DePauw U.,university_or_academic_medical (HERD),864,IN,,39.8494,-86.2583,state,4,4,24,true
 Drexel U.,university_or_academic_medical (HERD),159,PA,Philadelphia,39.9526,-75.1652,city,14,14,25,true
 Duke U.,university_or_academic_medical (HERD),15,NC,Durham,35.994,-78.8986,city,45,44,68,true
 East Central U.,university_or_academic_medical (HERD),763,OK,Ada,35.5653,-96.9289,state,4,4,11,true
@@ -78,15 +78,13 @@ Illinois Institute of Technology,university_or_academic_medical (HERD),254,IL,,4
 Illinois Wesleyan U.,university_or_academic_medical (HERD),837,IL,,40.3495,-88.9861,state,2,2,7,true
 Indiana U. Pennsylvania,university_or_academic_medical (HERD),435,PA,Indiana,40.6215,-79.1525,city,4,4,1,true
 "Indiana U., Bloomington",university_or_academic_medical (HERD),40,IN,Bloomington,39.8494,-86.2583,state,46,46,85,true
-"Indiana U., East",university_or_academic_medical (HERD),878,IN,,39.8494,-86.2583,state,2,2,0,false
 "Indiana U., Indianapolis",university_or_academic_medical (HERD),193,IN,Indianapolis,39.7684,-86.1581,city,23,23,93,true
 "Indiana U., Northwest",university_or_academic_medical (HERD),784,IN,,39.8494,-86.2583,state,3,3,6,true
-"Indiana U., South Bend",university_or_academic_medical (HERD),685,IN,,39.8494,-86.2583,state,4,4,11,true
+"Indiana U., South Bend",university_or_academic_medical (HERD),685,IN,,39.8494,-86.2583,state,3,3,5,true
 Indiana Wesleyan U.,university_or_academic_medical (HERD),770,IN,,39.8494,-86.2583,state,10,10,16,true
 Iowa State U.,university_or_academic_medical (HERD),79,IA,Ames,42.0308,-93.6319,city,9,9,22,true
 Ithaca C.,university_or_academic_medical (HERD),782,NY,,42.1657,-74.9481,state,10,10,10,true
 Jacksonville State U.,university_or_academic_medical (HERD),814,AL,,32.8067,-86.7911,state,1,1,0,false
-Jacksonville U.,university_or_academic_medical (HERD),914,FL,,27.7663,-81.6868,state,1,1,0,false
 Johns Hopkins U.,university_or_academic_medical (HERD),1,MD,Baltimore,39.2904,-76.6122,city,62,53,106,true
 Kansas State U.,university_or_academic_medical (HERD),122,KS,Manhattan,39.1836,-96.5717,city,14,14,43,true
 Kennesaw State U.,university_or_academic_medical (HERD),228,GA,,32.6415,-83.4426,state,6,6,0,false
@@ -103,7 +101,6 @@ Marshall U.,university_or_academic_medical (HERD),275,WV,,38.4912,-80.9545,state
 Massachusetts Institute of Technology,university_or_academic_medical (HERD),34,MA,Cambridge,42.3736,-71.1097,city,59,59,122,true
 Medical C. Wisconsin,university_or_academic_medical (HERD),101,WI,Milwaukee,43.0389,-87.9065,city,17,17,75,true
 Medical U. South Carolina,university_or_academic_medical (HERD),106,SC,Charleston,32.7765,-79.9311,city,20,20,35,true
-Metropolitan State U.,university_or_academic_medical (HERD),908,MN,,45.6945,-93.9002,state,1,1,0,false
 Miami U.,university_or_academic_medical (HERD),234,OH,Oxford,39.507,-84.7452,city,6,6,0,false
 Michigan State U.,university_or_academic_medical (HERD),38,MI,East Lansing,42.7369,-84.4839,city,54,54,81,true
 Michigan Technological U.,university_or_academic_medical (HERD),172,MI,Houghton,47.1211,-88.569,city,15,15,15,true
@@ -143,7 +140,7 @@ Ohio U.,university_or_academic_medical (HERD),216,OH,Athens,39.3292,-82.1013,cit
 Old Dominion U.,university_or_academic_medical (HERD),175,VA,Norfolk,36.8508,-76.2859,city,19,19,33,true
 Oregon Health and Science U.,university_or_academic_medical (HERD),70,OR,Portland,45.5152,-122.6784,city,16,5,20,true
 Oregon State U.,university_or_academic_medical (HERD),94,OR,Corvallis,44.5646,-123.262,city,48,46,95,true
-Ouachita Baptist U.,university_or_academic_medical (HERD),797,AR,,34.9697,-92.3731,state,10,10,7,true
+Ouachita Baptist U.,university_or_academic_medical (HERD),797,AR,,34.9697,-92.3731,state,9,9,7,true
 Pace U.,university_or_academic_medical (HERD),512,NY,,42.1657,-74.9481,state,1,1,0,false
 "Pennsylvania State U., Altoona",university_or_academic_medical (HERD),687,PA,,40.5908,-77.2098,state,6,6,0,false
 "Pennsylvania State U., University Park and Hershey Medical Center",university_or_academic_medical (HERD),25,PA,Hershey,40.2859,-76.6502,city,22,22,50,true
@@ -185,8 +182,7 @@ Southeast Missouri State U.,university_or_academic_medical (HERD),920,MO,,38.456
 Southeastern Louisiana U.,university_or_academic_medical (HERD),445,LA,Hammond,31.1695,-91.8678,state,1,1,20,true
 "Southern Illinois U., Carbondale",university_or_academic_medical (HERD),231,IL,Carbondale,37.7273,-89.2168,city,16,16,79,true
 St. Cloud State U.,university_or_academic_medical (HERD),551,MN,,45.6945,-93.9002,state,1,1,17,true
-St. Mary's C. Maryland,university_or_academic_medical (HERD),740,MD,,39.0639,-76.8021,state,3,3,3,true
-Stanford U.,university_or_academic_medical (HERD),10,CA,Stanford,37.4275,-122.1697,city,285,284,313,true
+Stanford U.,university_or_academic_medical (HERD),10,CA,Stanford,37.4275,-122.1697,city,283,282,311,true
 Stephen F. Austin State U.,university_or_academic_medical (HERD),449,TX,Nacogdoches,31.0545,-97.5635,state,1,1,36,true
 Stevens Institute of Technology,university_or_academic_medical (HERD),199,NJ,Hoboken,40.744,-74.0324,city,19,19,22,true
 Temple U.,university_or_academic_medical (HERD),107,PA,Philadelphia,39.9526,-75.1652,city,4,4,11,true
@@ -199,7 +195,7 @@ Texas Woman's U.,university_or_academic_medical (HERD),361,TX,Denton,33.2148,-97
 Thomas Jefferson U.,university_or_academic_medical (HERD),125,PA,Philadelphia,39.9526,-75.1652,city,20,20,15,true
 "Touro U., California",university_or_academic_medical (HERD),594,CA,Vallejo,36.7783,-119.4179,state,1,1,23,true
 Towson U.,university_or_academic_medical (HERD),319,MD,,39.0639,-76.8021,state,1,1,7,true
-Truman State U.,university_or_academic_medical (HERD),905,MO,,38.4561,-92.2884,state,6,6,3,true
+Truman State U.,university_or_academic_medical (HERD),905,MO,,38.4561,-92.2884,state,4,4,3,true
 Tufts U.,university_or_academic_medical (HERD),121,MA,Medford,42.4184,-71.1062,city,58,58,94,true
 Tulane U.,university_or_academic_medical (HERD),112,LA,New Orleans,29.9511,-90.0715,city,36,36,54,true
 Tuskegee U.,university_or_academic_medical (HERD),276,AL,Tuskegee,32.4302,-85.7077,city,1,1,14,true
@@ -211,7 +207,7 @@ U. Arizona,university_or_academic_medical (HERD),41,AZ,Tucson,32.2226,-110.9747,
 U. Arkansas for Medical Sciences,university_or_academic_medical (HERD),174,AR,Little Rock,34.7465,-92.2896,city,10,10,14,true
 "U. Arkansas, Fayetteville",university_or_academic_medical (HERD),133,AR,Fayetteville,36.0822,-94.1719,city,18,18,37,true
 "U. Arkansas, Little Rock",university_or_academic_medical (HERD),384,AR,Little Rock,34.7465,-92.2896,city,15,15,34,true
-U. Bridgeport,university_or_academic_medical (HERD),777,CT,,41.5978,-72.7554,state,5,5,6,true
+U. Bridgeport,university_or_academic_medical (HERD),777,CT,,41.5978,-72.7554,state,4,4,6,true
 "U. California, Berkeley",university_or_academic_medical (HERD),31,CA,Berkeley,37.8715,-122.273,city,52,50,131,true
 "U. California, Davis",university_or_academic_medical (HERD),35,CA,Davis,38.5449,-121.7405,city,34,34,66,true
 "U. California, Irvine",university_or_academic_medical (HERD),61,CA,Irvine,33.6846,-117.8265,city,54,50,99,true
@@ -346,11 +342,10 @@ West Chester U. Pennsylvania,university_or_academic_medical (HERD),402,PA,West C
 West Virginia State U.,university_or_academic_medical (HERD),447,WV,,38.4912,-80.9545,state,5,5,10,true
 West Virginia U.,university_or_academic_medical (HERD),129,WV,Morgantown,39.6295,-79.9559,city,108,108,127,true
 Western Carolina U.,university_or_academic_medical (HERD),599,NC,,35.6301,-79.8064,state,1,1,0,false
-Western Connecticut State U.,university_or_academic_medical (HERD),842,CT,,41.5978,-72.7554,state,15,15,11,true
+Western Connecticut State U.,university_or_academic_medical (HERD),842,CT,,41.5978,-72.7554,state,13,13,11,true
 Western Kentucky U.,university_or_academic_medical (HERD),376,KY,Bowling Green,36.9685,-86.4808,city,44,44,44,true
 Western Oregon U.,university_or_academic_medical (HERD),736,OR,,43.8041,-120.5542,state,6,6,8,true
 Western U. of Health Sciences,university_or_academic_medical (HERD),399,CA,Pomona,34.0551,-117.75,city,1,1,1,true
-Whittier C.,university_or_academic_medical (HERD),910,CA,,36.7783,-119.4179,state,2,2,8,true
 William & Mary,university_or_academic_medical (HERD),180,VA,Gloucester Point,37.254,-76.4991,city,10,10,29,true
 William Paterson U.,university_or_academic_medical (HERD),719,NJ,,40.2989,-74.521,state,4,4,0,false
 Worcester Polytechnic Institute,university_or_academic_medical (HERD),201,MA,Worcester,42.2626,-71.8023,city,28,28,58,true
