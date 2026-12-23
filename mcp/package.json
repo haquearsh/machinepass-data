@@ -1,0 +1,53 @@
+{
+  "name": "machinepass-mcp",
+  "version": "0.1.0",
+  "description": "Read-only MCP server for the MachinePass public inventory of university research and fabrication machines (CC BY 4.0).",
+  "type": "module",
+  "license": "CC-BY-4.0",
+  "mcpName": "io.github.haquearsh/machinepass",
+  "bin": {
+    "machinepass-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "vendor-data",
+    "README.md",
+    "smithery.yaml",
+    "server.json"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepack": "npm run build && node scripts/copy-data.mjs",
+    "test": "npm run build && node --test test/smoke.mjs",
+    "start": "node dist/index.js",
+    "start:http": "node dist/index.js --http"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/haquearsh/machinepass-data.git",
+    "directory": "mcp"
+  },
+  "homepage": "https://machinepass.tech",
+  "bugs": {
+    "url": "https://github.com/haquearsh/machinepass-data/issues"
+  },
+  "keywords": [
+    "mcp",
+    "machinepass",
+    "open-data",
+    "universities",
+    "research-infrastructure"
+  ],
+  "author": "Arsh Haque",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.3",
+    "typescript": "5.9.3"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.haquearsh/machinepass",
+  "title": "MachinePass",
+  "description": "Search the public inventory of university research and fabrication machines.",
+  "websiteUrl": "https://machinepass.tech",
+  "repository": {
+    "url": "https://github.com/haquearsh/machinepass-data",
+    "source": "github",
+    "subfolder": "mcp"
+  },
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "machinepass-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
